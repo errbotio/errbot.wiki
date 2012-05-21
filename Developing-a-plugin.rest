@@ -24,7 +24,7 @@ helloWorld.plug
     [Core]
     Name = HelloWorld
     Module = helloWorld
-
+    
     [Documentation]
     Description = let's say hello !
 
