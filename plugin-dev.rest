@@ -37,3 +37,40 @@ That's it !
 You can check if the plugin correctly load with the !status command.
 Then you can check if the hello command is correcly bound with !help.
 Then you can try it : !hello
+
+Sending message asynchronously while computing a command
+--------------------------------------------------------
+Often, with commands that takes long, you want to be able to send some feedback to the user that the command is progressing.
+You can use the helper send to achieve that.
+
+plugin_example.py
+::
+    from botplugin import BotPlugin
+    from jabberbot import botcmd
+
+    class PluginExample(BotPlugin):
+        @botcmd
+        def long_compute(self, mess, args):
+            self.send(mess.getFrom(), "/me is computing ... ", message_type=mess.getType())
+            [...] # long processing
+            return "Done !"
+
+
+Implementing a callback to listen to every message in the chatrooms
+-------------------------------------------------------------------
+You can add a specific callback that will be called on any message sent on the chatroom.
+It is useful to react at specific keywords even the the bot is not called explicitely with the ! commands.
+
+plugin_example.py
+::
+    from botplugin import BotPlugin
+    from jabberbot import botcmd
+
+    class PluginExample(BotPlugin):
+        def callback_message(self, conn, mess):
+            if mess.find('cookie'):
+                self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
+
+       
+
+
