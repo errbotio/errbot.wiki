@@ -35,16 +35,18 @@ bot:
     !eliza: El'cheapo shrink for you 
     !filter: list issues for a specific filter 
     !filters: list available filters on jira 
-    !find: find jira issues !fixor: (undocumented) [...]
+    !find: find jira issues 
+    [...]
+    !weather: Shows weather info for given location.
 
 You can request more help by doing !help command.
 
 me:
 ::
-    !help update
+    !help weather
 
 bot:
 :: 
-    update the bot and/or plugins use : !update all to update everything 
-    or : !update core to update only the core 
-    or : !update repo_name repo_name ... to update selectively some repos
+    Shows weather info for given location.
+        Example: !weather San Francisco, CA
+        or !weather brussels
