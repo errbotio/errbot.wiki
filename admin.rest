@@ -73,3 +73,14 @@ Uninstalling a repo
 Just *!uninstall* and the name of the repo as given by *!repos*. (be careful: I talk about repos, not plugin names !)
 ::
     !uninstall err-weatherbot
+
+Upgrade the core and plugins
+----------------------------
+The command !upgrade can upgrade either the core, specific plugins or everything at the same.
+I will use git to update and restart if necessary.
+
+Disable / Reenable temporarely a plugin
+---------------------------------------
+You can use *!unload* to unload (disable without unsinstalling) a plugin
+The reverse command is "load".
+Be careful those commands take a plugin nbameparameter
