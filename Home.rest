@@ -1,19 +1,25 @@
-# Introduction
+Introduction
+============
+
 err or condensed er² and pronounced "R2" is a chatbot that allows you and your team to interact live to a chatroom with preprogrammed commands.
 
 By integrating commands into a chat, you can ease the communication by showing real time query / results while chatting.
 
-## Basic usage
+Basic usage
+-----------
+
 In order to get the list of available commands, simply type : !help
 
 The bot, either directly or in a chatroom will answer you with the list of commands and their meaning.
 
 me: 
+::
     !help
-
+    
 bot: 
+::
     Available commands:
-
+    
     !beer: time left to happy hour! 
     !bofh: Bastard Operator From Hell 
     !burndown: Prints the burndown chart of the current sprint 
@@ -33,10 +39,12 @@ bot:
 
 You can request more help by doing !help command.
 
-me: 
+me:
+::
     !help update
 
-bot: 
+bot:
+:: 
     update the bot and/or plugins use : !update all to update everything 
     or : !update core to update only the core 
     or : !update repo_name repo_name ... to update selectively some repos
