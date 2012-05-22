@@ -56,7 +56,7 @@ plugin_example.py
             return "Done !"
 
 
-Implementing a callback to listen to every message in the chatrooms
+Implementing a callback to listen to every messages in the chatrooms
 -------------------------------------------------------------------
 You can add a specific callback that will be called on any message sent on the chatroom.
 It is useful to react at specific keywords even the the bot is not called explicitely with the ! commands.
