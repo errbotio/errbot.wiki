@@ -38,7 +38,7 @@ You can check if the plugin correctly load with the !status command.
 Then you can check if the hello command is correcly bound with !help.
 Then you can try it : !hello
 
-Sending message asynchronously while computing a command
+Sending a message asynchronously while computing a command
 --------------------------------------------------------
 Often, with commands that takes long, you want to be able to send some feedback to the user that the command is progressing.
 You can use the helper send to achieve that.
