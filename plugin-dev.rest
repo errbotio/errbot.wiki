@@ -5,7 +5,9 @@ Writing a simple plugin
 -----------------------
 
 Let say you want to make an helloWorld plugin.
-Create those files in the "builtins" directory for a quick try,  I will explain below how to correctly package and/or distribute your plugin.
+Make a directory to host your new plugin and set in config.py 
+::
+    BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
 
 First define a class implementing BotPlugin with a method decorated by @botcmd as follow :
 
@@ -35,7 +37,7 @@ Start/restart the bot with the command !restart if it has been started with the 
 
 That's it !
 You can check if the plugin correctly load with the !status command.
-Then you can check if the hello command is correcly bound with !help.
+Then you can check if the hello command is correctly bound with !help.
 Then you can try it : !hello
 
 Sending a message asynchronously while computing a command
@@ -57,7 +59,7 @@ plugin_example.py
 
 
 Implementing a callback to listen to every messages in the chatrooms
--------------------------------------------------------------------
+--------------------------------------------------------------------
 You can add a specific callback that will be called on any message sent on the chatroom.
 It is useful to react at specific keywords even the the bot is not called explicitely with the ! commands.
 
@@ -72,5 +74,4 @@ plugin_example.py
                 self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
 
        
-
 
