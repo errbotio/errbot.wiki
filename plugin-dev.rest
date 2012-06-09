@@ -11,8 +11,8 @@ First define a class implementing BotPlugin with a method decorated by @botcmd a
 
 helloWorld.py
 ::
-    from botplugin import BotPlugin
-    from jabberbot import botcmd
+    from errbot.botplugin import BotPlugin
+    from errbot.jabberbot import botcmd
 
     class HelloWorld(BotPlugin):
         @botcmd
@@ -45,8 +45,8 @@ You can use the helper send to achieve that.
 
 plugin_example.py
 ::
-    from botplugin import BotPlugin
-    from jabberbot import botcmd
+    from errbot.botplugin import BotPlugin
+    from errbot.jabberbot import botcmd
 
     class PluginExample(BotPlugin):
         @botcmd
@@ -63,8 +63,8 @@ It is useful to react at specific keywords even the the bot is not called explic
 
 plugin_example.py
 ::
-    from botplugin import BotPlugin
-    from jabberbot import botcmd
+    from errbot.botplugin import BotPlugin
+    from errbot.jabberbot import botcmd
 
     class PluginExample(BotPlugin):
         def callback_message(self, conn, mess):
