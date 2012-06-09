@@ -82,5 +82,5 @@ I will use git to update and restart if necessary.
 Disable / Reenable temporarely a plugin
 ---------------------------------------
 You can use *!unload* to unload (disable without unsinstalling) a plugin
-The reverse command is "load".
-Be careful those commands take a plugin nbameparameter
+The reverse command is *!load*.
+Be careful those commands take a plugin symbolic name as parameter.
