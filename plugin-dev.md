@@ -31,7 +31,7 @@ Module = helloWorld
 [Documentation]
 Description = let's say hello !
 ```
-Start/restart the bot with the command **!restart** if it has been started with the shell script helper.
+Start the bot or restart it if it is already live with the command **!restart**.
 
 Note : Module must match the name of the python module your main class is
 
