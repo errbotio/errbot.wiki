@@ -31,12 +31,16 @@ Module = helloWorld
 [Documentation]
 Description = let's say hello !
 ```
-Start/restart the bot with the command !restart if it has been started with the shell script helper.
+Start/restart the bot with the command **!restart** if it has been started with the shell script helper.
+
+Note : Module must match the name of the python module your main class is
 
 That's it !
-You can check if the plugin correctly load with the !status command.
-Then you can check if the hello command is correctly bound with !help.
-Then you can try it : !hello
+You can check if the plugin correctly load with the **!status** command.
+Then you can check if the hello command is correctly bound with **!help**.
+Then you can try it : **!hello**
+
+If something goes wrong to can inspect the last lines of the log instantly with **!taillog**
 
 ## Sending a message asynchronously while computing a command
 
