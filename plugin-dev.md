@@ -1,38 +1,36 @@
-Plugin Development
-==================
+# Plugin Development
 
-Writing a simple plugin
------------------------
+## Writing a simple plugin
 
 Let say you want to make an helloWorld plugin.
 Make a directory to host your new plugin and set in config.py 
-::
-    BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
-
+```python
+BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
+```
 First define a class implementing BotPlugin with a method decorated by @botcmd as follow :
 
 helloWorld.py
-::
-    from errbot.botplugin import BotPlugin
-    from errbot.jabberbot import botcmd
+```python
+from errbot.botplugin import BotPlugin
+from errbot.jabberbot import botcmd
 
-    class HelloWorld(BotPlugin):
-        @botcmd
-        def hello(self, mess, args):
-            """ this command says hello """
-            return 'Hello World !'
-
+class HelloWorld(BotPlugin):
+    @botcmd
+    def hello(self, mess, args):
+        """ this command says hello """
+        return 'Hello World !'
+```
 Then you need to put some metadescription in a .plug file.
 
-helloWorld.plug
-::
-    [Core]
-    Name = HelloWorld
-    Module = helloWorld
+_helloWorld.plug_
+```
+[Core]
+Name = HelloWorld
+Module = helloWorld
     
-    [Documentation]
-    Description = let's say hello !
-
+[Documentation]
+Description = let's say hello !
+```
 Start/restart the bot with the command !restart if it has been started with the shell script helper.
 
 That's it !
@@ -40,13 +38,13 @@ You can check if the plugin correctly load with the !status command.
 Then you can check if the hello command is correctly bound with !help.
 Then you can try it : !hello
 
-Sending a message asynchronously while computing a command
---------------------------------------------------------
+## Sending a message asynchronously while computing a command
+
 Often, with commands that takes long, you want to be able to send some feedback to the user that the command is progressing.
 You can use the helper send to achieve that.
 
-plugin_example.py
-::
+_plugin_example.py_
+```python
     from errbot.botplugin import BotPlugin
     from errbot.jabberbot import botcmd
 
@@ -56,22 +54,22 @@ plugin_example.py
             self.send(mess.getFrom(), "/me is computing ... ", message_type=mess.getType())
             [...] # long processing
             return "Done !"
+```
 
+## Implementing a callback to listen to every messages in the chatrooms
 
-Implementing a callback to listen to every messages in the chatrooms
---------------------------------------------------------------------
 You can add a specific callback that will be called on any message sent on the chatroom.
 It is useful to react at specific keywords even the the bot is not called explicitely with the ! commands.
 
-plugin_example.py
-::
-    from errbot.botplugin import BotPlugin
-    from errbot.jabberbot import botcmd
+_plugin_example.py_
+```python
+from errbot.botplugin import BotPlugin
+from errbot.jabberbot import botcmd
 
-    class PluginExample(BotPlugin):
-        def callback_message(self, conn, mess):
-            if mess.find('cookie'):
-                self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
+class PluginExample(BotPlugin):
+    def callback_message(self, conn, mess):
+        if mess.find('cookie'):
+            self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
+```
 
        
-
