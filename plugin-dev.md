@@ -9,7 +9,7 @@ BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
 ```
 First define a class implementing BotPlugin with a method decorated by @botcmd as follow :
 
-helloWorld.py
+_helloWorld.py_
 ```python
 from errbot.botplugin import BotPlugin
 from errbot.jabberbot import botcmd
