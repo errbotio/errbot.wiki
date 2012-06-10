@@ -26,6 +26,20 @@ Feel free to add you own plugin to the list, just fork err and add your repo url
 !uptime: Return the uptime of the bot
 ```
 
+### GitBot: 
+```
+!follow: Follow the given git repository url and be notified when somebody commits something on it
+    The first argument is the git url.
+    The next optional arguments are the heads to follow.
+    If no optional arguments are given, just follow all the heads
+    You can alternatively put a name of a plugin or 'allplugins' to follow the changes of the installed err plugins.
+!following: Just prints out which git repo the bot is following
+!unfollow: Unfollow the given git repository url or specific heads
+    The first argument is the url.
+    The next optional arguments are the heads to unfollow.
+    If no optional arguments are given, just unfollow the repo completely
+```
+
 ### ElizaBot:
 ```
 !askus: Give us a fun topic to talk about
