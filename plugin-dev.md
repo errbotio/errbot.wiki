@@ -1,12 +1,30 @@
 # Plugin Development
 
-## Writing a simple plugin
+## Add a development directory in the plugin searchpath
 
-Let say you want to make an helloWorld plugin.
-Make a directory to host your new plugin and set in config.py 
+Make a directory to host your new plugin or plugins and set it in config.py 
 ```python
 BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
 ```
+
+## Tip : Start the bot in test mode (optional but it helps)
+
+You can start the bot with the "-t" command line parameter.
+It runs the bot in test mode, a kind of single user mode on pure console (no XMPP server involved here).
+
+It will prompt you :
+```
+# err.py -t
+[...]
+INFO:Plugin activation done.
+Talk to  me >> _
+```
+Then you can enter all the available commands and it will trust you as an admin.
+Combine it with the debug mode of an IDE and you have a super snappy environment to try out and debug your code. 
+
+## Writing a simple plugin
+
+Let say you want to make an helloWorld plugin.
 First define a class implementing BotPlugin with a method decorated by @botcmd as follow :
 
 _helloWorld.py_
