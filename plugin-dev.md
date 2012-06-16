@@ -100,7 +100,7 @@ It is useful to categorize a feature
     def basket_remove(self, mess, args):
         # it will respond to !basket remove
 ```
-
+Note: for backward compatibility it will also answer to !basket_add and !basket_remove
 
 ## Implementing a callback to listen to every messages in the chatrooms
 
