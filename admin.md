@@ -19,12 +19,6 @@ It is a list so you can elect several persons to be admin i.e
 BOT_ADMINS = ('14748_54169@chat.hipchat.com','23423_25673@chat.hipchat.com')
 ```
 
-## Startup the bot in daemon mode
-
-an err.sh helper is there as a base for you to implement a simple daemon.
-The principle is that it detach the process and loops when the bot restart.
-It is made so when the bot requires a refresh, it will automatically restart (typically when you update the bot or uninstall a plugin, the installations can be done in hot mode)
-
 ## Contact one 2 one the bot
 
 Invite the bot in your roster, it should accept you instantly.
