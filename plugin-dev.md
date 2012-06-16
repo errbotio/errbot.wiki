@@ -72,11 +72,35 @@ _plugin_example.py_
 
     class PluginExample(BotPlugin):
         @botcmd
-        def long_compute(self, mess, args):
+        def longcompute(self, mess, args):
             self.send(mess.getFrom(), "/me is computing ... ", message_type=mess.getType())
             [...] # long processing
             return "Done !"
 ```
+
+## make err split the arguments for you [v1.2.1]
+With the split_args_with argument to botcmd, you can specify a delimiter of the arguments and it will give you an array of strings instead of a string
+
+```python
+@botcmd(split_args_with=' ')
+    def action(self, mess, args):
+        # if you send it !action one two three
+        # args will be ['one', 'two', 'three']
+```
+
+## subcommands [v1.2.0]
+If you put an _ in the name of the function, err will create for you a subcommand.
+It is useful to categorize a feature
+
+```python
+@botcmd
+    def basket_add(self, mess, args):
+        # it will respond to !basket add
+
+    def basket_remove(self, mess, args):
+        # it will respond to !basket remove
+```
+
 
 ## Implementing a callback to listen to every messages in the chatrooms
 
