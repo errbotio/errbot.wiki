@@ -132,7 +132,7 @@ class PluginExample(BotPlugin):
 ```
 <a name="configuration"></a>
 ## Allow the admin to configure your plugin from the chat [v1.3.0]
-Err can keep for your plugin a simple python object for the configuration of your plugin.
+Err can keep a simple python object for the configuration of your plugin.
 I avoids asking for the admin to edit config.py, restart the bot...
 
 In order to enable this feature, you need to give a configuration template (ie. a config example) by overriding the get_configuration_template method, for example a plugin requesting a dictionary with 2 entries in there.
