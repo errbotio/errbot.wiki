@@ -1,5 +1,14 @@
-# Plugin Development
+## Content
+- [Add a development directory in the plugin searchpath](BOT_EXTRA_PLUGIN_DIR)
+- [Tip : Start the bot in test mode](testmode)
+- [Writing a simple plugin](helloworld)
+- [Sending a message asynchronously while computing a command](async)
+- [make err split the arguments for you [v1.2.1]](split_args_with)
+- [subcommands [v1.2.0]](subcommands)
+- [Version checking [v1.3.0]](min_err_version)
+- [Allow the admin to configure your plugin from the chat [v1.3.0]](configuration)
 
+<a name="BOT_EXTRA_PLUGIN_DIR"></a>
 ## Add a development directory in the plugin searchpath
 
 Make a directory to host your new plugin or plugins and set it in config.py 
@@ -7,6 +16,7 @@ Make a directory to host your new plugin or plugins and set it in config.py
 BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
 ```
 
+<a name="testmode"></a>
 ## Tip : Start the bot in test mode (optional but it helps)
 
 You can start the bot with the "-t" command line parameter.
@@ -22,6 +32,7 @@ Talk to  me >> _
 Then you can enter all the available commands and it will trust you as an admin.
 Combine it with the debug mode of an IDE and you have a super snappy environment to try out and debug your code. 
 
+<a name="helloworld"></a>
 ## Writing a simple plugin
 
 Let say you want to make an helloWorld plugin.
@@ -60,6 +71,7 @@ Then you can try it : **!hello**
 
 If something goes wrong to can inspect the last lines of the log instantly with **!taillog**
 
+<a name="async"></a>
 ## Sending a message asynchronously while computing a command
 
 Often, with commands that takes long, you want to be able to send some feedback to the user that the command is progressing.
@@ -78,6 +90,7 @@ _plugin_example.py_
             return "Done !"
 ```
 
+<a name="split_args_with"></a>
 ## make err split the arguments for you [v1.2.1]
 With the split_args_with argument to botcmd, you can specify a delimiter of the arguments and it will give you an array of strings instead of a string
 
@@ -88,6 +101,7 @@ With the split_args_with argument to botcmd, you can specify a delimiter of the 
         # args will be ['one', 'two', 'three']
 ```
 
+<a name="subcommands"></a>
 ## subcommands [v1.2.0]
 If you put an _ in the name of the function, err will create for you a subcommand.
 It is useful to categorize a feature
@@ -102,6 +116,7 @@ It is useful to categorize a feature
 ```
 Note: for backward compatibility it will also answer to !basket_add and !basket_remove
 
+<a name="min_err_version"></a>
 ## Version checking [v1.3.0]
 You can enforce a minimal and maximal version of err if you know that your plugin won't be compatible outside the range.
 You just have to define min_err_version and/or max_err_version as a property or field. Note: the version is inclusive.
@@ -115,7 +130,7 @@ class PluginExample(BotPlugin):
     min_err_version = '1.2.2'
     [...]
 ```
-
+<a name="configuration"></a>
 ## Allow the admin to configure your plugin from the chat [v1.3.0]
 Err can keep for your plugin a simple python object for the configuration of your plugin.
 I avoids asking for the admin to edit config.py, restart the bot...
@@ -172,6 +187,7 @@ class PluginExample(BotPlugin):
         super(PluginExample, self).configure(configuration)
 ```
 
+<a name="callback"></a>
 ## Implementing a callback to listen to every messages in the chatrooms
 
 You can add a specific callback that will be called on any message sent on the chatroom.
