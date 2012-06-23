@@ -1,12 +1,12 @@
 ## Content
-- [Add a development directory in the plugin searchpath](BOT_EXTRA_PLUGIN_DIR)
-- [Tip : Start the bot in test mode](testmode)
-- [Writing a simple plugin](helloworld)
-- [Sending a message asynchronously while computing a command](async)
-- [make err split the arguments for you [v1.2.1]](split_args_with)
-- [subcommands [v1.2.0]](subcommands)
-- [Version checking [v1.3.0]](min_err_version)
-- [Allow the admin to configure your plugin from the chat [v1.3.0]](configuration)
+- [Add a development directory in the plugin searchpath](#BOT_EXTRA_PLUGIN_DIR)
+- [Tip : Start the bot in test mode](#testmode)
+- [Writing a simple plugin](#helloworld)
+- [Sending a message asynchronously while computing a command](#async)
+- [make err split the arguments for you [v1.2.1]](#split_args_with)
+- [subcommands [v1.2.0]](#subcommands)
+- [Version checking [v1.3.0]](#min_err_version)
+- [Allow the admin to configure your plugin from the chat [v1.3.0]](#configuration)
 
 <a name="BOT_EXTRA_PLUGIN_DIR"></a>
 ## Add a development directory in the plugin searchpath
