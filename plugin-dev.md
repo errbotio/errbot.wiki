@@ -102,6 +102,76 @@ It is useful to categorize a feature
 ```
 Note: for backward compatibility it will also answer to !basket_add and !basket_remove
 
+## Version checking [v1.3.0]
+You can enforce a minimal and maximal version of err if you know that your plugin won't be compatible outside the range.
+You just have to define min_err_version and/or max_err_version as a property or field. Note: the version is inclusive.
+It MUST be defined as a string with 3 numbers dotted like '1.3.0'
+
+_plugin_example.py_
+```python
+from errbot.botplugin import BotPlugin
+
+class PluginExample(BotPlugin):
+    min_err_version = '1.2.2'
+    [...]
+```
+
+## Allow the admin to configure your plugin from the chat [v1.3.0]
+Err can keep for your plugin a simple python object for the configuration of your plugin.
+I avoids asking for the admin to edit config.py, restart the bot...
+
+In order to enable this feature, you need to give a configuration template (ie. a config example) by overriding the get_configuration_template method, for example a plugin requesting a dictionary with 2 entries in there.
+
+_plugin_example.py_
+```python
+from errbot.botplugin import BotPlugin
+
+class PluginExample(BotPlugin):
+    def get_configuration_template(self):
+        return {'ID_TOKEN' : '00112233445566778899aabbccddeeff', 'USERNAME':'changeme'}
+    
+```
+This is the minimal implementation.
+
+Then from the admin you will be able to request the default template with !config PluginExample.
+Then it will instruct you to do a !config PluginExample {'ID_TOKEN' : '00112233445566778899aabbccddeeff', 'USERNAME':'changeme'} with the real values in there.
+
+You will be able to recall the config set with again: !config PluginExample
+
+From within your code, your config will be in self.config
+
+```python
+    @botcmd
+    def mycommand(self, mess, args):
+        # oh I need my TOKEN !
+        token = self.config['ID_TOKEN'] # <- Note: this is already a real python dict here
+```
+
+But be careful, you might want to be more defensive towards the user input to be sure the plugin will run with it.
+For that, override the method configure.
+Note: if you have no configuration set yet, it will pass you None as parameter, you code has to take care of this case.
+Note 2: Don't forget to call super otherwise the framework will not store it.
+
+For example : 
+
+_plugin_example.py_
+```python
+from errbot.botplugin import BotPlugin
+
+class PluginExample(BotPlugin):
+    def configure(self, configuration):
+        if configuration: # if it is not configured ignore
+            if type(configuration) != dict:
+                super(PluginExample, self).configure(None)
+                raise Exception('Wrong configuration type')
+            if not configuration.has_key('ID_TOKEN') or not configuration.has_key('USERNAME'):
+                super(PluginExample, self).configure(None)
+                raise Exception('Wrong configuration type, it should contain ID_TOKEN and USERNAME')
+            if len(configuration) > 2:
+                raise Exception('What else did you try to insert in my config ?')
+        super(PluginExample, self).configure(configuration)
+```
+
 ## Implementing a callback to listen to every messages in the chatrooms
 
 You can add a specific callback that will be called on any message sent on the chatroom.
@@ -110,7 +180,6 @@ It is useful to react at specific keywords even the the bot is not called explic
 _plugin_example.py_
 ```python
 from errbot.botplugin import BotPlugin
-from errbot.jabberbot import botcmd
 
 class PluginExample(BotPlugin):
     def callback_message(self, conn, mess):
