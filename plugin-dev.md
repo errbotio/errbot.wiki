@@ -7,6 +7,7 @@
 - [subcommands [v1.2.0]](#subcommands)
 - [Version checking [v1.3.0]](#min_err_version)
 - [Allow the admin to configure your plugin from the chat [v1.3.0]](#configuration)
+- [Start a poller [v1.4.0]](#poller)
 
 <a name="BOT_EXTRA_PLUGIN_DIR"></a>
 ## Add a development directory in the plugin searchpath
@@ -203,4 +204,23 @@ class PluginExample(BotPlugin):
             self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
 ```
 
-       
+<a name="poller"></a>
+## Make the bot poll for a specific fonction [v1.4.0]
+
+Simply register your polling function at activation time:
+
+_plugin_example.py_
+```python
+from errbot.botplugin import BotPlugin
+import logging
+
+class PluginExample(BotPlugin):
+    def my_callback(self):
+        logging.debug('I am called every minute')
+
+    def activate(self):
+        super(PluginExample, self).activate()
+        self.start_poller(60, self.my_callback)
+```
+
+This is the simplest case. See Botplugin for added parameters, starting several pollers, stopping pollers etc ...
