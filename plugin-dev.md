@@ -178,10 +178,8 @@ class PluginExample(BotPlugin):
     def configure(self, configuration):
         if configuration: # if it is not configured ignore
             if type(configuration) != dict:
-                super(PluginExample, self).configure(None)
                 raise Exception('Wrong configuration type')
             if not configuration.has_key('ID_TOKEN') or not configuration.has_key('USERNAME'):
-                super(PluginExample, self).configure(None)
                 raise Exception('Wrong configuration type, it should contain ID_TOKEN and USERNAME')
             if len(configuration) > 2:
                 raise Exception('What else did you try to insert in my config ?')
