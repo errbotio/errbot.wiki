@@ -1,6 +1,6 @@
-# Err works well with google apps (custom domain)
-But you need first to tinker with you DNSes. 
-Go to http://www.olark.com/gtalk/check_srv
+Err works well with google apps (custom domain) but you need first to tinker with you DNSes. 
+
+Go to [http://www.olark.com/gtalk/check_srv](http://www.olark.com/gtalk/check_srv)
 
 And check your google domain. It will guide you into setting some SRV records if your domain is missing them.
 
