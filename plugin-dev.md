@@ -70,7 +70,7 @@ You can check if the plugin correctly load with the **!status** command.
 Then you can check if the hello command is correctly bound with **!help**.
 Then you can try it : **!hello**
 
-If something goes wrong to can inspect the last lines of the log instantly with **!taillog**
+If something goes wrong to can inspect the last lines of the log instantly with **!log tail**
 
 <a name="async"></a>
 ## Sending a message asynchronously while computing a command
