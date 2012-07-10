@@ -7,7 +7,8 @@ And check your google domain. It will guide you into setting some SRV records if
 Be sure you have activated gtalk on your domain and create a regular user.
 
 just put the login and password as usual for example for my gootz.net domain : 
-```BOT_IDENTITY = {
+```
+BOT_IDENTITY = {
 'username' : 'bot@gootz.net',
 'password' : 'xxxxxxxxx'
 }
