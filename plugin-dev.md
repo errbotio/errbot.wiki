@@ -6,7 +6,7 @@
 - [make err split the arguments for you [v1.2.1]](#split_args_with)
 - [subcommands [v1.2.0]](#subcommands)
 - [Version checking [v1.3.0]](#min_err_version)
-- [Allow the admin to configure your plugin from the chat [v1.3.0] with an improvement [v.1.4.1]](#configuration)
+- [Allow the admin to configure your plugin from the chat [v1.3.0] with an improvement [v1.4.1]](#configuration)
 - [Start a poller [v1.4.0]](#poller)
 
 <a name="BOT_EXTRA_PLUGIN_DIR"></a>
