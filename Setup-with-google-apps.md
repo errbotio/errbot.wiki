@@ -7,9 +7,10 @@ And check your google domain. It will guide you into setting some SRV records if
 Be sure you have activated gtalk on your domain and create a regular user.
 
 just put the login and password as usual for example for my gootz.net domain : 
-    BOT_IDENTITY = {
-    'username' : 'bot@gootz.net',
-    'password' : 'xxxxxxxxx'
-    }
+```BOT_IDENTITY = {
+'username' : 'bot@gootz.net',
+'password' : 'xxxxxxxxx'
+}
+```
 
 Go to gtalk, invite your bot (here bot@gootz.net), it answers that you need to add it to your roster but it is automatic. Do !help and yatta ! a bot on your google app domain !
