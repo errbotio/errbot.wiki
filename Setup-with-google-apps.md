@@ -4,7 +4,7 @@ Go to [http://www.olark.com/gtalk/check_srv](http://www.olark.com/gtalk/check_sr
 
 And check your google domain. It will guide you into setting some SRV records if your domain is missing them.
 
-Be sure you have activated gtalk on your domain and create a regular user.
+Be sure you have activated gtalk on your domain and created a regular user for your bot.
 
 just put the login and password as usual for example for my gootz.net domain : 
 ```
