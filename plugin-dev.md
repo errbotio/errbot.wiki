@@ -6,7 +6,7 @@
 - [make err split the arguments for you [v1.2.1]](#split_args_with)
 - [subcommands [v1.2.0]](#subcommands)
 - [Version checking [v1.3.0]](#min_err_version)
-- [Allow the admin to configure your plugin from the chat [v1.3.0]](#configuration)
+- [Allow the admin to configure your plugin from the chat [v1.3.0] with an improvement [v.1.4.1]](#configuration)
 - [Start a poller [v1.4.0]](#poller)
 
 <a name="BOT_EXTRA_PLUGIN_DIR"></a>
@@ -165,9 +165,11 @@ From within your code, your config will be in self.config
 ```
 
 [new in v1.4.1]
+
 Now the framework will do be default a strict check on structure and types or the config :
 by default it will do only a BASIC check. You need to override it if you want to do more complex checks.
-t will be called before the configure callback. Note if the config_template is None, it will never be called
+it will be called before the configure callback. Note if the config_template is None, it will never be called
+
 It means recusively:
 1. in case of a dictionary, it will check if all the entries and from the same type are there and not more
 2. in case of an array or tuple, it will assume array members of the same type of first element of the template (no mix typed is supported)
@@ -180,6 +182,7 @@ def check_configuration(self, configuration):
 ```
 
 [otherwise if you are still on v1.3.0 you need to do that....]
+
 But be careful, you might want to be more defensive towards the user input to be sure the plugin will run with it.
 For that, override the method configure.
 Note: if you have no configuration set yet, it will pass you None as parameter, you code has to take care of this case.
