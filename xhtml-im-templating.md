@@ -2,8 +2,8 @@ Err supports jinja2 templates for xhtml-im.
 
 For the impatients, here is a cookbook.
 
-1. You need to create a "templates" directory in the root of your plugin repo.
-2. In there you need to create a template (ending with .html) that inherits from "base" :
+ 1. You need to create a "templates" directory in the root of your plugin repo.
+ 2. In there you need to create a template (ending with .html) that inherits from "base" :
 
 _example.html_
 ```html
@@ -15,7 +15,7 @@ _example.html_
 {% endblock %}
 ```
 
-3. Adapt your command to use the template by adding the template parameter to the @botcmd decorator with the template filename without .html and change the return type of your command with a dictionary of the variables you want to pass to your template.
+ 3. Adapt your command to use the template by adding the template parameter to the @botcmd decorator with the template filename without .html and change the return type of your command with a dictionary of the variables you want to pass to your template.
 
 _plugin.py_
 ```python
@@ -24,9 +24,9 @@ def test(self, mess, args):
     return {'name': 'gbin'}
 ```
 
-5. What ? That's it ! Err will automagically produce a pure text version of your message for the non-html clients.
+ 5. What ? That's it ! Err will automagically produce a pure text version of your message for the non-html clients.
 
-6. For more info about what you can do, read this on.
+ 6. For more info about what you can do, read this on.
 
 For more information about what html is supported in the messages you can check [xep-0071](http://xmpp.org/extensions/xep-0071.html)
 
