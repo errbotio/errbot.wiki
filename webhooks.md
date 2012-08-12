@@ -20,7 +20,7 @@ def test(self, incoming_request):
     return "OK"
 ```
 
-This will listen to POST request on http://yourserver.com/test/, and return "OK" in the response body.
+This will listen to POST requests on http://yourserver.com/test/, and return "OK" in the response body.
 
 Note1: if you don't return or return None, the framework will assume an empty 200 response.
 
