@@ -23,4 +23,5 @@ def test(self, incoming_request):
 This will listen to POST request on http://yourserver.com/test/, and return "OK" in the response body.
 
 Note1: if you don't return or return None, the framework will assume an empty 200 response.
+
 Note2: if the incoming request is of mimetype json, the framework will parse it and incoming_request will be the parsed json structure directly
