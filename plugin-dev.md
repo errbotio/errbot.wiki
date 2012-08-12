@@ -8,6 +8,7 @@
 - [Version checking [v1.3.0]](#min_err_version)
 - [Allow the admin to configure your plugin from the chat [v1.3.0] with an improvement [v1.4.1]](#configuration)
 - [Start a poller [v1.4.0]](#poller)
+- [Serve HTML from your plugin with xhtml-im templating](xhtml-im-templating)
 
 <a name="BOT_EXTRA_PLUGIN_DIR"></a>
 ## Add a development directory in the plugin searchpath
