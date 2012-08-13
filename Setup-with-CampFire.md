@@ -1,6 +1,6 @@
-1. Create a user for your bot
+**1.** Create a user for your bot
 
-2. Adapt your config with at least those parameters :
+**2.** Adapt your config with at least those parameters :
 
 ```python
 # CAMPFIRE
@@ -16,7 +16,7 @@ BOT_ADMINS = ('Guillaume Binet',)
 
 Where companysub is the first part of the access URL you use like http://companysub.campfirenow.com/
 
-3. Start Err with the -C parameter (campfire backend)
+**3.** Start Err with the -C parameter (campfire backend)
 
 Note: There are few limitation with CampFire, 
 - it doesn't support HTML, so all your HTML templates will be converted to pure text.
