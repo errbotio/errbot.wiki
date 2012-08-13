@@ -5,7 +5,7 @@ err or condensed er² and pronounced "R2" is a chatbot that allows you and your 
 By integrating such a bot in a team chatroom, you can ease the communication by showing real time query / results while chatting, share monitoring alerts, integrate the chat with other tools in your company.
 
 ## Content
-- [Setup](Setup)
-- [Basic Usage](Basic-Usage)
-- [Administrate the Bot](Administration)
-- [Make your very own plugin](plugin-dev)
+- [Setup](wiki/Setup)
+- [Basic Usage](wiki/Basic-Usage)
+- [Administrate the Bot](wiki/Administration)
+- [Make your very own plugin](wiki/plugin-dev)
