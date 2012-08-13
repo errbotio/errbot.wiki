@@ -1,3 +1,5 @@
+You currently have 3 possibilities to setup your Err instance.
+
 ## Jabber/XMPP Server
 
 See the main [README](https://github.com/gbin/err/blob/master/README.rst)
