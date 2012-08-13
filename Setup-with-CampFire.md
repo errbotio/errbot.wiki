@@ -12,7 +12,10 @@ BOT_IDENTITY = {
 ```
 
 Don't forget to update the list of people allowed to administer the Bot, it uses the full name as ID for now :
+
+```python
 BOT_ADMINS = ('Guillaume Binet',)
+```
 
 Where companysub is the first part of the access URL you use like http://companysub.campfirenow.com/
 
@@ -21,5 +24,4 @@ Where companysub is the first part of the access URL you use like http://company
 Note: There are few limitation with CampFire, 
 - it doesn't support HTML, so all your HTML templates will be converted to pure text.
 - it doesn't seem to support one 2 one messages so Administration is enabled from rooms with a weak security of name matching.
-
 
