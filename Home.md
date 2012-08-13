@@ -8,3 +8,4 @@ By integrating such a bot in a team chatroom, you can ease the communication by 
 - [Setup](Setup)
 - [Basic Usage](Basic-Usage)
 - [Administrate the Bot](Administration)
+- [Make your very own plugin](plugin-dev)
