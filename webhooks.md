@@ -19,7 +19,7 @@ Now all you need to do for a plugin of yours to listen to a specific URI is to a
 _plugin.py_
 ```python
 from errbot.builtins.webserver import webhook
-@webhook(r'/test/')
+@webhook
 def test(self, incoming_request):
     logging.debug(repr(incoming_request))
     return "OK"
@@ -30,6 +30,18 @@ This will listen to POST requests on http://yourserver.com/test/, and return "OK
 Note1: if you don't return or return None, the framework will assume an empty 200 response.
 
 Note2: if the incoming request is of mimetype json, the framework will parse it and incoming_request will be the parsed json structure directly
+
+### A webhook with a custom URI pattern 
+
+_plugin.py_
+```python
+from errbot.builtins.webserver import webhook
+@webhook(r'/custom_uri/.*/')
+def test(self, incoming_request):
+    logging.debug(repr(incoming_request))
+    return "OK"
+```
+Same as above except that everything that matches the pattern of the regular expression r'/custom_uri/.*/' will callback your method.
 
 ### A webhook for form encoded posts (for example the "application/x-www-form-urlencoded" mimetype)
 
