@@ -1,0 +1,10 @@
+## Introduction
+
+err or condensed er² and pronounced "R2" is a chatbot that allows you and your team to interact live with it in a chatroom with preprogrammed commands (like !weather), arbitrary text in the conversation or external events (webhooks, results of a polling).
+
+By integrating such a bot in a team chatroom, you can ease the communication by showing real time query / results while chatting, share monitoring alerts, integrate the chat with other tools in your company.
+
+## Content
+- [Setup](Setup)
+- [Basic Usage](Basic-Usage)
+- [Administrate the Bot](Administration)
