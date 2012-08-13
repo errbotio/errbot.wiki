@@ -1,3 +1,5 @@
+This feature is available for versions 1.5.1+
+
 Err supports jinja2 templates for xhtml-im.
 
 For the impatients, here is a cookbook.
