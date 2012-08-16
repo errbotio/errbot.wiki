@@ -224,7 +224,7 @@ class PluginExample(BotPlugin):
 ```
 
 <a name="poller"></a>
-## Make the bot poll for a specific fonction [v1.4.0]
+## Make the bot poll for a specific function [v1.4.0]
 
 Simply register your polling function at activation time:
 
