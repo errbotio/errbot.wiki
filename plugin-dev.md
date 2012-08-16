@@ -2,6 +2,7 @@
 - [Add a development directory in the plugin searchpath](#BOT_EXTRA_PLUGIN_DIR)
 - [Tip : Start the bot in test mode](#testmode)
 - [Writing a simple plugin](#helloworld)
+- [imports for versions before 1.6.0] (#deprecation)
 - [Sending a message asynchronously while computing a command](#async)
 - [make err split the arguments for you [v1.2.1]](#split_args_with)
 - [subcommands [v1.2.0]](#subcommands)
@@ -42,8 +43,7 @@ First define a class implementing BotPlugin with a method decorated by @botcmd a
 
 _helloWorld.py_
 ```python
-from errbot.botplugin import BotPlugin
-from errbot.jabberbot import botcmd
+from errbot import BotPlugin, botcmd # Note: if you use a version < 1.6.0 see below.
 
 class HelloWorld(BotPlugin):
     @botcmd                               # this tag this method as a command
@@ -73,6 +73,15 @@ Then you can try it : **!hello**
 
 If something goes wrong to can inspect the last lines of the log instantly with **!log tail**
 
+<a name="deprecation"></a>
+## imports for versions before 1.6.0
+
+```python
+from errbot.botplugin import BotPlugin
+from errbot.jabberbot import botcmd
+```
+Actually those still work under 1.6 but they will generate a deprecation warning.
+
 <a name="async"></a>
 ## Sending a message asynchronously while computing a command
 
@@ -81,8 +90,7 @@ You can use the helper send to achieve that.
 
 _plugin_example.py_
 ```python
-    from errbot.botplugin import BotPlugin
-    from errbot.jabberbot import botcmd
+    from errbot import BotPlugin, botcmd
 
     class PluginExample(BotPlugin):
         @botcmd
@@ -126,7 +134,7 @@ It MUST be defined as a string with 3 numbers dotted like '1.3.0'
 
 _plugin_example.py_
 ```python
-from errbot.botplugin import BotPlugin
+from errbot import BotPlugin
 
 class PluginExample(BotPlugin):
     min_err_version = '1.2.2'
@@ -142,7 +150,7 @@ In order to enable this feature, you need to give a configuration template (ie. 
 
 _plugin_example.py_
 ```python
-from errbot.botplugin import BotPlugin
+from errbot import BotPlugin
 
 class PluginExample(BotPlugin):
     def get_configuration_template(self):
@@ -193,7 +201,7 @@ For example :
 
 _plugin_example.py_
 ```python
-from errbot.botplugin import BotPlugin
+from errbot import BotPlugin
 
 class PluginExample(BotPlugin):
     def configure(self, configuration):
@@ -215,7 +223,7 @@ It is useful to react at specific keywords even the the bot is not called explic
 
 _plugin_example.py_
 ```python
-from errbot.botplugin import BotPlugin
+from errbot import BotPlugin
 
 class PluginExample(BotPlugin):
     def callback_message(self, conn, mess):
@@ -230,7 +238,7 @@ Simply register your polling function at activation time:
 
 _plugin_example.py_
 ```python
-from errbot.botplugin import BotPlugin
+from errbot import BotPlugin
 import logging
 
 class PluginExample(BotPlugin):
