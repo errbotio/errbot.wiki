@@ -2,7 +2,7 @@
 - [Add a development directory in the plugin searchpath](#BOT_EXTRA_PLUGIN_DIR)
 - [Tip : Start the bot in test mode](#testmode)
 - [Writing a simple plugin](#helloworld)
-- [imports for versions before 1.6.0] (#deprecation)
+- [imports for versions [<v1.6.x]] (#deprecation)
 - [Sending a message asynchronously while computing a command](#async)
 - [make err split the arguments for you [v1.2.1]](#split_args_with)
 - [subcommands [v1.2.0]](#subcommands)
@@ -10,6 +10,7 @@
 - [Allow the admin to configure your plugin from the chat [v1.3.0] with an improvement [v1.4.1]](#configuration)
 - [Start a poller [v1.4.0]](#poller)
 - [Serve HTML from your plugin with xhtml-im templating [v1.5.1]](xhtml-im-templating)
+- [Webhooks [v1.6.0]](Webhooks)
 
 <a name="BOT_EXTRA_PLUGIN_DIR"></a>
 ## Add a development directory in the plugin searchpath
@@ -74,13 +75,15 @@ Then you can try it : **!hello**
 If something goes wrong to can inspect the last lines of the log instantly with **!log tail**
 
 <a name="deprecation"></a>
-## imports for versions before 1.6.0
+## imports for versions [<v1.6.x]
+
+For v1.0.0 to v1.5.1:
 
 ```python
 from errbot.botplugin import BotPlugin
 from errbot.jabberbot import botcmd
 ```
-Actually those still work under 1.6 but they will generate a deprecation warning.
+Actually those still work under 1.6.x but they will generate a deprecation warning.
 
 <a name="async"></a>
 ## Sending a message asynchronously while computing a command
