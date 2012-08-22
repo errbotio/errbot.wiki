@@ -1,3 +1,6 @@
+As of [1.6.1] you need to independently install pyfire dependency before using this backend:
+**0.** pip install pyside
+
 **1.** Create a user for your bot
 
 **2.** Adapt your config with at least those parameters :
