@@ -1,20 +1,20 @@
-# Just what is Sentry, anyway?
-
-From the [official website](https://www.getsentry.com/about/)
+According to the [official website](https://www.getsentry.com/about/)...
 > Sentry is an event logging platform primarily focused on capturing and aggregating exceptions.
 >
 > It was originally conceived at DISQUS in early 2010 to solve exception logging within a Django application. Since then it has grown to support many popular languages and platforms, including Python, PHP, Java, Ruby, Node.js, and even JavaScript.
 
-And the [official documentation](http://sentry.readthedocs.org/en/latest/index.html)
+### Come again? Just what is Sentry, exactly?
+
+The [official documentation](http://sentry.readthedocs.org/en/latest/index.html) explains it better
 > Sentry is a realtime event logging and aggregation platform. At its core it specializes in monitoring errors and extracting all the information needed to do a proper post-mortem without any of the hassle of the standard user feedback loop.
 
 If that sounds like something you'd want to gift your precious Err instance with, then do keep on reading :)
  
-# Setting up Sentry itself
+## Setting up Sentry itself
 
 Installing and configuring sentry is beyond the scope of this document. However, you two options. You can either get a [hosted account](https://www.getsentry.com/pricing/), or grab the code and [run your own server](http://sentry.readthedocs.org/en/latest/index.html) instead.
 
-# Configuring Err to use Sentry
+## Configuring Err to use Sentry
   
 Once you have an instance of Sentry available, you'll probably want to create a team specifically for Err first.
  
