@@ -1,4 +1,4 @@
-You currently have 3 possibilities to setup your Err instance.
+You currently have 4 possibilities to setup your Err instance.
 
 ## Jabber/XMPP Server
 
@@ -13,3 +13,7 @@ See [Setup with Google Apps](Setup-with-Google-Apps) for details.
 ## CampFire Backend
 
 See [Setup with CampFire](Setup-with-CampFire).
+
+## IRC Backend
+
+Currently undocumented 
