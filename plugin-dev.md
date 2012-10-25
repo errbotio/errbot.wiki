@@ -230,7 +230,7 @@ from errbot import BotPlugin
 
 class PluginExample(BotPlugin):
     def callback_message(self, conn, mess):
-        if mess.find('cookie'):
+        if str(mess).find('cookie'):
             self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
 ```
 
