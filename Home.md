@@ -9,4 +9,6 @@ By integrating such a bot in a team chatroom, you can ease the communication by 
 - [Basic Usage](wiki/Basic-Usage)
 - [Administrate the Bot](wiki/Administration)
 - [Make your very own plugin](wiki/plugin-dev)
-- [Contribute to Err !](wiki/Roadmap)
+- Contribute to Err !
+    - [Environment](wiki/Err-development-environment)
+    - [Roadmap](wiki/Roadmap)
