@@ -9,6 +9,7 @@
 - [Version checking [v1.3.0]](#min_err_version)
 - [Allow the admin to configure your plugin from the chat [v1.3.0] with an improvement [v1.4.1]](#configuration)
 - [Start a poller [v1.4.0]](#poller)
+- [Implementing a callback to listen to every messages in the chatrooms](#callback)
 - [Serve HTML from your plugin with xhtml-im templating [v1.5.1]](xhtml-im-templating)
 - [Webhooks [v1.6.0]](Webhooks)
 
