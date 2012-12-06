@@ -1,6 +1,5 @@
 ## Content
-- [Add a development directory in the plugin searchpath](#BOT_EXTRA_PLUGIN_DIR)
-- [Tip : Start the bot in test mode](#testmode)
+- [Tips before you get started](#tips_before_you_start)
 - [Writing a simple plugin](#helloworld)
 - [imports for versions [<v1.6.x]] (#deprecation)
 - [Sending a message asynchronously while computing a command](#async)
@@ -13,16 +12,16 @@
 - [Serve HTML from your plugin with xhtml-im templating [v1.5.1]](xhtml-im-templating)
 - [Webhooks [v1.6.0]](Webhooks)
 
-<a name="BOT_EXTRA_PLUGIN_DIR"></a>
-## Add a development directory in the plugin searchpath
+<a name="tips_before_you_start"></a>
+## Tips before you get started
+### Add a development directory in the plugin searchpath
 
 Make a directory to host your new plugin or plugins and set it in config.py 
 ```python
 BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
 ```
 
-<a name="testmode"></a>
-## Tip : Start the bot in test mode (optional but it helps)
+### Start the bot in test mode (optional but it helps)
 
 You can start the bot with the "-t" command line parameter.
 It runs the bot in test mode, a kind of single user mode on pure console (no XMPP server involved here).
@@ -36,6 +35,10 @@ Talk to  me >> _
 ```
 Then you can enter all the available commands and it will trust you as an admin.
 Combine it with the debug mode of an IDE and you have a super snappy environment to try out and debug your code. 
+
+### Use our plugin skeleton
+
+We've written a [minimal plugin](https://github.com/zoni/err-skeleton) which shows the basic layout of a simple plugin. Save yourself some time by using this template as a starting point.
 
 <a name="helloworld"></a>
 ## Writing a simple plugin
