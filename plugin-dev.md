@@ -234,7 +234,7 @@ from errbot import BotPlugin
 
 class PluginExample(BotPlugin):
     def callback_message(self, conn, mess):
-        if str(mess).find('cookie'):
+        if mess.getBody().find('cookie') != -1:
             self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
 ```
 
