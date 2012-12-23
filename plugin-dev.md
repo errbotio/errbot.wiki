@@ -237,6 +237,7 @@ class PluginExample(BotPlugin):
         if mess.getBody().find('cookie') != -1:
             self.send(mess.getFrom(), "What what somebody said cookie !?", message_type=mess.getType())
 ```
+_Note: Up to and including version 1.6.7, Err suffered from a [bug](https://github.com/gbin/err/issues/98) where this could cause an infinite loop when called from within a MUC_
 
 <a name="poller"></a>
 ## Make the bot poll for a specific function [v1.4.0]
