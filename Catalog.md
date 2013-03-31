@@ -109,15 +109,27 @@ Feel free to add you own plugin to the list, just fork err and add your repo url
 ```
 !endpoll: Show results and End poll
 !newpoll: Start a new poll
-   ie. !newpoll Where do you want to eat today ?
+   e.g. !newpoll Where do you want to eat today ?
 !poll: display the currently running poll
 !polloption: Add a poll option to the currently running poll
-   ie. !polloption Pizza
+   e.g. !polloption Pizza
 !vote: vote for you favorite option in the poll
-   ie. vote 1
+   e.g. vote 1
 ```
 
 ### DevOpsBorat: 
+```
 !borat: (undocumented)
 !jesus: (undocumented)
 !yoda: (undocumented)
+```
+
+### MarkovBot: A markov chain text generator
+```
+!complete: Try to complete a sentence
+!gendbfromfile: Generate markov chain word database based on local file
+!gendbfromstring: Generate markov chain word database based on given string
+   ie. !gendbfromstring Ask me about LOOM!
+!gendbfromurl: Generate markov chain word database based on contents of url
+!talk: Generate a sentence based on database
+```
