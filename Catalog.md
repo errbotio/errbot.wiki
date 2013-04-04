@@ -131,5 +131,6 @@ Feel free to add you own plugin to the list, just fork err and add your repo url
 !gendbfromstring: Generate markov chain word database based on given string
    ie. !gendbfromstring Ask me about LOOM!
 !gendbfromurl: Generate markov chain word database based on contents of url
+!setsentencesep: Specify how to detect sentence borders
 !talk: Generate a sentence based on database
 ```
