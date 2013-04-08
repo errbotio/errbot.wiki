@@ -134,3 +134,10 @@ Feel free to add you own plugin to the list, just fork err and add your repo url
 !setsentencesep: Specify how to detect sentence borders
 !talk: Generate a sentence based on database
 ```
+
+### FaustBot: Random Lines of Goethe's "Faust: Der Tragödie erster Teil"
+```
+!faust: random line
+!faust [1..4612]: specific line
+!faust [-4612..-1]: specific line, counting from the back
+```
