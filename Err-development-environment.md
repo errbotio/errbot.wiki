@@ -22,7 +22,7 @@ config.py will be loaded first then any parameter in those specific one will ove
 
 ### Making a CI internally for Err
 
-Err is using travis-ci to test your branches but if you want to setup a testing environment locally you can use Tox.
+Err is using travis-ci to test your branches but if you want to setup a testing environment locally you can use [Tox](http://testrun.org/tox/latest//).
 Just add this setup file in the root directory.
 
 tox.ini
