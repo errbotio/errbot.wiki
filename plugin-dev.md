@@ -23,12 +23,12 @@ BOT_EXTRA_PLUGIN_DIR = '/home/path/to/plugin/root'
 
 ### Start the bot in test mode (optional but it helps)
 
-You can start the bot with the "-t" command line parameter.
+You can start the bot with the "-T" command line parameter.
 It runs the bot in test mode, a kind of single user mode on pure console (no XMPP server involved here).
 
 It will prompt you :
 ```
-# err.py -t
+# err.py -T
 [...]
 INFO:Plugin activation done.
 Talk to  me >> _
