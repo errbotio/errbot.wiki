@@ -3,6 +3,7 @@
 - [Writing a simple plugin](#helloworld)
 - [imports for versions [<v1.6.x]] (#deprecation)
 - [Returning multiple responses](#yield)
+- [Sending a message to a specific user or MUC](#send)
 - [make err split the arguments for you [v1.2.1]](#split_args_with)
 - [subcommands [v1.2.0]](#subcommands)
 - [Version checking [v1.3.0]](#min_err_version)
@@ -109,12 +110,24 @@ _plugin_example.py_
             yield "Waking up"
 ```
 
+<a name="send"></a>
+## Sending a message to a specific user or MUC
+
+Sometimes, you may wish to send a message to a specific user or a groupchat, for example from pollers or on webhook events. You can do this with `self.send()`:
+
+```python
+# To send to a user
+self.send("user@host.tld/resource", "Boo! Bet you weren't expecting me, were you?", message_type="chat")
+# Or to send to a MUC
+self.send("conference.host.tld/room", "Boo! Bet you weren't expecting me, were you?", message_type="groupchat")
+```
+
 <a name="split_args_with"></a>
 ## make err split the arguments for you [v1.2.1]
 With the split_args_with argument to botcmd, you can specify a delimiter of the arguments and it will give you an array of strings instead of a string
 
 ```python
-@botcmd(split_args_with=' ')
+    @botcmd(split_args_with=' ')
     def action(self, mess, args):
         # if you send it !action one two three
         # args will be ['one', 'two', 'three']
@@ -126,7 +139,7 @@ If you put an _ in the name of the function, err will create for you a subcomman
 It is useful to categorize a feature
 
 ```python
-@botcmd
+    @botcmd
     def basket_add(self, mess, args):
         # it will respond to !basket add
 
