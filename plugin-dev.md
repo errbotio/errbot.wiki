@@ -2,7 +2,7 @@
 - [Tips before you get started](#tips_before_you_start)
 - [Writing a simple plugin](#helloworld)
 - [imports for versions [<v1.6.x]] (#deprecation)
-- [Sending a message asynchronously while computing a command](#async)
+- [Returning multiple responses](#yield)
 - [make err split the arguments for you [v1.2.1]](#split_args_with)
 - [subcommands [v1.2.0]](#subcommands)
 - [Version checking [v1.3.0]](#min_err_version)
@@ -89,22 +89,25 @@ from errbot.jabberbot import botcmd
 ```
 Actually those still work under 1.6.x but they will generate a deprecation warning.
 
-<a name="async"></a>
-## Sending a message asynchronously while computing a command
+<a name="yield"></a>
+## Returning multiple responses
 
 Often, with commands that takes long, you want to be able to send some feedback to the user that the command is progressing.
-You can use the helper send to achieve that.
+Instead of using a single `return` statement you can use `yield` statements for every line of output you wish to send to the user.
+
+For example, in the following example, the output will be "Going to sleep", followed by a 10 second wait, followed by "Waking up".
 
 _plugin_example.py_
 ```python
     from errbot import BotPlugin, botcmd
+    from time import sleep
 
     class PluginExample(BotPlugin):
         @botcmd
         def longcompute(self, mess, args):
-            self.send(mess.getFrom(), "/me is computing ... ", message_type=mess.getType())
-            [...] # long processing
-            return "Done !"
+            yield "Going to sleep"
+            sleep(10)
+            yield "Waking up"
 ```
 
 <a name="split_args_with"></a>
