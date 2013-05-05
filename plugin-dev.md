@@ -90,7 +90,7 @@ from errbot.jabberbot import botcmd
 Actually those still work under 1.6.x but they will generate a deprecation warning.
 
 <a name="yield"></a>
-## Returning multiple responses
+## Returning multiple responses [v2.0.0]
 
 Often, with commands that takes long, you want to be able to send some feedback to the user that the command is progressing.
 Instead of using a single `return` statement you can use `yield` statements for every line of output you wish to send to the user.
