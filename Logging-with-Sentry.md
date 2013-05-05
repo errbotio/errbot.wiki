@@ -12,7 +12,7 @@ If that sounds like something you'd want to gift your precious Err instance with
  
 ## Setting up Sentry itself
 
-Installing and configuring sentry is beyond the scope of this document. However, you two options. You can either get a [hosted account](https://www.getsentry.com/pricing/), or grab the code and [run your own server](http://sentry.readthedocs.org/en/latest/index.html) instead.
+Installing and configuring sentry is beyond the scope of this document. However, there are two options available to you. You can either get a [hosted account](https://www.getsentry.com/pricing/), or grab the code and [run your own server](http://sentry.readthedocs.org/en/latest/index.html) instead.
 
 ## Configuring Err to use Sentry
   
