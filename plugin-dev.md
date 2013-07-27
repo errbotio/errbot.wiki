@@ -280,7 +280,7 @@ This is the simplest case. See Botplugin for added parameters, starting several 
 
 ## Specify the python compatibility of a plugin [v2.0.0]
 
-Since 2.0.0 is Python 3 compatible, you need to be able to specify on which version of python your plugin can run.
+Since v2.0.0 Err is Python 3 compatible so you need to be able to specify on which version of python your plugin can run for forward and backward compatibility.
 
 In your .plug file you need to add a section Python with the entry Version in it like this :
 ```ini
