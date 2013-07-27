@@ -300,4 +300,4 @@ The value of Version can be :
 - **2+** for Python 2 and 3 plugin
 - **3** for Python 3 plugin
 
-It is highly recommended to make your plugin compatible with 2 and 3. You can use the tool <a href="https://pypi.python.org/pypi/six/">Six</a> to help you do that.
+It is highly recommended to make your plugin compatible with 2 and 3 during the transition. You can use the tool <a href="https://pypi.python.org/pypi/six/">Six</a> to help you do that.
