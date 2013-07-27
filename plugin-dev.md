@@ -12,7 +12,7 @@
 - [Implementing a callback to listen to every messages in the chatrooms](#callback)
 - [Serve HTML from your plugin with xhtml-im templating [v1.5.1]](xhtml-im-templating)
 - [Webhooks [v1.6.0]](Webhooks)
-- [Python version [v2.0.0]](Python)
+- [Python version [v2.0.0]](#python)
 
 <a name="tips_before_you_start"></a>
 ## Tips before you get started
