@@ -12,6 +12,7 @@
 - [Implementing a callback to listen to every messages in the chatrooms](#callback)
 - [Serve HTML from your plugin with xhtml-im templating [v1.5.1]](xhtml-im-templating)
 - [Webhooks [v1.6.0]](Webhooks)
+- [Python version [v2.0.0]](Python)
 
 <a name="tips_before_you_start"></a>
 ## Tips before you get started
@@ -274,3 +275,29 @@ class PluginExample(BotPlugin):
 ```
 
 This is the simplest case. See Botplugin for added parameters, starting several pollers, stopping pollers etc ...
+
+<a name="python"></a>
+
+## Specify the python compatibility of a plugin [v2.0.0]
+
+Since 2.0.0 is Python 3 compatible, you need to be able to specify on which version of python your plugin can run.
+
+In your .plug file you need to add a section Python with the entry Version in it like this :
+```ini
+[Core]
+Name = HelloWorld
+Module = helloWorld
+    
+[Documentation]
+Description = let's say hello !
+
+[Python]
+Version = 2
+```
+
+The value of Version can be :
+2 for Python 2 only plugin
+2+ for Python 2 and 3 plugin
+3 for Python 3 plugin
+
+It is highly recommended to make your plugin compatible with 2 and 3. You can use the tool <a href="https://pypi.python.org/pypi/six/">Six</a> to help you do that.
