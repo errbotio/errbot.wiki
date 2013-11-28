@@ -370,6 +370,7 @@ The ``mycommand_helper`` method does not need any information stored on the bot 
 Such methods can be tested very easily, without needing a bot:
 
 ```python
+import unittest
 import myplugin
 
 class MyPluginTests(unittest.TestCase):
@@ -456,6 +457,7 @@ class MyPlugin(BotPlugin):
 *test_myplugin.py*:
 
 ```python
+import unittest
 import myplugin
 from errbot.backends.test import FullStackTest, pushMessage, popMessage
 from errbot import plugin_manager
