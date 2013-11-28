@@ -500,4 +500,9 @@ class MyPluginInstanceMethodTests(FullStackTest):
         expected = "This is another awesome command"
         result = plugin.mycommand_another_helper()
         self.assertEqual(result, expected)
+
+if __name__ == '__main__':
+        unittest.main()
 ```
+
+You can now simply run ``python test_myplugin.py`` to execute the tests.
