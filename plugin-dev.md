@@ -13,6 +13,7 @@
 - [Serve HTML from your plugin with xhtml-im templating [v1.5.1]](xhtml-im-templating)
 - [Webhooks [v1.6.0]](Webhooks)
 - [Python version [v2.0.0]](#python)
+- [Testing your plugin](#testing)
 
 <a name="tips_before_you_start"></a>
 ## Tips before you get started
@@ -301,3 +302,200 @@ The value of Version can be :
 - **3** for Python 3 plugin
 
 It is highly recommended to make your plugin compatible with 2 and 3 during the transition. You can use the tool <a href="https://pypi.python.org/pypi/six/">Six</a> to help you do that.
+
+<a name="testing"></a>
+## Testing your plugin
+
+Just as Err has tests that validates that it behaves correctly so should your plugin. Err is tested using Python's ``unittest`` module and because we already provide some utilities for that we highly advise you to use ``unittest`` too.
+
+### Interacting with the bot
+Lets go for an example, *myplugin.py*:
+
+```python
+from errbot import BotPlugin, botcmd
+
+class MyPlugin(BotPlugin):
+    @botcmd(split_args_with=None)
+    def mycommand(self, message, args):
+        return "This is my awesome command"
+
+```
+
+This does absolutely nothing shocking, but how do you test it? We need to interact with the bot somehow, send it ``!command`` and validate the reply. Fortunatly Err provides some help.
+
+Our test, *test_myplugin.py*:
+
+```python
+from errbot.backends.test import FullStackTest, pushMessage, popMessage
+
+class MyPluginTests(FullStackTest):
+    def setUp(self):
+        me = os.path.dirname(os.path.realpath(os.path.abspath(__file__)))
+        # Adding /la/bla to path is needed because of the path mangling
+        # FullStackTest does on extra_test_file.
+        plugin_dir = os.path.join(me, 'la', 'bla')
+        super(MyPluginTests, self).setUp(extra_test_file=plugin_dir)
+
+    def test_command(self):
+        pushMessage('!command')
+        self.assertIn('This is my awesome command', popMessage())
+```
+
+Lets walk through this line for line. Firs of all, we import ``FullStackTest``, ``pushMessage`` and ``popMessage`` from the backends tests, there allow us to spin up a bot for testing purposes and interact with the message queue.
+
+Then we define our own test class subclassing from FullStackTest so we get a bot. We define our own ``setUp()`` method because we need to pass the current directory we're executing from to ``FullStackTest`` so that it knows to add that directory to the bot's plugin path.
+
+After that we define our first ``test_``method which simply sends a command to the bot using ``pushMessage()`` and then asserts that the response we expect, ``This is my awesome command`` is in the message we receive from the bot which we get by calling ``popMessage()``.
+
+### Helper methods
+Often enough you'll have methods in your plugins that do things for you that are not decorated with ``@botcmd`` since the user never calls out to these methods directly.
+
+Such helper methods can be either instance methods, methods that take ``self`` as the first argument becaus they need access to data stored on the bot or class or static methods, decorated with either ``@classmethod`` or ``@staticmethod``.
+
+```python
+class MyPlugin(BotPlugin):
+    @botcmd(split_args_with=None)
+    def mycommand(self, message, args):
+        return mycommand_helper()
+
+    @staticmethod
+    def mycommand_helper():
+        return "This is my awesome command"
+```
+
+The ``mycommand_helper`` method does not need any information stored on the bot whatsoever or any other bot state, it can function standalone but it makes sense organisation-wise to have it be a member of the ``MyPlugin`` class.
+
+Such methods can be tested very easily, without needing a bot:
+
+```python
+import myplugin
+
+class MyPluginTests(unittest.TestCase):
+
+    def test_mycommand_helper(self):
+        expected = "This is my awesome command"
+        result = myplugin.MyPlugin.mycommand_helper()
+        self.assertEqual(result, expected)
+```
+
+Here we simply import ``myplugin`` and since it's a ``@staticmethod`` we can directly access it through ``myplugin.MyPlugin.method()``.
+
+Sometimes however a helper method needs information stored on the bot or manipulate some of that so you declare an instance method instead:
+
+```python
+class MyPlugin(BotPlugin):
+    @botcmd(split_args_with=None)
+    def mycommand(self, message, args):
+        return mycommand_helper()
+
+    def mycommand_helper(self):
+        return "This is my awesome command"
+```
+
+Now what? We can't access the method directly anymore because we need an instance of the bot and the plugin and we can't just send ``!mycommand_helper`` to the bot, it's not a bot command (and if it were it would be ``!mycommand helper`` anyway).
+
+What we need now is get access to the instance of our plugin itself. Fortunately for us, there's a method that can help us do just that.
+
+```python
+from errbot import plugin_manager
+
+class MyPluginTests(FullStackTest):
+    def setUp(self):
+        me = os.path.dirname(os.path.realpath(os.path.abspath(__file__)))
+        # Adding /la/bla to path is needed because of the path mangling
+        # FullStackTest does on extra_test_file.
+        plugin_dir = os.path.join(me, 'la', 'bla')
+        # Call our parent's setUp() method but pass our directory to
+        # extra_test_file so our plugin is loaded.
+        super(MyPluginTests, self).setUp(extra_test_file=plugin_dir)
+
+    def test_mycommand_helper(self):
+        plugin = plugin_manager.get_plugin_obj_by_name('MyPlugin')
+        expected = "This is my awesome command"
+        result = plugin.mycommand_helper()
+        self.assertEqual(result, expected)
+```
+
+There we go, we first grab out plugin thanks to a helper method on ``plugin_manager`` and then simply execute the method and compare what we get with what we expect. You can also access ``@classmethod`` or ``@staticmethod`` methods this way, you just don't have to.
+
+### Pattern
+It's a good idea to split up your plugin in two types of methods, those that directly interact with the user and those that do extra stuff you need.
+
+If you do this the ``@botcmd`` methods should only concern themselves with giving output back to the user and calling different other functions it needs in order to fulfill the user's request.
+
+Try to keep as many helper methods simple, there's nothing wrong with having an extra helper or two to avoid having to nest fifteen if-statements. It becomes more legible, easier to maintain and easier to test.
+
+If you can, try to make your helper methods ``@staticmethod`` decorated functions, it's easier to test and you don't need a full running bot for those tests.
+
+### All together now
+
+*myplugin.py*:
+
+```python
+from errbot import BotPlugin, botcmd
+
+class MyPlugin(BotPlugin):
+    @botcmd
+    def mycommand(self, message, args):
+        return mycommand_helper()
+
+    @botcmd
+    def mycommand_another(self, message, args):
+        return mycommand_another_helper()
+    
+    @staticmethod
+    def mycommand_helper();
+        return "This is my awesome command"
+
+    def mycommand_another_helper(self);
+        return "This is another awesome command"
+```
+
+*test_myplugin.py*:
+
+```python
+import myplugin
+from errbot.backends.test import FullStackTest, pushMessage, popMessage
+from errbot import plugin_manager
+
+class MyPluginBotTests(FullStackTest):
+    def setUp(self):
+        me = os.path.dirname(os.path.realpath(os.path.abspath(__file__)))
+        # Adding /la/bla to path is needed because of the path mangling
+        # FullStackTest does on extra_test_file.
+        plugin_dir = os.path.join(me, 'la', 'bla')
+        super(MyPluginBotTests, self).setUp(extra_test_file=plugin_dir)
+
+    def test_mycommand(self):
+        pushMessage('!command')
+        self.assertIn('This is my awesome command', popMessage())
+
+    def test_mycommand_another(self):
+        pushMessage('!command another')
+        self.assertIn('This is another awesome command', popMessage())
+
+
+class MyPluginStaticMethodTests(unittest.TestCase):
+
+    def test_mycommand_helper(self):
+        expected = "This is my awesome command"
+        result = myplugin.MyPlugin.mycommand_helper()
+        self.assertEqual(result, expected)
+
+
+class MyPluginInstanceMethodTests(FullStackTest):
+    def setUp(self):
+        me = os.path.dirname(os.path.realpath(os.path.abspath(__file__)))
+        # Adding /la/bla to path is needed because of the path mangling
+        # FullStackTest does on extra_test_file.
+        plugin_dir = os.path.join(me, 'la', 'bla')
+        # Call our parent's setUp() method but pass our directory to
+        # extra_test_file so our plugin is loaded.
+        super(MyPluginInstanceMethodTests, self).setUp(extra_test_file=plugin_dir)
+
+    def test_mycommand_another_helper(self):
+        plugin = plugin_manager.get_plugin_obj_by_name('MyPlugin')
+        expected = "This is another awesome command"
+        result = plugin.mycommand_another_helper()
+        self.assertEqual(result, expected)
+```
