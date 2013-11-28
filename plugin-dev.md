@@ -308,6 +308,8 @@ It is highly recommended to make your plugin compatible with 2 and 3 during the 
 
 Just as Err has tests that validates that it behaves correctly so should your plugin. Err is tested using Python's ``unittest`` module and because we already provide some utilities for that we highly advise you to use ``unittest`` too.
 
+We're going to write a simple plugin named ``myplugin.py`` with a ``MyPlugin`` class. It's tests will be stored in ``test_myplugin.py`` in the same directory.
+
 ### Interacting with the bot
 Lets go for an example, *myplugin.py*:
 
