@@ -317,7 +317,7 @@ Lets go for an example, *myplugin.py*:
 from errbot import BotPlugin, botcmd
 
 class MyPlugin(BotPlugin):
-    @botcmd(split_args_with=None)
+    @botcmd
     def mycommand(self, message, args):
         return "This is my awesome command"
 
@@ -356,7 +356,7 @@ Such helper methods can be either instance methods, methods that take ``self`` a
 
 ```python
 class MyPlugin(BotPlugin):
-    @botcmd(split_args_with=None)
+    @botcmd
     def mycommand(self, message, args):
         return mycommand_helper()
 
@@ -386,7 +386,7 @@ Sometimes however a helper method needs information stored on the bot or manipul
 
 ```python
 class MyPlugin(BotPlugin):
-    @botcmd(split_args_with=None)
+    @botcmd
     def mycommand(self, message, args):
         return mycommand_helper()
 
