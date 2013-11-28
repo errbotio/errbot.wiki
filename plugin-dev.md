@@ -512,3 +512,29 @@ if __name__ == '__main__':
 ```
 
 You can now simply run ``python test_myplugin.py`` to execute the tests.
+
+### PEP-8 and code coverage
+
+If you feel like it you can also add syntax checkers like ``pep8`` into the mix to validate your code behaves to certain stylistic best practices set out in PEP-8.
+
+First, install pep8: ``pip install pep8``
+
+Then, add this to your ``test_myplugin.py``:
+
+```python
+import pep8
+
+class TestCodeFormat(unittest.TestCase):
+    """Test suite that validates our code adheres to certain standards."""
+
+    def test_pep8_conformance(self):
+        """Test that we conform to PEP8."""
+        pep8style = pep8.StyleGuide(quiet=True)
+        result = pep8style.check_files(['myplugin.py', 'test_myplugin.py'])
+        self.assertEqual(result.total_errors, 0,
+                         "Found code style errors (and warnings).")
+```
+
+You also want to know how well your tests cover you code. 
+
+To that end, install coverage: ``pip install coverage`` and then run your tests like this: ``coverage run --source=myplugin.py test_myplugin.py`` You can now have a look at coverage statistics through ``coverage report`` or generate an HTML report with ``coverage html`` and open the resulting ``htmlcov/index.html``.
