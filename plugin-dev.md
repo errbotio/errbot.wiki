@@ -328,6 +328,7 @@ This does absolutely nothing shocking, but how do you test it? We need to intera
 Our test, *test_myplugin.py*:
 
 ```python
+import os
 from errbot.backends.test import FullStackTest, pushMessage, popMessage
 
 class MyPluginTests(FullStackTest):
@@ -400,6 +401,7 @@ Now what? We can't access the method directly anymore because we need an instanc
 What we need now is get access to the instance of our plugin itself. Fortunately for us, there's a method that can help us do just that.
 
 ```python
+import os
 from errbot.backends.test import FullStackTest
 from errbot import plugin_manager
 
@@ -458,6 +460,7 @@ class MyPlugin(BotPlugin):
 *test_myplugin.py*:
 
 ```python
+import os
 import unittest
 import myplugin
 from errbot.backends.test import FullStackTest, pushMessage, popMessage
