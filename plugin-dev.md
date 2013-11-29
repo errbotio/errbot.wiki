@@ -558,8 +558,8 @@ language: python
 python:
   - 3.3
 install:
-  - pip install --pre err==2.0.0rc2 --use-mirrors
-  - pip install pep8 coverage coveralls --use-mirrors
+  - pip install -q yapsy==1.10.2-pythons2n3 err==2.0.0rc2 --use-mirrors --use-wheel
+  - pip install -q pep8 coverage coveralls --use-mirrors --use-wheel
 script:
   - coverage run --source=myplugin.py test_myplugin.py
 after_success:
@@ -570,6 +570,8 @@ notifications:
 
 Most of it is self-explanatory except perhaps the ``after_success``. The author of this plugin uses [Coveralls.io](https://coveralls.io) to keep track of code coverage so after a successful build we call out to coveralls and upload the statistics. It's for this reason that we ``pip install [..] coveralls [..]`` in the ``.travis.yml``.
 
-Also note the ``--pre`` in the ``pip install err``. This is needed because a package Err depends on named Yapsy has a weird package name causing newer versions of pip to consider it a pre-release and therefor not getting installed without ``--pre``.
+Also note the that we're force installing a specific Yapsy version. This is needed because Yapsy's choice to append ``-python2n3`` causes newer versions of pip to consider it a pre-release thus refusing it to install if not explicitly asked to. Unfortunately the previous stable of Yapsy on 1.9.x which pip would pick is not Python 3 compatible.
+
+The ``-q`` flag causes pip to be a lot more quiet and ``-use-wheel`` will cause pip to use wheels if available, speeding up your builds if you happen to depend on something that builds a C-extension.
 
 Both Travis-CI and Coveralls easily integrate with Github hosted code.
