@@ -537,4 +537,39 @@ class TestCodeFormat(unittest.TestCase):
 
 You also want to know how well your tests cover you code. 
 
-To that end, install coverage: ``pip install coverage`` and then run your tests like this: ``coverage run --source=myplugin.py test_myplugin.py`` You can now have a look at coverage statistics through ``coverage report`` or generate an HTML report with ``coverage html`` and open the resulting ``htmlcov/index.html``.
+To that end, install coverage: ``pip install coverage`` and then run your tests like this: ``coverage run --source=myplugin.py test_myplugin.py``.
+
+You can now have a look at coverage statistics through ``coverage report`` 
+```
+Name        Stmts   Miss  Cover
+-------------------------------
+myplugin      49      0   100%
+```
+
+It's also possible to generate an HTML report with ``coverage html`` and open the resulting ``htmlcov/index.html``.
+
+### Travis and Coveralls
+Last but not least, you can run your tests on [Travis-CI](https://travis-ci.org) so when you update code or others submit pull requests the tests will automatically run confirming everything still works.
+
+In order to do that you'll need a ``.travis.yml`` similar to this:
+
+```
+language: python
+python:
+  - 3.3
+install:
+  - pip install --pre err==2.0.0rc2 --use-mirrors
+  - pip install pep8 coverage coveralls --use-mirrors
+script:
+  - coverage run --source=myplugin.py test_myplugin.py
+after_success:
+  - coveralls
+notifications:
+  email: false
+```
+
+Most of it is self-explanatory except perhaps the ``after_success``. The author of this plugin uses [Coveralls.io](https://coveralls.io) to keep track of code coverage so after a successful build we call out to coveralls and upload the statistics. It's for this reason that we ``pip install [..] coveralls [..]`` in the ``.travis.yml``.
+
+Also note the ``--pre`` in the ``pip install err``. This is needed because a package Err depends on named Yapsy has a weird package name causing newer versions of pip to consider it a pre-release and therefor not getting installed without ``--pre``.
+
+Both Travis-CI and Coveralls easily integrate with Github hosted code.
