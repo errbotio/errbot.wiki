@@ -344,7 +344,7 @@ class MyPluginTests(FullStackTest):
         self.assertIn('This is my awesome command', popMessage())
 ```
 
-Lets walk through this line for line. Firs of all, we import ``FullStackTest``, ``pushMessage`` and ``popMessage`` from the backends tests, there allow us to spin up a bot for testing purposes and interact with the message queue.
+Lets walk through this line for line. First of all, we import ``FullStackTest``, ``pushMessage`` and ``popMessage`` from the backends tests, there allow us to spin up a bot for testing purposes and interact with the message queue.
 
 Then we define our own test class subclassing from FullStackTest so we get a bot. We define our own ``setUp()`` method because we need to pass the current directory we're executing from to ``FullStackTest`` so that it knows to add that directory to the bot's plugin path.
 
