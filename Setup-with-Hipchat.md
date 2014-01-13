@@ -10,7 +10,8 @@ BOT_IDENTITY = {
      'username' : '24946_123886@chat.hipchat.com',
      'password' : '********',
      'token' : 'b22252a7a6264b19027a47f6c99aa1'
-}```
+}
+```
 
 Don't forget to update the list of people allowed to administer the Bot, still hipchat-user-style:
 
