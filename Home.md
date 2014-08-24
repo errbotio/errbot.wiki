@@ -1,3 +1,9 @@
+# Deprecated
+
+The wiki is deprecated in favor of the documentation on [errbot.net](http://errbot.net/). See something here that's missing? Please [open an issue](https://github.com/gbin/err/issues) or [contribute yourself](http://errbot.net/contributing/#contributing-documentation-making-changes-to-the-website).
+
+***
+
 ## Introduction
 
 err or condensed er² and pronounced "R2" is a chatbot that allows you and your team to interact live with it in a chatroom with preprogrammed commands (like !weather), arbitrary text in the conversation or external events (webhooks, results of a polling).
