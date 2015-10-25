@@ -1,4 +1,13 @@
-# Deprecated
+If you are looking for errbot documentation, it is there: [errbot.net](http://errbot.net/).
 
-The wiki is deprecated in favor of the documentation on [errbot.net](http://errbot.net/). See something here that's missing? Please [open an issue](https://github.com/gbin/err/issues) or [contribute yourself](http://errbot.net/contributing/#contributing-documentation-making-changes-to-the-website).
+All errbot plugins found from github
+====================================
+
+
+[Skeleton](https://github.com/zoni/err-skeleton):
+
+An Err plugin skeleton
+
+- Python 3
+- Install: `!repos install https://github.com/zoni/err-skeleton.git`
 
