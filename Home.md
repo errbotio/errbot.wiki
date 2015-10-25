@@ -4,7 +4,7 @@ All errbot plugins found from github
 ====================================
 
 
-## 1- [AWS](https://github.com/jvasallo/err-plugins):
+## 1\. [AWS](https://github.com/jvasallo/err-plugins)
 
 AWS plugin to manage virtual machines in Amazon AWS
 
@@ -13,7 +13,7 @@ AWS plugin to manage virtual machines in Amazon AWS
 
 ---
 
-## 2- [AWS](https://github.com/sijis/err-aws):
+## 2\. [AWS](https://github.com/sijis/err-aws)
 
 AWS plugin to manage virtual machines in Amazon AWS
 
@@ -22,7 +22,7 @@ AWS plugin to manage virtual machines in Amazon AWS
 
 ---
 
-## 3- [AdsAws](https://github.com/adsabs/errbot_adsaws):
+## 3\. [AdsAws](https://github.com/adsabs/errbot_adsaws)
 
 ADS AWS commands
 
@@ -31,7 +31,7 @@ ADS AWS commands
 
 ---
 
-## 4- [Agressive Keepalive](https://github.com/zoni/err-agressive-keepalive):
+## 4\. [Agressive Keepalive](https://github.com/zoni/err-agressive-keepalive)
 
 
 
@@ -40,7 +40,7 @@ ADS AWS commands
 
 ---
 
-## 5- [ArrrrrBot](https://github.com/arrrrr/err-arrrrrbot):
+## 5\. [ArrrrrBot](https://github.com/arrrrr/err-arrrrrbot)
 
 Various commands
 
@@ -49,7 +49,7 @@ Various commands
 
 ---
 
-## 6- [BabbleBot](https://github.com/Kha/err-babble-bot):
+## 6\. [BabbleBot](https://github.com/Kha/err-babble-bot)
 
 Markov chain-based Err plugin for nonsense generation
 
@@ -58,7 +58,7 @@ Markov chain-based Err plugin for nonsense generation
 
 ---
 
-## 7- [BeerBot](https://github.com/gbin/err-dictbot):
+## 7\. [BeerBot](https://github.com/gbin/err-dictbot)
 
 Find me this beer !
 
@@ -67,7 +67,7 @@ Find me this beer !
 
 ---
 
-## 8- [CAHBot](https://github.com/Kha/err-cah):
+## 8\. [CAHBot](https://github.com/Kha/err-cah)
 
 Play a Good Game of Cards (TM).
 
@@ -76,7 +76,7 @@ Play a Good Game of Cards (TM).
 
 ---
 
-## 9- [CalcBot](https://github.com/gbin/err-calcbot):
+## 9\. [CalcBot](https://github.com/gbin/err-calcbot)
 
 solve me this !
 
@@ -85,7 +85,7 @@ solve me this !
 
 ---
 
-## 10- [Camera](https://github.com/fernand0/err-camera):
+## 10\. [Camera](https://github.com/fernand0/err-camera)
 
 Interacting with a web cam !
 
@@ -94,7 +94,7 @@ Interacting with a web cam !
 
 ---
 
-## 11- [Campfire](https://github.com/gbin/err-backend-campfire):
+## 11\. [Campfire](https://github.com/gbin/err-backend-campfire)
 
 This is the campfire backend for Err.
 
@@ -103,7 +103,7 @@ This is the campfire backend for Err.
 
 ---
 
-## 12- [Cartoons](https://github.com/gbin/err-imagebot):
+## 12\. [Cartoons](https://github.com/gbin/err-imagebot)
 
 Access to various cartoon sites.
 
@@ -112,7 +112,7 @@ Access to various cartoon sites.
 
 ---
 
-## 13- [Catalog](https://github.com/gbin/err-catalog):
+## 13\. [Catalog](https://github.com/gbin/err-catalog)
 
 Catalog finds contrib plugins on github and make them easy to install.
 
@@ -121,7 +121,7 @@ Catalog finds contrib plugins on github and make them easy to install.
 
 ---
 
-## 14- [ChatRoomGreeting](https://github.com/apophys/err-chatroomgreeting):
+## 14\. [ChatRoomGreeting](https://github.com/apophys/err-chatroomgreeting)
 
 If enabled, will greet every new participant in multi user chat
 
@@ -130,7 +130,7 @@ If enabled, will greet every new participant in multi user chat
 
 ---
 
-## 15- [Chef](https://github.com/jordant/err-chef):
+## 15\. [Chef](https://github.com/jordant/err-chef)
 
 Search via Chef API
 
@@ -139,7 +139,7 @@ Search via Chef API
 
 ---
 
-## 16- [CodeBot](https://github.com/gbin/err-codebot):
+## 16\. [CodeBot](https://github.com/gbin/err-codebot)
 
 Allow to "execute code" in the bot
 
@@ -148,7 +148,7 @@ Allow to "execute code" in the bot
 
 ---
 
-## 17- [Coderwall](https://github.com/gbin/err-coderwall):
+## 17\. [Coderwall](https://github.com/gbin/err-coderwall)
 
 What are the achievement of this guy ?
 
@@ -157,7 +157,7 @@ What are the achievement of this guy ?
 
 ---
 
-## 18- [CoffeeTime](https://github.com/Ecno92/err-coffeetime):
+## 18\. [CoffeeTime](https://github.com/Ecno92/err-coffeetime)
 
 CoffeeTime! Who has to bring the coffee?
 
@@ -166,7 +166,7 @@ CoffeeTime! Who has to bring the coffee?
 
 ---
 
-## 19- [Converter](https://github.com/zoni/err-converter):
+## 19\. [Converter](https://github.com/zoni/err-converter)
 
 Convert various measurements and metrics
 
@@ -175,7 +175,7 @@ Convert various measurements and metrics
 
 ---
 
-## 20- [DNSNative](https://github.com/daenney/err-dnsnative):
+## 20\. [DNSNative](https://github.com/daenney/err-dnsnative)
 
 This module uses Python libraries to provide host/IP lookup features.
 
@@ -184,7 +184,7 @@ This module uses Python libraries to provide host/IP lookup features.
 
 ---
 
-## 21- [DevOpsBorat](https://github.com/gbin/err-devops_borat):
+## 21\. [DevOpsBorat](https://github.com/gbin/err-devops_borat)
 
 displays a random @DEVOPS_BORAT quote
 
@@ -193,7 +193,7 @@ displays a random @DEVOPS_BORAT quote
 
 ---
 
-## 22- [DictBot](https://github.com/gbin/err-dictbot):
+## 22\. [DictBot](https://github.com/gbin/err-dictbot)
 
 What does this word means ?
 
@@ -202,7 +202,7 @@ What does this word means ?
 
 ---
 
-## 23- [DieHard](https://github.com/krismolendyke/err-diehardbot):
+## 23\. [DieHard](https://github.com/krismolendyke/err-diehardbot)
 
 Die Hard
 
@@ -211,7 +211,7 @@ Die Hard
 
 ---
 
-## 24- [DirectionsPlugin](https://github.com/atalyad/err-directions):
+## 24\. [DirectionsPlugin](https://github.com/atalyad/err-directions)
 
 gives you the directions from a to b.
 
@@ -220,7 +220,7 @@ gives you the directions from a to b.
 
 ---
 
-## 25- [DnsUtils](https://github.com/zoni/err-dnsutils):
+## 25\. [DnsUtils](https://github.com/zoni/err-dnsutils)
 
 Dns utilities: host, dig, nslookup
 
@@ -229,7 +229,7 @@ Dns utilities: host, dig, nslookup
 
 ---
 
-## 26- [Doge](https://github.com/drsm79/err-doge):
+## 26\. [Doge](https://github.com/drsm79/err-doge)
 
 Make a doge
 
@@ -238,7 +238,7 @@ Make a doge
 
 ---
 
-## 27- [ElizaBot](https://github.com/gbin/err-elizabot):
+## 27\. [ElizaBot](https://github.com/gbin/err-elizabot)
 
 El Cheapo shrink for you
 
@@ -247,7 +247,7 @@ El Cheapo shrink for you
 
 ---
 
-## 28- [EveKills](https://github.com/TomNeyland/err-eve-kills):
+## 28\. [EveKills](https://github.com/TomNeyland/err-eve-kills)
 
 A plugin for shaming people who die
 
@@ -256,7 +256,7 @@ A plugin for shaming people who die
 
 ---
 
-## 29- [FaustBot](https://github.com/Scaatis/err-faustbot):
+## 29\. [FaustBot](https://github.com/Scaatis/err-faustbot)
 
 Prints a random line from Goethe's Faust in sentence context.
 
@@ -265,7 +265,7 @@ Prints a random line from Goethe's Faust in sentence context.
 
 ---
 
-## 30- [FbxNano](https://github.com/Kromey/err-fbxnano):
+## 30\. [FbxNano](https://github.com/Kromey/err-fbxnano)
 
 A plugin with useful commands for our chat server
 
@@ -274,7 +274,7 @@ A plugin with useful commands for our chat server
 
 ---
 
-## 31- [Fileshare](https://github.com/gbin/err-fileshare):
+## 31\. [Fileshare](https://github.com/gbin/err-fileshare)
 
 Make a shared folder available to exchange files over chat.
 
@@ -283,7 +283,7 @@ Make a shared folder available to exchange files over chat.
 
 ---
 
-## 32- [FreshPots](https://github.com/drsm79/err-freshpots):
+## 32\. [FreshPots](https://github.com/drsm79/err-freshpots)
 
 let's say hello !
 
@@ -292,7 +292,7 @@ let's say hello !
 
 ---
 
-## 33- [GCalendar](https://github.com/jwm/err-gcalendar):
+## 33\. [GCalendar](https://github.com/jwm/err-gcalendar)
 
 Interface to Google Calendar
 
@@ -301,7 +301,7 @@ Interface to Google Calendar
 
 ---
 
-## 34- [GerritBot](https://github.com/chmouel/err-gerrit-changes):
+## 34\. [GerritBot](https://github.com/chmouel/err-gerrit-changes)
 
 Monitor gerrits reviews post.
 
@@ -310,7 +310,7 @@ Monitor gerrits reviews post.
 
 ---
 
-## 35- [Gifr](https://github.com/cwjohnston/err-gifr):
+## 35\. [Gifr](https://github.com/cwjohnston/err-gifr)
 
 A silly plugin for randomizing animated gifs
 
@@ -319,7 +319,7 @@ A silly plugin for randomizing animated gifs
 
 ---
 
-## 36- [Giphy](https://github.com/sijis/err-giphy):
+## 36\. [Giphy](https://github.com/sijis/err-giphy)
 
 It returns a gif from giphy.com.
 
@@ -328,7 +328,7 @@ It returns a gif from giphy.com.
 
 ---
 
-## 37- [GitBot](https://github.com/gbin/err-gitbot):
+## 37\. [GitBot](https://github.com/gbin/err-gitbot)
 
 Some tools to follow your git repositories
 
@@ -337,7 +337,7 @@ Some tools to follow your git repositories
 
 ---
 
-## 38- [Github](https://github.com/gbin/err-github):
+## 38\. [Github](https://github.com/gbin/err-github)
 
 bridge to github
 
@@ -346,7 +346,7 @@ bridge to github
 
 ---
 
-## 39- [GithubHook](https://github.com/daenney/err-githubhook):
+## 39\. [GithubHook](https://github.com/daenney/err-githubhook)
 
 Handle events sent from Github to our webhooks endpoint.
 
@@ -355,7 +355,7 @@ Handle events sent from Github to our webhooks endpoint.
 
 ---
 
-## 40- [Gitter](https://github.com/gbin/err-backend-gitter):
+## 40\. [Gitter](https://github.com/gbin/err-backend-gitter)
 
 This is a backend implemention for gitter.im.
 
@@ -364,7 +364,7 @@ This is a backend implemention for gitter.im.
 
 ---
 
-## 41- [Greeter](https://github.com/timfreund/err-greeter):
+## 41\. [Greeter](https://github.com/timfreund/err-greeter)
 
 Greeter: say hello to new channel members
 
@@ -373,7 +373,7 @@ Greeter: say hello to new channel members
 
 ---
 
-## 42- [HelloWorld](https://github.com/joshuatobin/err-helloworld):
+## 42\. [HelloWorld](https://github.com/joshuatobin/err-helloworld)
 
 let's say hello !
 
@@ -382,7 +382,7 @@ let's say hello !
 
 ---
 
-## 43- [HolidayBot](https://github.com/anitawoodruff/err-holidaybot):
+## 43\. [HolidayBot](https://github.com/anitawoodruff/err-holidaybot)
 
 Bot which knows who's on holiday at the moment
 
@@ -391,7 +391,7 @@ Bot which knows who's on holiday at the moment
 
 ---
 
-## 44- [HostedGraphite](https://github.com/sijis/err-hostedgraphite):
+## 44\. [HostedGraphite](https://github.com/sijis/err-hostedgraphite)
 
 Get HostedGraphite status and dashboards
 
@@ -400,7 +400,7 @@ Get HostedGraphite status and dashboards
 
 ---
 
-## 45- [Hubot](https://github.com/carriercomm/err-hubot):
+## 45\. [Hubot](https://github.com/carriercomm/err-hubot)
 
 Hubot emulator
 
@@ -409,7 +409,7 @@ Hubot emulator
 
 ---
 
-## 46- [IMDb](https://github.com/sijis/err-imdb):
+## 46\. [IMDb](https://github.com/sijis/err-imdb)
 
 Searches IMDb for movie titles
 
@@ -418,7 +418,7 @@ Searches IMDb for movie titles
 
 ---
 
-## 47- [ImageBot](https://github.com/gbin/err-imagebot):
+## 47\. [ImageBot](https://github.com/gbin/err-imagebot)
 
 Show me something !
 
@@ -427,7 +427,7 @@ Show me something !
 
 ---
 
-## 48- [InsultBot](https://github.com/xnaveira/err-insult):
+## 48\. [InsultBot](https://github.com/xnaveira/err-insult)
 
 I'll insult anybody for you
 
@@ -436,7 +436,7 @@ I'll insult anybody for you
 
 ---
 
-## 49- [Insulter](https://github.com/FrankZwiers/err-insulter):
+## 49\. [Insulter](https://github.com/FrankZwiers/err-insulter)
 
 An Err plugin that will insult a user in a room
 
@@ -445,7 +445,7 @@ An Err plugin that will insult a user in a room
 
 ---
 
-## 50- [JIRA](https://github.com/cwjohnston/err-jira):
+## 50\. [JIRA](https://github.com/cwjohnston/err-jira)
 
 An Err plugin for generating links to JIRA issues
 
@@ -454,7 +454,7 @@ An Err plugin for generating links to JIRA issues
 
 ---
 
-## 51- [JenkinsBot](https://github.com/benvd/err-jenkins):
+## 51\. [JenkinsBot](https://github.com/benvd/err-jenkins)
 
 Integrate with Jenkins CI
 
@@ -463,7 +463,7 @@ Integrate with Jenkins CI
 
 ---
 
-## 52- [Jira](https://github.com/jvasallo/err-plugins):
+## 52\. [Jira](https://github.com/jvasallo/err-plugins)
 
 Jira plugin
 
@@ -472,7 +472,7 @@ Jira plugin
 
 ---
 
-## 53- [Jira](https://github.com/sijis/err-jira):
+## 53\. [Jira](https://github.com/sijis/err-jira)
 
 Jira plugin
 
@@ -481,7 +481,7 @@ Jira plugin
 
 ---
 
-## 54- [KillMe](https://github.com/gbin/err-killme):
+## 54\. [KillMe](https://github.com/gbin/err-killme)
 
 Kill your bot.
 
@@ -490,7 +490,7 @@ Kill your bot.
 
 ---
 
-## 55- [Kudos](https://github.com/sijis/err-kudos):
+## 55\. [Kudos](https://github.com/sijis/err-kudos)
 
 This plugin gives kudos!
 
@@ -499,7 +499,7 @@ This plugin gives kudos!
 
 ---
 
-## 56- [Link](https://github.com/sijis/err-link):
+## 56\. [Link](https://github.com/sijis/err-link)
 
 Returns user defined links from short commands
 
@@ -508,7 +508,7 @@ Returns user defined links from short commands
 
 ---
 
-## 57- [LinksBot](https://github.com/brycied00d/err-linksBot):
+## 57\. [LinksBot](https://github.com/brycied00d/err-linksBot)
 
 Plugin that handle links posted in chatrooms
 
@@ -517,7 +517,7 @@ Plugin that handle links posted in chatrooms
 
 ---
 
-## 58- [Logbot](https://github.com/allyunion/err-logbot):
+## 58\. [Logbot](https://github.com/allyunion/err-logbot)
 
 An Err plugin that can do logging to a MySQL or syslog
 
@@ -526,7 +526,7 @@ An Err plugin that can do logging to a MySQL or syslog
 
 ---
 
-## 59- [MagicEightBall](https://github.com/cwjohnston/err-magiceightball):
+## 59\. [MagicEightBall](https://github.com/cwjohnston/err-magiceightball)
 
 An Err plugin for answering yes-no questions
 
@@ -535,7 +535,7 @@ An Err plugin for answering yes-no questions
 
 ---
 
-## 60- [MailWatch](https://github.com/zoni/err-mailwatch):
+## 60\. [MailWatch](https://github.com/zoni/err-mailwatch)
 
 Watch specified mailboxes for new mails
 
@@ -544,7 +544,7 @@ Watch specified mailboxes for new mails
 
 ---
 
-## 61- [MailboxBot](https://github.com/arrrrr/err-mailboxbot):
+## 61\. [MailboxBot](https://github.com/arrrrr/err-mailboxbot)
 
 Queue or relay messages for members not present in a MUC or an arbitrary mailbox name
 
@@ -553,7 +553,7 @@ Queue or relay messages for members not present in a MUC or an arbitrary mailbox
 
 ---
 
-## 62- [MarkovBot](https://github.com/TehMillhouse/err-markovbot):
+## 62\. [MarkovBot](https://github.com/TehMillhouse/err-markovbot)
 
 Markov chain-based text generator
 
@@ -562,7 +562,7 @@ Markov chain-based text generator
 
 ---
 
-## 63- [MemeOn](https://github.com/drsm79/err-memeon):
+## 63\. [MemeOn](https://github.com/drsm79/err-memeon)
 
 let's say hello !
 
@@ -571,7 +571,7 @@ let's say hello !
 
 ---
 
-## 64- [Music](https://github.com/benvd/err-music):
+## 64\. [Music](https://github.com/benvd/err-music)
 
 Fetch lyrics, get info about artists, etc.
 
@@ -580,7 +580,7 @@ Fetch lyrics, get info about artists, etc.
 
 ---
 
-## 65- [Nagios](https://github.com/jwm/err-nagios):
+## 65\. [Nagios](https://github.com/jwm/err-nagios)
 
 Interface to Nagios
 
@@ -589,7 +589,7 @@ Interface to Nagios
 
 ---
 
-## 66- [Nettools](https://github.com/gbin/err-nettools):
+## 66\. [Nettools](https://github.com/gbin/err-nettools)
 
 various network query tools
 
@@ -598,7 +598,7 @@ various network query tools
 
 ---
 
-## 67- [OTP](https://github.com/gbin/err-otp):
+## 67\. [OTP](https://github.com/gbin/err-otp)
 
 This adds OTP feature to errbot.
 
@@ -607,7 +607,7 @@ This adds OTP feature to errbot.
 
 ---
 
-## 68- [OnCall](https://github.com/timfreund/err-oncall):
+## 68\. [OnCall](https://github.com/timfreund/err-oncall)
 
 On Call: find room administrators and others when they're away from the keyboard
 
@@ -616,7 +616,7 @@ On Call: find room administrators and others when they're away from the keyboard
 
 ---
 
-## 69- [PagerDuty](https://github.com/cwjohnston/err-pagerduty):
+## 69\. [PagerDuty](https://github.com/cwjohnston/err-pagerduty)
 
 A plugin for interacting with PagerDuty
 
@@ -625,7 +625,7 @@ A plugin for interacting with PagerDuty
 
 ---
 
-## 70- [PhoneValet](https://github.com/gbin/err-phonevalet):
+## 70\. [PhoneValet](https://github.com/gbin/err-phonevalet)
 
 manage you calls and sms by chatting
 
@@ -634,7 +634,7 @@ manage you calls and sms by chatting
 
 ---
 
-## 71- [Ping](https://github.com/jvasallo/err-plugins):
+## 71\. [Ping](https://github.com/jvasallo/err-plugins)
 
 This plugin to is to determine if bot is alive
 
@@ -643,7 +643,7 @@ This plugin to is to determine if bot is alive
 
 ---
 
-## 72- [Ping](https://github.com/sijis/err-ping):
+## 72\. [Ping](https://github.com/sijis/err-ping)
 
 This plugin to is to determine if bot is alive
 
@@ -652,7 +652,7 @@ This plugin to is to determine if bot is alive
 
 ---
 
-## 73- [Plus](https://github.com/gbin/err-social):
+## 73\. [Plus](https://github.com/gbin/err-social)
 
 Follow google+ users
 
@@ -661,7 +661,7 @@ Follow google+ users
 
 ---
 
-## 74- [PollBot](https://github.com/gbin/err-pollbot):
+## 74\. [PollBot](https://github.com/gbin/err-pollbot)
 
 let's decide what to do
 
@@ -670,7 +670,7 @@ let's decide what to do
 
 ---
 
-## 75- [Posters](https://github.com/gbin/err-imagebot):
+## 75\. [Posters](https://github.com/gbin/err-imagebot)
 
 various posters..
 
@@ -679,7 +679,7 @@ various posters..
 
 ---
 
-## 76- [PuppyBot](https://github.com/estherbester/err_puppybot):
+## 76\. [PuppyBot](https://github.com/estherbester/err_puppybot)
 
 Fetch me a flickr photo
 
@@ -688,7 +688,7 @@ Fetch me a flickr photo
 
 ---
 
-## 77- [Pypi](https://github.com/gbin/err-pypi):
+## 77\. [Pypi](https://github.com/gbin/err-pypi)
 
 Some commands to query pypi
 
@@ -697,7 +697,7 @@ Some commands to query pypi
 
 ---
 
-## 78- [PythianBot](https://github.com/pythiannunez/err-pythianbot):
+## 78\. [PythianBot](https://github.com/pythiannunez/err-pythianbot)
 
 Some misc tools for pythianites
 
@@ -706,7 +706,7 @@ Some misc tools for pythianites
 
 ---
 
-## 79- [Quote](https://github.com/Betriebsrat/err-quote):
+## 79\. [Quote](https://github.com/Betriebsrat/err-quote)
 
 Simple sqlite based quote storage
 
@@ -715,7 +715,7 @@ Simple sqlite based quote storage
 
 ---
 
-## 80- [RSSFeed](https://github.com/yalker24/err-feedparser):
+## 80\. [RSSFeed](https://github.com/yalker24/err-feedparser)
 
 
 
@@ -724,7 +724,7 @@ Simple sqlite based quote storage
 
 ---
 
-## 81- [RSSFeedPlugin](https://github.com/atalyad/err-rssfeed):
+## 81\. [RSSFeedPlugin](https://github.com/atalyad/err-rssfeed)
 
 rss feed.
 
@@ -733,7 +733,7 @@ rss feed.
 
 ---
 
-## 82- [RT](https://github.com/jwm/err-rt):
+## 82\. [RT](https://github.com/jwm/err-rt)
 
 Interface to Request Tracker (RT)
 
@@ -742,7 +742,7 @@ Interface to Request Tracker (RT)
 
 ---
 
-## 83- [Random](https://github.com/oversize/err-random):
+## 83\. [Random](https://github.com/oversize/err-random)
 
 A random number generating plugin
 
@@ -751,7 +751,7 @@ A random number generating plugin
 
 ---
 
-## 84- [ReminderPlugin](https://github.com/kdknowlton/err-reminders):
+## 84\. [ReminderPlugin](https://github.com/kdknowlton/err-reminders)
 
 This module allows you to tell the bot in chat to give you a reminder at some specified time.
 
@@ -760,7 +760,7 @@ This module allows you to tell the bot in chat to give you a reminder at some sp
 
 ---
 
-## 85- [ReviewBoardBot](https://github.com/glenbot/err-reviewboard):
+## 85\. [ReviewBoardBot](https://github.com/glenbot/err-reviewboard)
 
 Monitor review board requests and post to chat
 
@@ -769,7 +769,7 @@ Monitor review board requests and post to chat
 
 ---
 
-## 86- [RssPush](https://github.com/tobika/err-rsspush):
+## 86\. [RssPush](https://github.com/tobika/err-rsspush)
 
 Example rsspush "Hello, world!" plugin
 
@@ -778,7 +778,7 @@ Example rsspush "Hello, world!" plugin
 
 ---
 
-## 87- [Rundeck](https://github.com/raffraffraff/err-rundeck):
+## 87\. [Rundeck](https://github.com/raffraffraff/err-rundeck)
 
 An Err plugin for Rundeck
 
@@ -787,7 +787,7 @@ An Err plugin for Rundeck
 
 ---
 
-## 88- [SVSL](https://github.com/KeijiAurora/PingSVSL_errbot):
+## 88\. [SVSL](https://github.com/KeijiAurora/PingSVSL_errbot)
 
 Err Bot plugin to ping SVSL
 
@@ -796,7 +796,7 @@ Err Bot plugin to ping SVSL
 
 ---
 
-## 89- [Salt](https://github.com/jvasallo/err-plugins):
+## 89\. [Salt](https://github.com/jvasallo/err-plugins)
 
 Salt plugin to execute remote commands
 
@@ -805,7 +805,7 @@ Salt plugin to execute remote commands
 
 ---
 
-## 90- [Salt](https://github.com/sijis/err-salt):
+## 90\. [Salt](https://github.com/sijis/err-salt)
 
 Salt plugin to execute remote commands
 
@@ -814,7 +814,7 @@ Salt plugin to execute remote commands
 
 ---
 
-## 91- [SayBot](https://github.com/log0ymxm/err-say):
+## 91\. [SayBot](https://github.com/log0ymxm/err-say)
 
 A command for saying things
 
@@ -823,7 +823,7 @@ A command for saying things
 
 ---
 
-## 92- [SecondLife](https://github.com/zoni/err-secondlife):
+## 92\. [SecondLife](https://github.com/zoni/err-secondlife)
 
 Integrating your Second Life into Err
 
@@ -832,7 +832,7 @@ Integrating your Second Life into Err
 
 ---
 
-## 93- [SedBot](https://github.com/Kha/err-sedbot):
+## 93\. [SedBot](https://github.com/Kha/err-sedbot)
 
 Execute simple sed substitute commands
 
@@ -841,7 +841,7 @@ Execute simple sed substitute commands
 
 ---
 
-## 94- [Sensu](https://github.com/cwjohnston/err-sensu):
+## 94\. [Sensu](https://github.com/cwjohnston/err-sensu)
 
 Interact with Sensu API
 
@@ -850,7 +850,7 @@ Interact with Sensu API
 
 ---
 
-## 95- [ShellExec](https://github.com/sarlalian/err-shellexec):
+## 95\. [ShellExec](https://github.com/sarlalian/err-shellexec)
 
 A plugin for Err, that allows users to run shell scripts and get the results in chat
 
@@ -859,7 +859,7 @@ A plugin for Err, that allows users to run shell scripts and get the results in 
 
 ---
 
-## 96- [ShowXkcd](https://github.com/drsm79/err-xkcd):
+## 96\. [ShowXkcd](https://github.com/drsm79/err-xkcd)
 
 Show the image and alt text when someone links to xkcd
 
@@ -868,7 +868,7 @@ Show the image and alt text when someone links to xkcd
 
 ---
 
-## 97- [Skeleton](https://github.com/zoni/err-skeleton):
+## 97\. [Skeleton](https://github.com/zoni/err-skeleton)
 
 An Err plugin skeleton
 
@@ -877,7 +877,7 @@ An Err plugin skeleton
 
 ---
 
-## 98- [Spree](https://github.com/motord/err-spree):
+## 98\. [Spree](https://github.com/motord/err-spree)
 
 let's do business !
 
@@ -886,7 +886,7 @@ let's do business !
 
 ---
 
-## 99- [St2](https://github.com/fmnisme/err-stackstorm):
+## 99\. [St2](https://github.com/fmnisme/err-stackstorm)
 
 This is a plugin for st2
 
@@ -895,7 +895,7 @@ This is a plugin for st2
 
 ---
 
-## 100- [StackOverflow](https://github.com/jvasallo/err-stackoverflow):
+## 100\. [StackOverflow](https://github.com/jvasallo/err-stackoverflow)
 
 Returns top 5 stackoverflow results
 
@@ -904,7 +904,7 @@ Returns top 5 stackoverflow results
 
 ---
 
-## 101- [StalkerBot](https://github.com/gbin/err-stalkerbot):
+## 101\. [StalkerBot](https://github.com/gbin/err-stalkerbot)
 
 Where is this guy ?
 
@@ -913,7 +913,7 @@ Where is this guy ?
 
 ---
 
-## 102- [Sumologic](https://github.com/sijis/err-sumologic):
+## 102\. [Sumologic](https://github.com/sijis/err-sumologic)
 
 This plugin run the sumologic search and collector functions
 
@@ -922,7 +922,7 @@ This plugin run the sumologic search and collector functions
 
 ---
 
-## 103- [TV](https://github.com/gbin/err-tv):
+## 103\. [TV](https://github.com/gbin/err-tv)
 
 So what's the status of this show ?
 
@@ -931,7 +931,7 @@ So what's the status of this show ?
 
 ---
 
-## 104- [TestPlugin](https://github.com/atinaxe/err-testplugin):
+## 104\. [TestPlugin](https://github.com/atinaxe/err-testplugin)
 
 Just for testing if installing from an arbitrary repo works.
 
@@ -940,7 +940,7 @@ Just for testing if installing from an arbitrary repo works.
 
 ---
 
-## 105- [TimeBot](https://github.com/gbin/err-time):
+## 105\. [TimeBot](https://github.com/gbin/err-time)
 
 what time is it ?
 
@@ -949,7 +949,7 @@ what time is it ?
 
 ---
 
-## 106- [TimeMachine](https://github.com/gbin/err-timemachine):
+## 106\. [TimeMachine](https://github.com/gbin/err-timemachine)
 
 let's go back in time !
 
@@ -958,7 +958,7 @@ let's go back in time !
 
 ---
 
-## 107- [Todo list](https://github.com/arrrrr/err-todolist):
+## 107\. [Todo list](https://github.com/arrrrr/err-todolist)
 
 A simple todo-list to manage things that guybrush needs
 
@@ -967,7 +967,7 @@ A simple todo-list to manage things that guybrush needs
 
 ---
 
-## 108- [TopGun](https://github.com/krismolendyke/err-topgunbot):
+## 108\. [TopGun](https://github.com/krismolendyke/err-topgunbot)
 
 TOP GUN
 
@@ -976,7 +976,7 @@ TOP GUN
 
 ---
 
-## 109- [Tourney](https://github.com/gbin/err-tourney):
+## 109\. [Tourney](https://github.com/gbin/err-tourney)
 
 Maintain an elo rating system.
 
@@ -985,7 +985,7 @@ Maintain an elo rating system.
 
 ---
 
-## 110- [Tox](https://github.com/gbin/err-backend-tox):
+## 110\. [Tox](https://github.com/gbin/err-backend-tox)
 
 This is the TOX backend for Err.
 
@@ -994,7 +994,7 @@ This is the TOX backend for Err.
 
 ---
 
-## 111- [Translate](https://github.com/benvd/err-translate):
+## 111\. [Translate](https://github.com/benvd/err-translate)
 
 Translate arbitrary strings
 
@@ -1003,7 +1003,7 @@ Translate arbitrary strings
 
 ---
 
-## 112- [TravisHook](https://github.com/daenney/err-travishook):
+## 112\. [TravisHook](https://github.com/daenney/err-travishook)
 
 Handle events sent from Travis-CI to our webhooks endpoint.
 
@@ -1012,7 +1012,7 @@ Handle events sent from Travis-CI to our webhooks endpoint.
 
 ---
 
-## 113- [TrelloBot](https://github.com/drsm79/err-trello):
+## 113\. [TrelloBot](https://github.com/drsm79/err-trello)
 
 Add messages to trello cards
 
@@ -1021,7 +1021,7 @@ Add messages to trello cards
 
 ---
 
-## 114- [TwilioLookup](https://github.com/RobSpectre/err-twilio-lookup):
+## 114\. [TwilioLookup](https://github.com/RobSpectre/err-twilio-lookup)
 
 Plugin for retrieving data on phone numbers from Twilio Lookup.
 
@@ -1030,7 +1030,7 @@ Plugin for retrieving data on phone numbers from Twilio Lookup.
 
 ---
 
-## 115- [TwssBot](https://github.com/log0ymxm/err-twss):
+## 115\. [TwssBot](https://github.com/log0ymxm/err-twss)
 
 That's what she said
 
@@ -1039,7 +1039,7 @@ That's what she said
 
 ---
 
-## 116- [UrlMatcher](https://github.com/mrshu/err-plugins):
+## 116\. [UrlMatcher](https://github.com/mrshu/err-plugins)
 
 Get a preview of any link pasted to your chatroom.
 
@@ -1048,7 +1048,7 @@ Get a preview of any link pasted to your chatroom.
 
 ---
 
-## 117- [VMware](https://github.com/jvasallo/err-plugins):
+## 117\. [VMware](https://github.com/jvasallo/err-plugins)
 
 VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
@@ -1057,7 +1057,7 @@ VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
 ---
 
-## 118- [VMware](https://github.com/sijis/err-vmware):
+## 118\. [VMware](https://github.com/sijis/err-vmware)
 
 VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
@@ -1066,7 +1066,7 @@ VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
 ---
 
-## 119- [WeatherBot](https://github.com/atalyad/err-weatherbot):
+## 119\. [WeatherBot](https://github.com/atalyad/err-weatherbot)
 
 should I take my umbrella today ?
 
@@ -1075,7 +1075,7 @@ should I take my umbrella today ?
 
 ---
 
-## 120- [WriterBot](https://github.com/Kromey/err-writerbot):
+## 120\. [WriterBot](https://github.com/Kromey/err-writerbot)
 
 A collection of fun and useful helpers for writers
 
@@ -1084,7 +1084,7 @@ A collection of fun and useful helpers for writers
 
 ---
 
-## 121- [Youtube](https://github.com/qgerome/err-youtube):
+## 121\. [Youtube](https://github.com/qgerome/err-youtube)
 
 An Err plugin for Youtube
 
@@ -1093,7 +1093,7 @@ An Err plugin for Youtube
 
 ---
 
-## 122- [Zendesk](https://github.com/jvasallo/err-plugins):
+## 122\. [Zendesk](https://github.com/jvasallo/err-plugins)
 
 Zendesk plugin
 
@@ -1102,7 +1102,7 @@ Zendesk plugin
 
 ---
 
-## 123- [Zendesk](https://github.com/sijis/err-zendesk):
+## 123\. [Zendesk](https://github.com/sijis/err-zendesk)
 
 Zendesk plugin
 
@@ -1111,7 +1111,7 @@ Zendesk plugin
 
 ---
 
-## 124- [Zenoss](https://github.com/mattadair/err-zenoss):
+## 124\. [Zenoss](https://github.com/mattadair/err-zenoss)
 
 An Err plugin for interacting with Zenoss 4.
 
@@ -1120,7 +1120,7 @@ An Err plugin for interacting with Zenoss 4.
 
 ---
 
-## 125- [Zkillwatch](https://github.com/ghoti/err-zkillwatch):
+## 125\. [Zkillwatch](https://github.com/ghoti/err-zkillwatch)
 
 Throwup stats on a zkill link mentioned in chat
 
@@ -1129,7 +1129,7 @@ Throwup stats on a zkill link mentioned in chat
 
 ---
 
-## 126- [beanstalk](https://github.com/FrankZwiers/err-beanstalk-api-wrapper):
+## 126\. [beanstalk](https://github.com/FrankZwiers/err-beanstalk-api-wrapper)
 
 A err wrapper for the Beanstalk API Python wrapper!
 
@@ -1138,7 +1138,7 @@ A err wrapper for the Beanstalk API Python wrapper!
 
 ---
 
-## 127- [evetime](https://github.com/xsrender/err-evetime):
+## 127\. [evetime](https://github.com/xsrender/err-evetime)
 
 An Err plugin that responds with the current time in the Eve Online Universe.
 
@@ -1147,7 +1147,7 @@ An Err plugin that responds with the current time in the Eve Online Universe.
 
 ---
 
-## 128- [giphy](https://github.com/cwjohnston/err-giphy):
+## 128\. [giphy](https://github.com/cwjohnston/err-giphy)
 
 An Err interface for the Giphy API
 
@@ -1156,7 +1156,7 @@ An Err interface for the Giphy API
 
 ---
 
-## 129- [jew](https://github.com/KeijiAurora/jew_errbot):
+## 129\. [jew](https://github.com/KeijiAurora/jew_errbot)
 
 An Err plugin to annoy Jack Heisenburg
 
@@ -1165,7 +1165,7 @@ An Err plugin to annoy Jack Heisenburg
 
 ---
 
-## 130- [lambdabot](https://github.com/jonschoning/err-lambdabot):
+## 130\. [lambdabot](https://github.com/jonschoning/err-lambdabot)
 
 provides access to lambdabot
 
@@ -1174,7 +1174,7 @@ provides access to lambdabot
 
 ---
 
-## 131- [meetingbot](https://github.com/ersiko/err-meetingbot):
+## 131\. [meetingbot](https://github.com/ersiko/err-meetingbot)
 
 Tool to keep times on a meeting
 
@@ -1183,7 +1183,7 @@ Tool to keep times on a meeting
 
 ---
 
-## 132- [mucutils](https://github.com/dyerrington/err-mucutils):
+## 132\. [mucutils](https://github.com/dyerrington/err-mucutils)
 
 General purpose utilities for running a channel.
 
@@ -1192,7 +1192,7 @@ General purpose utilities for running a channel.
 
 ---
 
-## 133- [notify](https://github.com/foamz/Errbot-motion-notify):
+## 133\. [notify](https://github.com/foamz/Errbot-motion-notify)
 
 Turns motion notifications ON or OFF
 
@@ -1201,7 +1201,7 @@ Turns motion notifications ON or OFF
 
 ---
 
-## 134- [ping](https://github.com/xsrender/err-ping):
+## 134\. [ping](https://github.com/xsrender/err-ping)
 
 An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to groups.
 
@@ -1210,7 +1210,7 @@ An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to
 
 ---
 
-## 135- [smalltalkbot](https://github.com/ersiko/err-smalltalkbot):
+## 135\. [smalltalkbot](https://github.com/ersiko/err-smalltalkbot)
 
 Tool to smalltalk with your teammates
 
@@ -1219,7 +1219,7 @@ Tool to smalltalk with your teammates
 
 ---
 
-## 136- [stash](https://github.com/charlesrg/err-stash):
+## 136\. [stash](https://github.com/charlesrg/err-stash)
 
 Plugin to receive webhooks from Stash and show on the MUC
 
@@ -1228,7 +1228,7 @@ Plugin to receive webhooks from Stash and show on the MUC
 
 ---
 
-## 137- [top-comment-err](https://github.com/Kha/top-comment-err):
+## 137\. [top-comment-err](https://github.com/Kha/top-comment-err)
 
 Respond to posted links with the respictive top reddit comment
 
@@ -1237,7 +1237,7 @@ Respond to posted links with the respictive top reddit comment
 
 ---
 
-## 138- [updatePermissions](https://github.com/xsrender/err-update):
+## 138\. [updatePermissions](https://github.com/xsrender/err-update)
 
 An Err plugin that updates MUC permissions in openfire.
 
@@ -1246,7 +1246,7 @@ An Err plugin that updates MUC permissions in openfire.
 
 ---
 
-## 139- [whoami](https://github.com/foamz/Errbot-motion-notify):
+## 139\. [whoami](https://github.com/foamz/Errbot-motion-notify)
 
 whoami will have errbot return your JID
 
