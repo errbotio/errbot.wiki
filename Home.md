@@ -58,21 +58,21 @@ Various commands
 
 ---
 
-## 7\. [Authentication](https://github.com/TheArchives/Inter/blob/master/plugins/auth.plug)
-
-A plugin for simple API-key based authentication
-
-- Python 2
-- Install: `!repos install https://github.com/TheArchives/Inter.git`
-
----
-
-## 8\. [BabbleBot](https://github.com/Kha/err-babble-bot/blob/master//err-babble-bot.plug)
+## 7\. [BabbleBot](https://github.com/Kha/err-babble-bot/blob/master//err-babble-bot.plug)
 
 Markov chain-based Err plugin for nonsense generation
 
 - Python 3
 - Install: `!repos install https://github.com/Kha/err-babble-bot.git`
+
+---
+
+## 8\. [BeerBot](https://github.com/spyn/dungarmatrix/blob/master/plugins/beerbot.plug)
+
+Find me this beer !
+
+- Python 2+
+- Install: `!repos install https://github.com/spyn/dungarmatrix.git`
 
 ---
 
@@ -85,16 +85,7 @@ Find me this beer !
 
 ---
 
-## 10\. [BeerBot](https://github.com/spyn/dungarmatrix/blob/master/plugins/beerbot.plug)
-
-Find me this beer !
-
-- Python 2+
-- Install: `!repos install https://github.com/spyn/dungarmatrix.git`
-
----
-
-## 11\. [BookieBot](https://github.com/foxxyz/bookiebot/blob/master//bookiebot.plug)
+## 10\. [BookieBot](https://github.com/foxxyz/bookiebot/blob/master//bookiebot.plug)
 
 Football Betting Bot
 
@@ -103,7 +94,7 @@ Football Betting Bot
 
 ---
 
-## 12\. [BotAdmin](https://github.com/kongluoxing/TomBot/blob/master/plugins/builtins/botadmin.plug)
+## 11\. [BotAdmin](https://github.com/kongluoxing/TomBot/blob/master/plugins/builtins/botadmin.plug)
 
 Commands related to Tom administration.
 
@@ -112,12 +103,21 @@ Commands related to Tom administration.
 
 ---
 
-## 13\. [Botify](https://github.com/drsm79/botify/blob/master//botify.plug)
+## 12\. [Botify](https://github.com/drsm79/botify/blob/master//botify.plug)
 
 let's listen to musics!
 
 - Python 2
 - Install: `!repos install https://github.com/drsm79/botify.git`
+
+---
+
+## 13\. [Bus](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/bus.plug)
+
+Get the next bus at a pre determined stop. !bus <stop> <route> <time> route and time are optional
+
+- Python 2
+- Install: `!repos install https://github.com/rhyshort/rhysbot-plugins.git`
 
 ---
 
@@ -130,16 +130,7 @@ let's say hello !
 
 ---
 
-## 15\. [Bus](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/bus.plug)
-
-Get the next bus at a pre determined stop. !bus <stop> <route> <time> route and time are optional
-
-- Python 2
-- Install: `!repos install https://github.com/rhyshort/rhysbot-plugins.git`
-
----
-
-## 16\. [CAHBot](https://github.com/Kha/err-cah/blob/master//cahbot.plug)
+## 15\. [CAHBot](https://github.com/Kha/err-cah/blob/master//cahbot.plug)
 
 Play a Good Game of Cards (TM).
 
@@ -148,7 +139,7 @@ Play a Good Game of Cards (TM).
 
 ---
 
-## 17\. [Caculator](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/calc.plug)
+## 16\. [Caculator](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/calc.plug)
 
 Perform caculate
 
@@ -157,7 +148,7 @@ Perform caculate
 
 ---
 
-## 18\. [CalcBot](https://github.com/gbin/err-calcbot/blob/master//calcbot.plug)
+## 17\. [CalcBot](https://github.com/gbin/err-calcbot/blob/master//calcbot.plug)
 
 solve me this !
 
@@ -166,7 +157,7 @@ solve me this !
 
 ---
 
-## 19\. [Camera](https://github.com/fernand0/err-camera/blob/master//camera.plug)
+## 18\. [Camera](https://github.com/fernand0/err-camera/blob/master//camera.plug)
 
 Interacting with a web cam !
 
@@ -175,7 +166,7 @@ Interacting with a web cam !
 
 ---
 
-## 20\. [Campfire](https://github.com/gbin/err-backend-campfire/blob/master//campfire.plug)
+## 19\. [Campfire](https://github.com/gbin/err-backend-campfire/blob/master//campfire.plug)
 
 This is the campfire backend for Err.
 
@@ -184,7 +175,7 @@ This is the campfire backend for Err.
 
 ---
 
-## 21\. [Cartoons](https://github.com/gbin/err-imagebot/blob/master//cartoons.plug)
+## 20\. [Cartoons](https://github.com/gbin/err-imagebot/blob/master//cartoons.plug)
 
 Access to various cartoon sites.
 
@@ -193,7 +184,7 @@ Access to various cartoon sites.
 
 ---
 
-## 22\. [Catalog](https://github.com/gbin/err-catalog/blob/master//catalog.plug)
+## 21\. [Catalog](https://github.com/gbin/err-catalog/blob/master//catalog.plug)
 
 Catalog finds contrib plugins on github and make them easy to install.
 
@@ -202,16 +193,7 @@ Catalog finds contrib plugins on github and make them easy to install.
 
 ---
 
-## 23\. [Chat](https://github.com/TheArchives/Inter/blob/master/plugins/chat.plug)
-
-A plugin for relaying chat between servers
-
-- Python 2
-- Install: `!repos install https://github.com/TheArchives/Inter.git`
-
----
-
-## 24\. [ChatRoom](https://github.com/thebmo/bmodjangotest/blob/master/site-packages/err-1.7.1-py2.7.egg/errbot/builtins/chatRoom.plug)
+## 22\. [ChatRoom](https://github.com/thebmo/bmodjangotest/blob/master/site-packages/err-1.7.1-py2.7.egg/errbot/builtins/chatRoom.plug)
 
 This is a basic implementation of a chatroom
 
@@ -220,7 +202,7 @@ This is a basic implementation of a chatroom
 
 ---
 
-## 25\. [ChatRoomGreeting](https://github.com/apophys/err-chatroomgreeting/blob/master//chatRoomGreeting.plug)
+## 23\. [ChatRoomGreeting](https://github.com/apophys/err-chatroomgreeting/blob/master//chatRoomGreeting.plug)
 
 If enabled, will greet every new participant in multi user chat
 
@@ -229,7 +211,7 @@ If enabled, will greet every new participant in multi user chat
 
 ---
 
-## 26\. [Chef](https://github.com/jordant/err-chef/blob/master//chef.plug)
+## 24\. [Chef](https://github.com/jordant/err-chef/blob/master//chef.plug)
 
 Search via Chef API
 
@@ -238,7 +220,7 @@ Search via Chef API
 
 ---
 
-## 27\. [CodeBot](https://github.com/gbin/err-codebot/blob/master//codebot.plug)
+## 25\. [CodeBot](https://github.com/gbin/err-codebot/blob/master//codebot.plug)
 
 Allow to "execute code" in the bot
 
@@ -247,7 +229,7 @@ Allow to "execute code" in the bot
 
 ---
 
-## 28\. [Coderwall](https://github.com/gbin/err-coderwall/blob/master//coderwall.plug)
+## 26\. [Coderwall](https://github.com/gbin/err-coderwall/blob/master//coderwall.plug)
 
 What are the achievement of this guy ?
 
@@ -256,7 +238,7 @@ What are the achievement of this guy ?
 
 ---
 
-## 29\. [CoffeeTime](https://github.com/Ecno92/err-coffeetime/blob/master//coffeetime.plug)
+## 27\. [CoffeeTime](https://github.com/Ecno92/err-coffeetime/blob/master//coffeetime.plug)
 
 CoffeeTime! Who has to bring the coffee?
 
@@ -265,7 +247,7 @@ CoffeeTime! Who has to bring the coffee?
 
 ---
 
-## 30\. [Converter](https://github.com/zoni/err-converter/blob/master//convert.plug)
+## 28\. [Converter](https://github.com/zoni/err-converter/blob/master//convert.plug)
 
 Convert various measurements and metrics
 
@@ -274,7 +256,7 @@ Convert various measurements and metrics
 
 ---
 
-## 31\. [DNSNative](https://github.com/daenney/err-dnsnative/blob/master//dnsnative.plug)
+## 29\. [DNSNative](https://github.com/daenney/err-dnsnative/blob/master//dnsnative.plug)
 
 This module uses Python libraries to provide host/IP lookup features.
 
@@ -283,7 +265,7 @@ This module uses Python libraries to provide host/IP lookup features.
 
 ---
 
-## 32\. [DevOpsBorat](https://github.com/gbin/err-devops_borat/blob/master//devops_borat.plug)
+## 30\. [DevOpsBorat](https://github.com/gbin/err-devops_borat/blob/master//devops_borat.plug)
 
 displays a random @DEVOPS_BORAT quote
 
@@ -292,7 +274,7 @@ displays a random @DEVOPS_BORAT quote
 
 ---
 
-## 33\. [DictBot](https://github.com/gbin/err-dictbot/blob/master//dictbot.plug)
+## 31\. [DictBot](https://github.com/gbin/err-dictbot/blob/master//dictbot.plug)
 
 What does this word means ?
 
@@ -301,7 +283,7 @@ What does this word means ?
 
 ---
 
-## 34\. [DieHard](https://github.com/krismolendyke/err-diehardbot/blob/master//dieHard.plug)
+## 32\. [DieHard](https://github.com/krismolendyke/err-diehardbot/blob/master//dieHard.plug)
 
 Die Hard
 
@@ -310,7 +292,7 @@ Die Hard
 
 ---
 
-## 35\. [DirectionsPlugin](https://github.com/atalyad/err-directions/blob/master//directions.plug)
+## 33\. [DirectionsPlugin](https://github.com/atalyad/err-directions/blob/master//directions.plug)
 
 gives you the directions from a to b.
 
@@ -319,12 +301,30 @@ gives you the directions from a to b.
 
 ---
 
-## 36\. [DnsUtils](https://github.com/zoni/err-dnsutils/blob/master//dnsutils.plug)
+## 34\. [DnsUtils](https://github.com/zoni/err-dnsutils/blob/master//dnsutils.plug)
 
 Dns utilities: host, dig, nslookup
 
 - Python 2+
 - Install: `!repos install https://github.com/zoni/err-dnsutils.git`
+
+---
+
+## 35\. [Doge](https://github.com/drsm79/err-doge/blob/master//doge.plug)
+
+Make a doge
+
+- Python 2
+- Install: `!repos install https://github.com/drsm79/err-doge.git`
+
+---
+
+## 36\. [Doge](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/doge.plug)
+
+Make a doge
+
+- Python 2
+- Install: `!repos install https://github.com/rhyshort/rhysbot-plugins.git`
 
 ---
 
@@ -337,25 +337,7 @@ Make a doge
 
 ---
 
-## 38\. [Doge](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/doge.plug)
-
-Make a doge
-
-- Python 2
-- Install: `!repos install https://github.com/rhyshort/rhysbot-plugins.git`
-
----
-
-## 39\. [Doge](https://github.com/drsm79/err-doge/blob/master//doge.plug)
-
-Make a doge
-
-- Python 2
-- Install: `!repos install https://github.com/drsm79/err-doge.git`
-
----
-
-## 40\. [Duck](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/duck.plug)
+## 38\. [Duck](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/duck.plug)
 
 Rubber duck debugging at it's best
 
@@ -364,7 +346,7 @@ Rubber duck debugging at it's best
 
 ---
 
-## 41\. [Duck](https://github.com/drsm79/mybot/blob/master/plugins/duck.plug)
+## 39\. [Duck](https://github.com/drsm79/mybot/blob/master/plugins/duck.plug)
 
 Rubber duck debugging at it's best
 
@@ -373,7 +355,7 @@ Rubber duck debugging at it's best
 
 ---
 
-## 42\. [ElizaBot](https://github.com/gbin/err-elizabot/blob/master//elizabot.plug)
+## 40\. [ElizaBot](https://github.com/gbin/err-elizabot/blob/master//elizabot.plug)
 
 El Cheapo shrink for you
 
@@ -382,16 +364,7 @@ El Cheapo shrink for you
 
 ---
 
-## 43\. [EveCentral](https://github.com/ghoti/Rooster/blob/master/plugins/evecentral.plug)
-
-Get prices in Jita via EveCentral
-
-- Python 3
-- Install: `!repos install https://github.com/ghoti/Rooster.git`
-
----
-
-## 44\. [EveCentral](https://github.com/J4LP/rooster/blob/master/plugins/evecentral.plug)
+## 41\. [EveCentral](https://github.com/J4LP/rooster/blob/master/plugins/evecentral.plug)
 
 Get prices in Jita via EveCentral
 
@@ -400,7 +373,16 @@ Get prices in Jita via EveCentral
 
 ---
 
-## 45\. [EveKills](https://github.com/TomNeyland/err-eve-kills/blob/master//evekills.plug)
+## 42\. [EveCentral](https://github.com/ghoti/Rooster/blob/master/plugins/evecentral.plug)
+
+Get prices in Jita via EveCentral
+
+- Python 3
+- Install: `!repos install https://github.com/ghoti/Rooster.git`
+
+---
+
+## 43\. [EveKills](https://github.com/TomNeyland/err-eve-kills/blob/master//evekills.plug)
 
 A plugin for shaming people who die
 
@@ -409,16 +391,7 @@ A plugin for shaming people who die
 
 ---
 
-## 46\. [EveKills](https://github.com/ghoti/Rooster/blob/master/plugins/evekills.plug)
-
-A plugin for shaming people who die
-
-- Python 2+
-- Install: `!repos install https://github.com/ghoti/Rooster.git`
-
----
-
-## 47\. [EveKills](https://github.com/J4LP/rooster/blob/master/plugins/evekills.plug)
+## 44\. [EveKills](https://github.com/J4LP/rooster/blob/master/plugins/evekills.plug)
 
 A plugin for shaming people who die
 
@@ -427,7 +400,16 @@ A plugin for shaming people who die
 
 ---
 
-## 48\. [FaustBot](https://github.com/Scaatis/err-faustbot/blob/master//faust.plug)
+## 45\. [EveKills](https://github.com/ghoti/Rooster/blob/master/plugins/evekills.plug)
+
+A plugin for shaming people who die
+
+- Python 2+
+- Install: `!repos install https://github.com/ghoti/Rooster.git`
+
+---
+
+## 46\. [FaustBot](https://github.com/Scaatis/err-faustbot/blob/master//faust.plug)
 
 Prints a random line from Goethe's Faust in sentence context.
 
@@ -436,7 +418,7 @@ Prints a random line from Goethe's Faust in sentence context.
 
 ---
 
-## 49\. [FbxNano](https://github.com/Kromey/err-fbxnano/blob/master//fbxnano.plug)
+## 47\. [FbxNano](https://github.com/Kromey/err-fbxnano/blob/master//fbxnano.plug)
 
 A plugin with useful commands for our chat server
 
@@ -445,12 +427,30 @@ A plugin with useful commands for our chat server
 
 ---
 
-## 50\. [Fileshare](https://github.com/gbin/err-fileshare/blob/master//fileshare.plug)
+## 48\. [Fileshare](https://github.com/gbin/err-fileshare/blob/master//fileshare.plug)
 
 Make a shared folder available to exchange files over chat.
 
 - Python 2+
 - Install: `!repos install https://github.com/gbin/err-fileshare.git`
+
+---
+
+## 49\. [FreshPots](https://github.com/drsm79/mybot/blob/master/plugins/pots.plug)
+
+let's say hello !
+
+- Python 2
+- Install: `!repos install https://github.com/drsm79/mybot.git`
+
+---
+
+## 50\. [FreshPots](https://github.com/drsm79/err-freshpots/blob/master//pots.plug)
+
+let's say hello !
+
+- Python 2
+- Install: `!repos install https://github.com/drsm79/err-freshpots.git`
 
 ---
 
@@ -463,25 +463,7 @@ let's say hello !
 
 ---
 
-## 52\. [FreshPots](https://github.com/drsm79/mybot/blob/master/plugins/pots.plug)
-
-let's say hello !
-
-- Python 2
-- Install: `!repos install https://github.com/drsm79/mybot.git`
-
----
-
-## 53\. [FreshPots](https://github.com/drsm79/err-freshpots/blob/master//pots.plug)
-
-let's say hello !
-
-- Python 2
-- Install: `!repos install https://github.com/drsm79/err-freshpots.git`
-
----
-
-## 54\. [Fun](https://github.com/hreeder/r2bot-eve-plugins/blob/master//Fun.plug)
+## 52\. [Fun](https://github.com/hreeder/r2bot-eve-plugins/blob/master//Fun.plug)
 
 Fun Features for the bot
 
@@ -490,7 +472,7 @@ Fun Features for the bot
 
 ---
 
-## 55\. [GCalendar](https://github.com/jwm/err-gcalendar/blob/master//gcalendar.plug)
+## 53\. [GCalendar](https://github.com/jwm/err-gcalendar/blob/master//gcalendar.plug)
 
 Interface to Google Calendar
 
@@ -499,7 +481,7 @@ Interface to Google Calendar
 
 ---
 
-## 56\. [GarakBot](https://github.com/ibelle/garakbot/blob/master/plugins/garak.plug)
+## 54\. [GarakBot](https://github.com/ibelle/garakbot/blob/master/plugins/garak.plug)
 
 Garak Obsidian Order Bot
 
@@ -508,7 +490,7 @@ Garak Obsidian Order Bot
 
 ---
 
-## 57\. [GerritBot](https://github.com/chmouel/err-gerrit-changes/blob/master//gb.plug)
+## 55\. [GerritBot](https://github.com/chmouel/err-gerrit-changes/blob/master//gb.plug)
 
 Monitor gerrits reviews post.
 
@@ -517,7 +499,7 @@ Monitor gerrits reviews post.
 
 ---
 
-## 58\. [Gifr](https://github.com/cwjohnston/err-gifr/blob/master//gifr.plug)
+## 56\. [Gifr](https://github.com/cwjohnston/err-gifr/blob/master//gifr.plug)
 
 A silly plugin for randomizing animated gifs
 
@@ -526,7 +508,7 @@ A silly plugin for randomizing animated gifs
 
 ---
 
-## 59\. [Giphy](https://github.com/sijis/err-giphy/blob/master//giphy.plug)
+## 57\. [Giphy](https://github.com/sijis/err-giphy/blob/master//giphy.plug)
 
 It returns a gif from giphy.com.
 
@@ -535,7 +517,7 @@ It returns a gif from giphy.com.
 
 ---
 
-## 60\. [GitBot](https://github.com/gbin/err-gitbot/blob/master//gitbot.plug)
+## 58\. [GitBot](https://github.com/gbin/err-gitbot/blob/master//gitbot.plug)
 
 Some tools to follow your git repositories
 
@@ -544,7 +526,7 @@ Some tools to follow your git repositories
 
 ---
 
-## 61\. [Github](https://github.com/gbin/err-github/blob/master//github.plug)
+## 59\. [Github](https://github.com/gbin/err-github/blob/master//github.plug)
 
 bridge to github
 
@@ -553,7 +535,7 @@ bridge to github
 
 ---
 
-## 62\. [GithubHook](https://github.com/daenney/err-githubhook/blob/master//githubhook.plug)
+## 60\. [GithubHook](https://github.com/daenney/err-githubhook/blob/master//githubhook.plug)
 
 Handle events sent from Github to our webhooks endpoint.
 
@@ -562,7 +544,7 @@ Handle events sent from Github to our webhooks endpoint.
 
 ---
 
-## 63\. [Gitter](https://github.com/gbin/err-backend-gitter/blob/master//gitter.plug)
+## 61\. [Gitter](https://github.com/gbin/err-backend-gitter/blob/master//gitter.plug)
 
 This is a backend implemention for gitter.im.
 
@@ -571,7 +553,7 @@ This is a backend implemention for gitter.im.
 
 ---
 
-## 64\. [Give](https://github.com/f3l/f3lbot/blob/master/plugins/give.plug)
+## 62\. [Give](https://github.com/f3l/f3lbot/blob/master/plugins/give.plug)
 
 "'Give' things to others"
 
@@ -580,7 +562,7 @@ This is a backend implemention for gitter.im.
 
 ---
 
-## 65\. [Greeter](https://github.com/timfreund/err-greeter/blob/master//greeter.plug)
+## 63\. [Greeter](https://github.com/timfreund/err-greeter/blob/master//greeter.plug)
 
 Greeter: say hello to new channel members
 
@@ -589,16 +571,7 @@ Greeter: say hello to new channel members
 
 ---
 
-## 66\. [HelloWorld](https://github.com/nelsonam/meryl/blob/master/plugins/helloworld.plug)
-
-Example "Hello, world!" plugin
-
-- Python 2+
-- Install: `!repos install https://github.com/nelsonam/meryl.git`
-
----
-
-## 67\. [HelloWorld](https://github.com/joshuatobin/err-helloworld/blob/master//helloWorld.plug)
+## 64\. [HelloWorld](https://github.com/joshuatobin/err-helloworld/blob/master//helloWorld.plug)
 
 let's say hello !
 
@@ -607,7 +580,16 @@ let's say hello !
 
 ---
 
-## 68\. [HolidayBot](https://github.com/anitawoodruff/err-holidaybot/blob/master//holidaybot.plug)
+## 65\. [HelloWorld](https://github.com/nelsonam/meryl/blob/master/plugins/helloworld.plug)
+
+Example "Hello, world!" plugin
+
+- Python 2+
+- Install: `!repos install https://github.com/nelsonam/meryl.git`
+
+---
+
+## 66\. [HolidayBot](https://github.com/anitawoodruff/err-holidaybot/blob/master//holidaybot.plug)
 
 Bot which knows who's on holiday at the moment
 
@@ -616,7 +598,7 @@ Bot which knows who's on holiday at the moment
 
 ---
 
-## 69\. [HostedGraphite](https://github.com/sijis/err-hostedgraphite/blob/master//hostedgraphite.plug)
+## 67\. [HostedGraphite](https://github.com/sijis/err-hostedgraphite/blob/master//hostedgraphite.plug)
 
 Get HostedGraphite status and dashboards
 
@@ -625,16 +607,7 @@ Get HostedGraphite status and dashboards
 
 ---
 
-## 70\. [Http](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/http.plug)
-
-Look up http return codes
-
-- Python 2
-- Install: `!repos install https://github.com/rhyshort/rhysbot-plugins.git`
-
----
-
-## 71\. [Http](https://github.com/drsm79/mybot/blob/master/plugins/http.plug)
+## 68\. [Http](https://github.com/drsm79/mybot/blob/master/plugins/http.plug)
 
 Look up http return codes
 
@@ -643,7 +616,16 @@ Look up http return codes
 
 ---
 
-## 72\. [Hubot](https://github.com/carriercomm/err-hubot/blob/master//hubot.plug)
+## 69\. [Http](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/http.plug)
+
+Look up http return codes
+
+- Python 2
+- Install: `!repos install https://github.com/rhyshort/rhysbot-plugins.git`
+
+---
+
+## 70\. [Hubot](https://github.com/carriercomm/err-hubot/blob/master//hubot.plug)
 
 Hubot emulator
 
@@ -652,7 +634,7 @@ Hubot emulator
 
 ---
 
-## 73\. [IMDb](https://github.com/sijis/err-imdb/blob/master//imdb.plug)
+## 71\. [IMDb](https://github.com/sijis/err-imdb/blob/master//imdb.plug)
 
 Searches IMDb for movie titles
 
@@ -661,7 +643,7 @@ Searches IMDb for movie titles
 
 ---
 
-## 74\. [ImageBot](https://github.com/gbin/err-imagebot/blob/master//imagebot.plug)
+## 72\. [ImageBot](https://github.com/gbin/err-imagebot/blob/master//imagebot.plug)
 
 Show me something !
 
@@ -670,7 +652,7 @@ Show me something !
 
 ---
 
-## 75\. [InsultBot](https://github.com/xnaveira/err-insult/blob/master//insultBot.plug)
+## 73\. [InsultBot](https://github.com/xnaveira/err-insult/blob/master//insultBot.plug)
 
 I'll insult anybody for you
 
@@ -679,7 +661,7 @@ I'll insult anybody for you
 
 ---
 
-## 76\. [Insulter](https://github.com/FrankZwiers/err-insulter/blob/master//insulter.plug)
+## 74\. [Insulter](https://github.com/FrankZwiers/err-insulter/blob/master//insulter.plug)
 
 An Err plugin that will insult a user in a room
 
@@ -688,7 +670,7 @@ An Err plugin that will insult a user in a room
 
 ---
 
-## 77\. [Interact](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/interactdemo.plug)
+## 75\. [Interact](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/interactdemo.plug)
 
 A demo for showing interact control.
 
@@ -697,7 +679,7 @@ A demo for showing interact control.
 
 ---
 
-## 78\. [Interactive](https://github.com/kongluoxing/TomBot/blob/master/plugins/builtins/interactive.plug)
+## 76\. [Interactive](https://github.com/kongluoxing/TomBot/blob/master/plugins/builtins/interactive.plug)
 
 Paging support
 
@@ -706,7 +688,7 @@ Paging support
 
 ---
 
-## 79\. [JIRA](https://github.com/cwjohnston/err-jira/blob/master//jira.plug)
+## 77\. [JIRA](https://github.com/cwjohnston/err-jira/blob/master//jira.plug)
 
 An Err plugin for generating links to JIRA issues
 
@@ -715,7 +697,7 @@ An Err plugin for generating links to JIRA issues
 
 ---
 
-## 80\. [Jabberzac Magic](https://github.com/spyn/dungarmatrix/blob/master/plugins/jzacMagic.plug)
+## 78\. [Jabberzac Magic](https://github.com/spyn/dungarmatrix/blob/master/plugins/jzacMagic.plug)
 
 Imported from Dungarmatic trademark
 
@@ -724,7 +706,7 @@ Imported from Dungarmatic trademark
 
 ---
 
-## 81\. [Jabberzac Markov](https://github.com/spyn/dungarmatrix/blob/master/plugins/jzacMarkov.plug)
+## 79\. [Jabberzac Markov](https://github.com/spyn/dungarmatrix/blob/master/plugins/jzacMarkov.plug)
 
 Imported from Dungarmatic trademark
 
@@ -733,7 +715,7 @@ Imported from Dungarmatic trademark
 
 ---
 
-## 82\. [JenkinsBot](https://github.com/benvd/err-jenkins/blob/master//jenkinsbot.plug)
+## 80\. [JenkinsBot](https://github.com/benvd/err-jenkins/blob/master//jenkinsbot.plug)
 
 Integrate with Jenkins CI
 
@@ -742,16 +724,7 @@ Integrate with Jenkins CI
 
 ---
 
-## 83\. [Jira](https://github.com/sijis/err-jira/blob/master//jira.plug)
-
-Jira plugin
-
-- Python 2+
-- Install: `!repos install https://github.com/sijis/err-jira.git`
-
----
-
-## 84\. [Jira](https://github.com/jvasallo/err-plugins/blob/master/err-jira/jira.plug)
+## 81\. [Jira](https://github.com/jvasallo/err-plugins/blob/master/err-jira/jira.plug)
 
 Jira plugin
 
@@ -760,7 +733,16 @@ Jira plugin
 
 ---
 
-## 85\. [KillMe](https://github.com/gbin/err-killme/blob/master//killme.plug)
+## 82\. [Jira](https://github.com/sijis/err-jira/blob/master//jira.plug)
+
+Jira plugin
+
+- Python 2+
+- Install: `!repos install https://github.com/sijis/err-jira.git`
+
+---
+
+## 83\. [KillMe](https://github.com/gbin/err-killme/blob/master//killme.plug)
 
 Kill your bot.
 
@@ -769,7 +751,7 @@ Kill your bot.
 
 ---
 
-## 86\. [Kudos](https://github.com/sijis/err-kudos/blob/master//kudos.plug)
+## 84\. [Kudos](https://github.com/sijis/err-kudos/blob/master//kudos.plug)
 
 This plugin gives kudos!
 
@@ -778,7 +760,7 @@ This plugin gives kudos!
 
 ---
 
-## 87\. [LastFm](https://github.com/hreeder/r2bot-eve-plugins/blob/master//LastFm.plug)
+## 85\. [LastFm](https://github.com/hreeder/r2bot-eve-plugins/blob/master//LastFm.plug)
 
 LastFm Features for the bot
 
@@ -787,7 +769,7 @@ LastFm Features for the bot
 
 ---
 
-## 88\. [Link](https://github.com/sijis/err-link/blob/master//link.plug)
+## 86\. [Link](https://github.com/sijis/err-link/blob/master//link.plug)
 
 Returns user defined links from short commands
 
@@ -796,7 +778,7 @@ Returns user defined links from short commands
 
 ---
 
-## 89\. [LinksBot](https://github.com/brycied00d/err-linksBot/blob/master//LinksBot.plug)
+## 87\. [LinksBot](https://github.com/brycied00d/err-linksBot/blob/master//LinksBot.plug)
 
 Plugin that handle links posted in chatrooms
 
@@ -805,7 +787,7 @@ Plugin that handle links posted in chatrooms
 
 ---
 
-## 90\. [Logbot](https://github.com/allyunion/err-logbot/blob/master//logbot.plug)
+## 88\. [Logbot](https://github.com/allyunion/err-logbot/blob/master//logbot.plug)
 
 An Err plugin that can do logging to a MySQL or syslog
 
@@ -814,7 +796,7 @@ An Err plugin that can do logging to a MySQL or syslog
 
 ---
 
-## 91\. [MagicEightBall](https://github.com/cwjohnston/err-magiceightball/blob/master//magiceightball.plug)
+## 89\. [MagicEightBall](https://github.com/cwjohnston/err-magiceightball/blob/master//magiceightball.plug)
 
 An Err plugin for answering yes-no questions
 
@@ -823,7 +805,7 @@ An Err plugin for answering yes-no questions
 
 ---
 
-## 92\. [Magnet](https://github.com/linuxtechie/transmission-gtalk/blob/master/plugin/magnet.plug)
+## 90\. [Magnet](https://github.com/linuxtechie/transmission-gtalk/blob/master/plugin/magnet.plug)
 
 Add magnet to currently running transmission-daemon
 
@@ -832,7 +814,7 @@ Add magnet to currently running transmission-daemon
 
 ---
 
-## 93\. [MailWatch](https://github.com/zoni/err-mailwatch/blob/master//mailwatch.plug)
+## 91\. [MailWatch](https://github.com/zoni/err-mailwatch/blob/master//mailwatch.plug)
 
 Watch specified mailboxes for new mails
 
@@ -841,7 +823,7 @@ Watch specified mailboxes for new mails
 
 ---
 
-## 94\. [MailboxBot](https://github.com/arrrrr/err-mailboxbot/blob/master//MailboxBot.plug)
+## 92\. [MailboxBot](https://github.com/arrrrr/err-mailboxbot/blob/master//MailboxBot.plug)
 
 Queue or relay messages for members not present in a MUC or an arbitrary mailbox name
 
@@ -850,7 +832,7 @@ Queue or relay messages for members not present in a MUC or an arbitrary mailbox
 
 ---
 
-## 95\. [MarketTools](https://github.com/hreeder/r2bot-eve-plugins/blob/master//MarketTools.plug)
+## 93\. [MarketTools](https://github.com/hreeder/r2bot-eve-plugins/blob/master//MarketTools.plug)
 
 Eve Market related tools and commands
 
@@ -859,7 +841,7 @@ Eve Market related tools and commands
 
 ---
 
-## 96\. [MarkovBot](https://github.com/TehMillhouse/err-markovbot/blob/master//markov.plug)
+## 94\. [MarkovBot](https://github.com/TehMillhouse/err-markovbot/blob/master//markov.plug)
 
 Markov chain-based text generator
 
@@ -868,7 +850,7 @@ Markov chain-based text generator
 
 ---
 
-## 97\. [MathBot](https://github.com/hanks/Mathbot_for_hipchat/blob/master//mathbot.plug)
+## 95\. [MathBot](https://github.com/hanks/Mathbot_for_hipchat/blob/master//mathbot.plug)
 
 Simple four operation rubes bot!
 
@@ -877,7 +859,7 @@ Simple four operation rubes bot!
 
 ---
 
-## 98\. [MemeOn](https://github.com/drsm79/err-memeon/blob/master//meme.plug)
+## 96\. [MemeOn](https://github.com/drsm79/err-memeon/blob/master//meme.plug)
 
 let's say hello !
 
@@ -886,7 +868,7 @@ let's say hello !
 
 ---
 
-## 99\. [MensaBot](https://github.com/jspam/mensabot/blob/master//mensabot.plug)
+## 97\. [MensaBot](https://github.com/jspam/mensabot/blob/master//mensabot.plug)
 
 Prints the menu @Mensa Uni Karlsruhe for this day (before 2pm) or the next day (2pm and after) in a compact form.
 
@@ -895,7 +877,7 @@ Prints the menu @Mensa Uni Karlsruhe for this day (before 2pm) or the next day (
 
 ---
 
-## 100\. [Mike](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/mike.plug)
+## 98\. [Mike](https://github.com/rhyshort/rhysbot-plugins/blob/master/plugins/mike.plug)
 
 Mike Wallace is the best person ever [ping!]
 
@@ -904,7 +886,7 @@ Mike Wallace is the best person ever [ping!]
 
 ---
 
-## 101\. [Mike](https://github.com/drsm79/mybot/blob/master/plugins/mike.plug)
+## 99\. [Mike](https://github.com/drsm79/mybot/blob/master/plugins/mike.plug)
 
 Mike Wallace is the best person ever [ping!]
 
@@ -913,7 +895,7 @@ Mike Wallace is the best person ever [ping!]
 
 ---
 
-## 102\. [Music](https://github.com/benvd/err-music/blob/master//music.plug)
+## 100\. [Music](https://github.com/benvd/err-music/blob/master//music.plug)
 
 Fetch lyrics, get info about artists, etc.
 
@@ -922,7 +904,7 @@ Fetch lyrics, get info about artists, etc.
 
 ---
 
-## 103\. [Nagios](https://github.com/jwm/err-nagios/blob/master//nagiosbot.plug)
+## 101\. [Nagios](https://github.com/jwm/err-nagios/blob/master//nagiosbot.plug)
 
 Interface to Nagios
 
@@ -931,7 +913,7 @@ Interface to Nagios
 
 ---
 
-## 104\. [Nettools](https://github.com/gbin/err-nettools/blob/master//nettools.plug)
+## 102\. [Nettools](https://github.com/gbin/err-nettools/blob/master//nettools.plug)
 
 various network query tools
 
@@ -940,7 +922,7 @@ various network query tools
 
 ---
 
-## 105\. [OTP](https://github.com/gbin/err-otp/blob/master//otp.plug)
+## 103\. [OTP](https://github.com/gbin/err-otp/blob/master//otp.plug)
 
 This adds OTP feature to errbot.
 
@@ -949,7 +931,7 @@ This adds OTP feature to errbot.
 
 ---
 
-## 106\. [OctopusDeploy](https://github.com/spyn/dungarmatrix/blob/master/plugins.old/octopusDeploy.plug)
+## 104\. [OctopusDeploy](https://github.com/spyn/dungarmatrix/blob/master/plugins.old/octopusDeploy.plug)
 
 Octopus Deploy plugin
 
@@ -958,7 +940,7 @@ Octopus Deploy plugin
 
 ---
 
-## 107\. [OnCall](https://github.com/timfreund/err-oncall/blob/master//oncall.plug)
+## 105\. [OnCall](https://github.com/timfreund/err-oncall/blob/master//oncall.plug)
 
 On Call: find room administrators and others when they're away from the keyboard
 
@@ -967,7 +949,7 @@ On Call: find room administrators and others when they're away from the keyboard
 
 ---
 
-## 108\. [PagerDuty](https://github.com/cwjohnston/err-pagerduty/blob/master//pagerduty.plug)
+## 106\. [PagerDuty](https://github.com/cwjohnston/err-pagerduty/blob/master//pagerduty.plug)
 
 A plugin for interacting with PagerDuty
 
@@ -976,7 +958,7 @@ A plugin for interacting with PagerDuty
 
 ---
 
-## 109\. [PhoneValet](https://github.com/gbin/err-phonevalet/blob/master//phoneValet.plug)
+## 107\. [PhoneValet](https://github.com/gbin/err-phonevalet/blob/master//phoneValet.plug)
 
 manage you calls and sms by chatting
 
@@ -985,7 +967,7 @@ manage you calls and sms by chatting
 
 ---
 
-## 110\. [Ping](https://github.com/J4LP/rooster/blob/master/plugins/ping.plug)
+## 108\. [Ping](https://github.com/J4LP/rooster/blob/master/plugins/ping.plug)
 
 Err Bot plugin to ping groups of people
 
@@ -994,12 +976,30 @@ Err Bot plugin to ping groups of people
 
 ---
 
-## 111\. [Ping](https://github.com/sijis/err-ping/blob/master//ping.plug)
+## 109\. [Ping](https://github.com/jvasallo/err-plugins/blob/master/err-ping/ping.plug)
+
+This plugin to is to determine if bot is alive
+
+- Python 2
+- Install: `!repos install https://github.com/jvasallo/err-plugins.git`
+
+---
+
+## 110\. [Ping](https://github.com/sijis/err-ping/blob/master//ping.plug)
 
 This plugin to is to determine if bot is alive
 
 - Python 2+
 - Install: `!repos install https://github.com/sijis/err-ping.git`
+
+---
+
+## 111\. [Ping](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/ping.plug)
+
+to make sure Tom is working
+
+- Python 2+
+- Install: `!repos install https://github.com/kongluoxing/TomBot.git`
 
 ---
 
@@ -1012,25 +1012,7 @@ Err Bot plugin to ping groups of people
 
 ---
 
-## 113\. [Ping](https://github.com/jvasallo/err-plugins/blob/master/err-ping/ping.plug)
-
-This plugin to is to determine if bot is alive
-
-- Python 2
-- Install: `!repos install https://github.com/jvasallo/err-plugins.git`
-
----
-
-## 114\. [Ping](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/ping.plug)
-
-to make sure Tom is working
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot.git`
-
----
-
-## 115\. [Pkg](https://github.com/f3l/f3lbot/blob/master/plugins/pkg.plug)
+## 113\. [Pkg](https://github.com/f3l/f3lbot/blob/master/plugins/pkg.plug)
 
 "Query Arch-Repos for packages and maintainers"
 
@@ -1039,7 +1021,7 @@ to make sure Tom is working
 
 ---
 
-## 116\. [PlayBook](https://github.com/kongluoxing/TomBot/blob/master/plugins/ansible/playbook.plug)
+## 114\. [PlayBook](https://github.com/kongluoxing/TomBot/blob/master/plugins/ansible/playbook.plug)
 
 Ansible playbook runner
 
@@ -1048,16 +1030,7 @@ Ansible playbook runner
 
 ---
 
-## 117\. [Players](https://github.com/TheArchives/Inter/blob/master/plugins/players.plug)
-
-A plugin that tracks online players on all connected servers.
-
-- Python 2
-- Install: `!repos install https://github.com/TheArchives/Inter.git`
-
----
-
-## 118\. [Plus](https://github.com/gbin/err-social/blob/master//plus.plug)
+## 115\. [Plus](https://github.com/gbin/err-social/blob/master//plus.plug)
 
 Follow google+ users
 
@@ -1066,7 +1039,7 @@ Follow google+ users
 
 ---
 
-## 119\. [PollBot](https://github.com/gbin/err-pollbot/blob/master//pollbot.plug)
+## 116\. [PollBot](https://github.com/gbin/err-pollbot/blob/master//pollbot.plug)
 
 let's decide what to do
 
@@ -1075,7 +1048,7 @@ let's decide what to do
 
 ---
 
-## 120\. [Posters](https://github.com/gbin/err-imagebot/blob/master//posters.plug)
+## 117\. [Posters](https://github.com/gbin/err-imagebot/blob/master//posters.plug)
 
 various posters..
 
@@ -1084,7 +1057,7 @@ various posters..
 
 ---
 
-## 121\. [PuppyBot](https://github.com/estherbester/err_puppybot/blob/master/puppybot/puppybot.plug)
+## 118\. [PuppyBot](https://github.com/estherbester/err_puppybot/blob/master/puppybot/puppybot.plug)
 
 Fetch me a flickr photo
 
@@ -1093,7 +1066,7 @@ Fetch me a flickr photo
 
 ---
 
-## 122\. [Pypi](https://github.com/gbin/err-pypi/blob/master//pypi.plug)
+## 119\. [Pypi](https://github.com/gbin/err-pypi/blob/master//pypi.plug)
 
 Some commands to query pypi
 
@@ -1102,7 +1075,7 @@ Some commands to query pypi
 
 ---
 
-## 123\. [PythianBot](https://github.com/pythiannunez/err-pythianbot/blob/master//pythianbot.plug)
+## 120\. [PythianBot](https://github.com/pythiannunez/err-pythianbot/blob/master//pythianbot.plug)
 
 Some misc tools for pythianites
 
@@ -1111,7 +1084,7 @@ Some misc tools for pythianites
 
 ---
 
-## 124\. [Quote](https://github.com/Betriebsrat/err-quote/blob/master//Quote.plug)
+## 121\. [Quote](https://github.com/Betriebsrat/err-quote/blob/master//Quote.plug)
 
 Simple sqlite based quote storage
 
@@ -1120,7 +1093,7 @@ Simple sqlite based quote storage
 
 ---
 
-## 125\. [RSSFeed](https://github.com/yalker24/err-feedparser/blob/master//RSSFeed.plug)
+## 122\. [RSSFeed](https://github.com/yalker24/err-feedparser/blob/master//RSSFeed.plug)
 
 
 
@@ -1129,7 +1102,7 @@ Simple sqlite based quote storage
 
 ---
 
-## 126\. [RSSFeedPlugin](https://github.com/atalyad/err-rssfeed/blob/master//rss_feed.plug)
+## 123\. [RSSFeedPlugin](https://github.com/atalyad/err-rssfeed/blob/master//rss_feed.plug)
 
 rss feed.
 
@@ -1138,7 +1111,7 @@ rss feed.
 
 ---
 
-## 127\. [RT](https://github.com/jwm/err-rt/blob/master//rtbot.plug)
+## 124\. [RT](https://github.com/jwm/err-rt/blob/master//rtbot.plug)
 
 Interface to Request Tracker (RT)
 
@@ -1147,7 +1120,7 @@ Interface to Request Tracker (RT)
 
 ---
 
-## 128\. [Random](https://github.com/oversize/err-random/blob/master//random.plug)
+## 125\. [Random](https://github.com/oversize/err-random/blob/master//random.plug)
 
 A random number generating plugin
 
@@ -1156,7 +1129,7 @@ A random number generating plugin
 
 ---
 
-## 129\. [Reddit](https://github.com/hreeder/r2bot-eve-plugins/blob/master//Reddit.plug)
+## 126\. [Reddit](https://github.com/hreeder/r2bot-eve-plugins/blob/master//Reddit.plug)
 
 Reddit Commands
 
@@ -1165,7 +1138,7 @@ Reddit Commands
 
 ---
 
-## 130\. [ReminderPlugin](https://github.com/kdknowlton/err-reminders/blob/master//reminders.plug)
+## 127\. [ReminderPlugin](https://github.com/kdknowlton/err-reminders/blob/master//reminders.plug)
 
 This module allows you to tell the bot in chat to give you a reminder at some specified time.
 
@@ -1174,7 +1147,7 @@ This module allows you to tell the bot in chat to give you a reminder at some sp
 
 ---
 
-## 131\. [ReviewBoardBot](https://github.com/glenbot/err-reviewboard/blob/master//rbbot.plug)
+## 128\. [ReviewBoardBot](https://github.com/glenbot/err-reviewboard/blob/master//rbbot.plug)
 
 Monitor review board requests and post to chat
 
@@ -1183,7 +1156,7 @@ Monitor review board requests and post to chat
 
 ---
 
-## 132\. [RssPush](https://github.com/tobika/err-rsspush/blob/master//rsspush.plug)
+## 129\. [RssPush](https://github.com/tobika/err-rsspush/blob/master//rsspush.plug)
 
 Example rsspush "Hello, world!" plugin
 
@@ -1192,7 +1165,7 @@ Example rsspush "Hello, world!" plugin
 
 ---
 
-## 133\. [Rundeck](https://github.com/raffraffraff/err-rundeck/blob/master//err-rundeck.plug)
+## 130\. [Rundeck](https://github.com/raffraffraff/err-rundeck/blob/master//err-rundeck.plug)
 
 An Err plugin for Rundeck
 
@@ -1201,7 +1174,7 @@ An Err plugin for Rundeck
 
 ---
 
-## 134\. [SVSL](https://github.com/KeijiAurora/PingSVSL_errbot/blob/master//svsl.plug)
+## 131\. [SVSL](https://github.com/KeijiAurora/PingSVSL_errbot/blob/master//svsl.plug)
 
 Err Bot plugin to ping SVSL
 
@@ -1210,7 +1183,16 @@ Err Bot plugin to ping SVSL
 
 ---
 
-## 135\. [Salt](https://github.com/sijis/err-salt/blob/master//salt.plug)
+## 132\. [Salt](https://github.com/jvasallo/err-plugins/blob/master/err-salt/salt.plug)
+
+Salt plugin to execute remote commands
+
+- Python 2
+- Install: `!repos install https://github.com/jvasallo/err-plugins.git`
+
+---
+
+## 133\. [Salt](https://github.com/sijis/err-salt/blob/master//salt.plug)
 
 Salt plugin to execute remote commands
 
@@ -1219,16 +1201,7 @@ Salt plugin to execute remote commands
 
 ---
 
-## 136\. [Salt](https://github.com/jvasallo/err-plugins/blob/master/err-salt/salt.plug)
-
-Salt plugin to execute remote commands
-
-- Python 2
-- Install: `!repos install https://github.com/jvasallo/err-plugins.git`
-
----
-
-## 137\. [SayBot](https://github.com/log0ymxm/err-say/blob/master//saybot.plug)
+## 134\. [SayBot](https://github.com/log0ymxm/err-say/blob/master//saybot.plug)
 
 A command for saying things
 
@@ -1237,7 +1210,7 @@ A command for saying things
 
 ---
 
-## 138\. [SecondLife](https://github.com/zoni/err-secondlife/blob/master//secondlife.plug)
+## 135\. [SecondLife](https://github.com/zoni/err-secondlife/blob/master//secondlife.plug)
 
 Integrating your Second Life into Err
 
@@ -1246,7 +1219,7 @@ Integrating your Second Life into Err
 
 ---
 
-## 139\. [SedBot](https://github.com/Kha/err-sedbot/blob/master//sedbot.plug)
+## 136\. [SedBot](https://github.com/Kha/err-sedbot/blob/master//sedbot.plug)
 
 Execute simple sed substitute commands
 
@@ -1255,7 +1228,7 @@ Execute simple sed substitute commands
 
 ---
 
-## 140\. [Sensu](https://github.com/cwjohnston/err-sensu/blob/master//sensu.plug)
+## 137\. [Sensu](https://github.com/cwjohnston/err-sensu/blob/master//sensu.plug)
 
 Interact with Sensu API
 
@@ -1264,7 +1237,7 @@ Interact with Sensu API
 
 ---
 
-## 141\. [ShellExec](https://github.com/sarlalian/err-shellexec/blob/master//shellexec.plug)
+## 138\. [ShellExec](https://github.com/sarlalian/err-shellexec/blob/master//shellexec.plug)
 
 A plugin for Err, that allows users to run shell scripts and get the results in chat
 
@@ -1273,7 +1246,7 @@ A plugin for Err, that allows users to run shell scripts and get the results in 
 
 ---
 
-## 142\. [ShowXkcd](https://github.com/drsm79/err-xkcd/blob/master//xkcd.plug)
+## 139\. [ShowXkcd](https://github.com/drsm79/err-xkcd/blob/master//xkcd.plug)
 
 Show the image and alt text when someone links to xkcd
 
@@ -1282,7 +1255,7 @@ Show the image and alt text when someone links to xkcd
 
 ---
 
-## 143\. [Simsimi](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/simsimi.plug)
+## 140\. [Simsimi](https://github.com/kongluoxing/TomBot/blob/master/plugins/user/simsimi.plug)
 
 A clever chat bot, powered by Simsimi.com
 
@@ -1291,16 +1264,7 @@ A clever chat bot, powered by Simsimi.com
 
 ---
 
-## 144\. [Skeleton](https://github.com/zoni/err-skeleton/blob/master//skeleton.plug)
-
-An Err plugin skeleton
-
-- Python 3
-- Install: `!repos install https://github.com/zoni/err-skeleton.git`
-
----
-
-## 145\. [Skeleton](https://github.com/spyn/dungarmatrix/blob/master/plugins/skeleton.plug)
+## 141\. [Skeleton](https://github.com/spyn/dungarmatrix/blob/master/plugins/skeleton.plug)
 
 An Err plugin skeleton
 
@@ -1309,16 +1273,16 @@ An Err plugin skeleton
 
 ---
 
-## 146\. [Smiles](https://github.com/J4LP/rooster/blob/master/plugins/smiles.plug)
+## 142\. [Skeleton](https://github.com/zoni/err-skeleton/blob/master//skeleton.plug)
 
-herpaderpa
+An Err plugin skeleton
 
 - Python 3
-- Install: `!repos install https://github.com/J4LP/rooster.git`
+- Install: `!repos install https://github.com/zoni/err-skeleton.git`
 
 ---
 
-## 147\. [Smiles](https://github.com/ghoti/Rooster/blob/master/plugins/smiles.plug)
+## 143\. [Smiles](https://github.com/ghoti/Rooster/blob/master/plugins/smiles.plug)
 
 herpaderpa
 
@@ -1327,7 +1291,16 @@ herpaderpa
 
 ---
 
-## 148\. [Spree](https://github.com/motord/err-spree/blob/master//spree.plug)
+## 144\. [Smiles](https://github.com/J4LP/rooster/blob/master/plugins/smiles.plug)
+
+herpaderpa
+
+- Python 3
+- Install: `!repos install https://github.com/J4LP/rooster.git`
+
+---
+
+## 145\. [Spree](https://github.com/motord/err-spree/blob/master//spree.plug)
 
 let's do business !
 
@@ -1336,7 +1309,7 @@ let's do business !
 
 ---
 
-## 149\. [St2](https://github.com/fmnisme/err-stackstorm/blob/master//st2.plug)
+## 146\. [St2](https://github.com/fmnisme/err-stackstorm/blob/master//st2.plug)
 
 This is a plugin for st2
 
@@ -1345,7 +1318,7 @@ This is a plugin for st2
 
 ---
 
-## 150\. [StackOverflow](https://github.com/jvasallo/err-stackoverflow/blob/master//stackoverflow.plug)
+## 147\. [StackOverflow](https://github.com/jvasallo/err-stackoverflow/blob/master//stackoverflow.plug)
 
 Returns top 5 stackoverflow results
 
@@ -1354,7 +1327,7 @@ Returns top 5 stackoverflow results
 
 ---
 
-## 151\. [StalkerBot](https://github.com/gbin/err-stalkerbot/blob/master//stalkerbot.plug)
+## 148\. [StalkerBot](https://github.com/gbin/err-stalkerbot/blob/master//stalkerbot.plug)
 
 Where is this guy ?
 
@@ -1363,7 +1336,7 @@ Where is this guy ?
 
 ---
 
-## 152\. [Sumologic](https://github.com/sijis/err-sumologic/blob/master//sumologic.plug)
+## 149\. [Sumologic](https://github.com/sijis/err-sumologic/blob/master//sumologic.plug)
 
 This plugin run the sumologic search and collector functions
 
@@ -1372,7 +1345,7 @@ This plugin run the sumologic search and collector functions
 
 ---
 
-## 153\. [TV](https://github.com/gbin/err-tv/blob/master//tv.plug)
+## 150\. [TV](https://github.com/gbin/err-tv/blob/master//tv.plug)
 
 So what's the status of this show ?
 
@@ -1381,7 +1354,7 @@ So what's the status of this show ?
 
 ---
 
-## 154\. [Task](https://github.com/staircaseJapes/slack/blob/master/plugins/Task/task.plug)
+## 151\. [Task](https://github.com/staircaseJapes/slack/blob/master/plugins/Task/task.plug)
 
 Intesgration between Slack and Todoist
 
@@ -1390,7 +1363,7 @@ Intesgration between Slack and Todoist
 
 ---
 
-## 155\. [TestPlugin](https://github.com/atinaxe/err-testplugin/blob/master//testplugin.plug)
+## 152\. [TestPlugin](https://github.com/atinaxe/err-testplugin/blob/master//testplugin.plug)
 
 Just for testing if installing from an arbitrary repo works.
 
@@ -1399,7 +1372,7 @@ Just for testing if installing from an arbitrary repo works.
 
 ---
 
-## 156\. [Time](https://github.com/hreeder/r2bot-eve-plugins/blob/master//Time.plug)
+## 153\. [Time](https://github.com/hreeder/r2bot-eve-plugins/blob/master//Time.plug)
 
 A set of time tools for eve players!
 
@@ -1408,7 +1381,16 @@ A set of time tools for eve players!
 
 ---
 
-## 157\. [TimeBot](https://github.com/J4LP/rooster/blob/master/plugins/timebot.plug)
+## 154\. [TimeBot](https://github.com/ghoti/Rooster/blob/master/plugins/timebot.plug)
+
+what time is it ?
+
+- Python 2+
+- Install: `!repos install https://github.com/ghoti/Rooster.git`
+
+---
+
+## 155\. [TimeBot](https://github.com/J4LP/rooster/blob/master/plugins/timebot.plug)
 
 what time is it ?
 
@@ -1417,7 +1399,7 @@ what time is it ?
 
 ---
 
-## 158\. [TimeBot](https://github.com/gbin/err-time/blob/master//timebot.plug)
+## 156\. [TimeBot](https://github.com/gbin/err-time/blob/master//timebot.plug)
 
 what time is it ?
 
@@ -1426,16 +1408,7 @@ what time is it ?
 
 ---
 
-## 159\. [TimeBot](https://github.com/ghoti/Rooster/blob/master/plugins/timebot.plug)
-
-what time is it ?
-
-- Python 2+
-- Install: `!repos install https://github.com/ghoti/Rooster.git`
-
----
-
-## 160\. [TimeMachine](https://github.com/gbin/err-timemachine/blob/master//timemachine.plug)
+## 157\. [TimeMachine](https://github.com/gbin/err-timemachine/blob/master//timemachine.plug)
 
 let's go back in time !
 
@@ -1444,7 +1417,7 @@ let's go back in time !
 
 ---
 
-## 161\. [Todo list](https://github.com/arrrrr/err-todolist/blob/master//todolist.plug)
+## 158\. [Todo list](https://github.com/arrrrr/err-todolist/blob/master//todolist.plug)
 
 A simple todo-list to manage things that guybrush needs
 
@@ -1453,7 +1426,7 @@ A simple todo-list to manage things that guybrush needs
 
 ---
 
-## 162\. [TopGun](https://github.com/krismolendyke/err-topgunbot/blob/master//topGunBot.plug)
+## 159\. [TopGun](https://github.com/krismolendyke/err-topgunbot/blob/master//topGunBot.plug)
 
 TOP GUN
 
@@ -1462,7 +1435,7 @@ TOP GUN
 
 ---
 
-## 163\. [Tourney](https://github.com/gbin/err-tourney/blob/master//tourney.plug)
+## 160\. [Tourney](https://github.com/gbin/err-tourney/blob/master//tourney.plug)
 
 Maintain an elo rating system.
 
@@ -1471,7 +1444,7 @@ Maintain an elo rating system.
 
 ---
 
-## 164\. [Tox](https://github.com/gbin/err-backend-tox/blob/master//tox.plug)
+## 161\. [Tox](https://github.com/gbin/err-backend-tox/blob/master//tox.plug)
 
 This is the TOX backend for Err.
 
@@ -1480,7 +1453,7 @@ This is the TOX backend for Err.
 
 ---
 
-## 165\. [Translate](https://github.com/benvd/err-translate/blob/master//translate.plug)
+## 162\. [Translate](https://github.com/benvd/err-translate/blob/master//translate.plug)
 
 Translate arbitrary strings
 
@@ -1489,7 +1462,7 @@ Translate arbitrary strings
 
 ---
 
-## 166\. [TravisHook](https://github.com/daenney/err-travishook/blob/master//travishook.plug)
+## 163\. [TravisHook](https://github.com/daenney/err-travishook/blob/master//travishook.plug)
 
 Handle events sent from Travis-CI to our webhooks endpoint.
 
@@ -1498,7 +1471,25 @@ Handle events sent from Travis-CI to our webhooks endpoint.
 
 ---
 
-## 167\. [Trello](https://github.com/avengerpenguin/alfred/blob/master/plugins/trello.plug)
+## 164\. [Trello](https://github.com/J4LP/rooster/blob/master/plugins/trello.plug)
+
+Get active cards from list
+
+- Python 3
+- Install: `!repos install https://github.com/J4LP/rooster.git`
+
+---
+
+## 165\. [Trello](https://github.com/ghoti/Rooster/blob/master/plugins/trello.plug)
+
+Get active cards from list
+
+- Python 3
+- Install: `!repos install https://github.com/ghoti/Rooster.git`
+
+---
+
+## 166\. [Trello](https://github.com/avengerpenguin/alfred/blob/master/plugins/trello.plug)
 
 Lists Trello cards
 
@@ -1507,25 +1498,7 @@ Lists Trello cards
 
 ---
 
-## 168\. [Trello](https://github.com/J4LP/rooster/blob/master/plugins/trello.plug)
-
-Get active cards from list
-
-- Python 3
-- Install: `!repos install https://github.com/J4LP/rooster.git`
-
----
-
-## 169\. [Trello](https://github.com/ghoti/Rooster/blob/master/plugins/trello.plug)
-
-Get active cards from list
-
-- Python 3
-- Install: `!repos install https://github.com/ghoti/Rooster.git`
-
----
-
-## 170\. [TrelloBot](https://github.com/drsm79/err-trello/blob/master//trello.plug)
+## 167\. [TrelloBot](https://github.com/drsm79/err-trello/blob/master//trello.plug)
 
 Add messages to trello cards
 
@@ -1534,7 +1507,7 @@ Add messages to trello cards
 
 ---
 
-## 171\. [TwilioLookup](https://github.com/RobSpectre/err-twilio-lookup/blob/master//err-twilio-lookup.plug)
+## 168\. [TwilioLookup](https://github.com/RobSpectre/err-twilio-lookup/blob/master//err-twilio-lookup.plug)
 
 Plugin for retrieving data on phone numbers from Twilio Lookup.
 
@@ -1543,7 +1516,7 @@ Plugin for retrieving data on phone numbers from Twilio Lookup.
 
 ---
 
-## 172\. [TwssBot](https://github.com/log0ymxm/err-twss/blob/master//twss.plug)
+## 169\. [TwssBot](https://github.com/log0ymxm/err-twss/blob/master//twss.plug)
 
 That's what she said
 
@@ -1552,7 +1525,7 @@ That's what she said
 
 ---
 
-## 173\. [UrlCheck](https://github.com/yalker24/urlcheck/blob/master//UrlCheck.plug)
+## 170\. [UrlCheck](https://github.com/yalker24/urlcheck/blob/master//UrlCheck.plug)
 
 displays title of urls
 
@@ -1561,7 +1534,7 @@ displays title of urls
 
 ---
 
-## 174\. [UrlMatcher](https://github.com/mrshu/err-plugins/blob/master/err-urlmatcher/urlmatcher.plug)
+## 171\. [UrlMatcher](https://github.com/mrshu/err-plugins/blob/master/err-urlmatcher/urlmatcher.plug)
 
 Get a preview of any link pasted to your chatroom.
 
@@ -1570,7 +1543,7 @@ Get a preview of any link pasted to your chatroom.
 
 ---
 
-## 175\. [VMware](https://github.com/sijis/err-vmware/blob/master//vmware.plug)
+## 172\. [VMware](https://github.com/sijis/err-vmware/blob/master//vmware.plug)
 
 VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
@@ -1579,7 +1552,7 @@ VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
 ---
 
-## 176\. [VMware](https://github.com/jvasallo/err-plugins/blob/master/err-vmware/vmware.plug)
+## 173\. [VMware](https://github.com/jvasallo/err-plugins/blob/master/err-vmware/vmware.plug)
 
 VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
@@ -1588,7 +1561,7 @@ VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
 ---
 
-## 177\. [VersionChecker](https://github.com/thebmo/bmodjangotest/blob/master/site-packages/err-1.7.1-py2.7.egg/errbot/builtins/vcheck.plug)
+## 174\. [VersionChecker](https://github.com/thebmo/bmodjangotest/blob/master/site-packages/err-1.7.1-py2.7.egg/errbot/builtins/vcheck.plug)
 
 This is calling home to check if err has a new version available
 
@@ -1597,7 +1570,7 @@ This is calling home to check if err has a new version available
 
 ---
 
-## 178\. [Weather](https://github.com/nelsonam/meryl/blob/master/plugins/weather.plug)
+## 175\. [Weather](https://github.com/nelsonam/meryl/blob/master/plugins/weather.plug)
 
 Displays weather for a zip code
 
@@ -1606,7 +1579,7 @@ Displays weather for a zip code
 
 ---
 
-## 179\. [WeatherBot](https://github.com/atalyad/err-weatherbot/blob/master//weatherbot.plug)
+## 176\. [WeatherBot](https://github.com/atalyad/err-weatherbot/blob/master//weatherbot.plug)
 
 should I take my umbrella today ?
 
@@ -1615,7 +1588,7 @@ should I take my umbrella today ?
 
 ---
 
-## 180\. [Web](https://github.com/avengerpenguin/alfred/blob/master/plugins/web.plug)
+## 177\. [Web](https://github.com/avengerpenguin/alfred/blob/master/plugins/web.plug)
 
 Extends the built-in Webserver to be more 12 factor.
 
@@ -1624,7 +1597,7 @@ Extends the built-in Webserver to be more 12 factor.
 
 ---
 
-## 181\. [Webserver](https://github.com/thebmo/bmodjangotest/blob/master/site-packages/err-1.7.1-py2.7.egg/errbot/builtins/webserver.plug)
+## 178\. [Webserver](https://github.com/thebmo/bmodjangotest/blob/master/site-packages/err-1.7.1-py2.7.egg/errbot/builtins/webserver.plug)
 
 This is a plugin for enabling webhooks and web interface to err
 
@@ -1633,7 +1606,7 @@ This is a plugin for enabling webhooks and web interface to err
 
 ---
 
-## 182\. [Who](https://github.com/ghoti/Rooster/blob/master/plugins/who.plug)
+## 179\. [Who](https://github.com/ghoti/Rooster/blob/master/plugins/who.plug)
 
 gets player info from evewho
 
@@ -1642,7 +1615,7 @@ gets player info from evewho
 
 ---
 
-## 183\. [Who](https://github.com/J4LP/rooster/blob/master/plugins/who.plug)
+## 180\. [Who](https://github.com/J4LP/rooster/blob/master/plugins/who.plug)
 
 gets player info from evewho
 
@@ -1651,7 +1624,7 @@ gets player info from evewho
 
 ---
 
-## 184\. [WriterBot](https://github.com/Kromey/err-writerbot/blob/master//writerbot.plug)
+## 181\. [WriterBot](https://github.com/Kromey/err-writerbot/blob/master//writerbot.plug)
 
 A collection of fun and useful helpers for writers
 
@@ -1660,7 +1633,7 @@ A collection of fun and useful helpers for writers
 
 ---
 
-## 185\. [Youtube](https://github.com/qgerome/err-youtube/blob/master//youtube.plug)
+## 182\. [Youtube](https://github.com/qgerome/err-youtube/blob/master//youtube.plug)
 
 An Err plugin for Youtube
 
@@ -1669,7 +1642,7 @@ An Err plugin for Youtube
 
 ---
 
-## 186\. [Zendesk](https://github.com/sijis/err-zendesk/blob/master//zendesk.plug)
+## 183\. [Zendesk](https://github.com/sijis/err-zendesk/blob/master//zendesk.plug)
 
 Zendesk plugin
 
@@ -1678,7 +1651,7 @@ Zendesk plugin
 
 ---
 
-## 187\. [Zendesk](https://github.com/jvasallo/err-plugins/blob/master/err-zendesk/zendesk.plug)
+## 184\. [Zendesk](https://github.com/jvasallo/err-plugins/blob/master/err-zendesk/zendesk.plug)
 
 Zendesk plugin
 
@@ -1687,7 +1660,7 @@ Zendesk plugin
 
 ---
 
-## 188\. [Zenoss](https://github.com/mattadair/err-zenoss/blob/master//zenoss.plug)
+## 185\. [Zenoss](https://github.com/mattadair/err-zenoss/blob/master//zenoss.plug)
 
 An Err plugin for interacting with Zenoss 4.
 
@@ -1696,7 +1669,7 @@ An Err plugin for interacting with Zenoss 4.
 
 ---
 
-## 189\. [Zkillwatch](https://github.com/ghoti/Rooster/blob/master/plugins/zkillwatch.plug)
+## 186\. [Zkillwatch](https://github.com/ghoti/Rooster/blob/master/plugins/zkillwatch.plug)
 
 throwup stats on a zkill link mentioned in chat
 
@@ -1705,16 +1678,7 @@ throwup stats on a zkill link mentioned in chat
 
 ---
 
-## 190\. [Zkillwatch](https://github.com/J4LP/rooster/blob/master/plugins/zkillwatch.plug)
-
-throwup stats on a zkill link mentioned in chat
-
-- Python 3
-- Install: `!repos install https://github.com/J4LP/rooster.git`
-
----
-
-## 191\. [Zkillwatch](https://github.com/ghoti/err-zkillwatch/blob/master//zkillwatch.plug)
+## 187\. [Zkillwatch](https://github.com/ghoti/err-zkillwatch/blob/master//zkillwatch.plug)
 
 Throwup stats on a zkill link mentioned in chat
 
@@ -1723,7 +1687,16 @@ Throwup stats on a zkill link mentioned in chat
 
 ---
 
-## 192\. [beanstalk](https://github.com/FrankZwiers/err-beanstalk-api-wrapper/blob/master//beanstalk-api-wrapper.plug)
+## 188\. [Zkillwatch](https://github.com/J4LP/rooster/blob/master/plugins/zkillwatch.plug)
+
+throwup stats on a zkill link mentioned in chat
+
+- Python 3
+- Install: `!repos install https://github.com/J4LP/rooster.git`
+
+---
+
+## 189\. [beanstalk](https://github.com/FrankZwiers/err-beanstalk-api-wrapper/blob/master//beanstalk-api-wrapper.plug)
 
 A err wrapper for the Beanstalk API Python wrapper!
 
@@ -1732,7 +1705,7 @@ A err wrapper for the Beanstalk API Python wrapper!
 
 ---
 
-## 193\. [evetime](https://github.com/xsrender/Utility-Bots/blob/master/evetime/evetime.plug)
+## 190\. [evetime](https://github.com/xsrender/Utility-Bots/blob/master/evetime/evetime.plug)
 
 An Err plugin that responds with the current time in the Eve Online Universe.
 
@@ -1741,7 +1714,7 @@ An Err plugin that responds with the current time in the Eve Online Universe.
 
 ---
 
-## 194\. [evetime](https://github.com/xsrender/err-evetime/blob/master//evetime.plug)
+## 191\. [evetime](https://github.com/xsrender/err-evetime/blob/master//evetime.plug)
 
 An Err plugin that responds with the current time in the Eve Online Universe.
 
@@ -1750,7 +1723,7 @@ An Err plugin that responds with the current time in the Eve Online Universe.
 
 ---
 
-## 195\. [fw](https://github.com/ghoti/Rooster/blob/master/plugins/fwbot.plug)
+## 192\. [fw](https://github.com/ghoti/Rooster/blob/master/plugins/fwbot.plug)
 
 FW info
 
@@ -1759,7 +1732,7 @@ FW info
 
 ---
 
-## 196\. [fw](https://github.com/J4LP/rooster/blob/master/plugins/fwbot.plug)
+## 193\. [fw](https://github.com/J4LP/rooster/blob/master/plugins/fwbot.plug)
 
 FW info
 
@@ -1768,7 +1741,7 @@ FW info
 
 ---
 
-## 197\. [giphy](https://github.com/cwjohnston/err-giphy/blob/master//giphy.plug)
+## 194\. [giphy](https://github.com/cwjohnston/err-giphy/blob/master//giphy.plug)
 
 An Err interface for the Giphy API
 
@@ -1777,7 +1750,7 @@ An Err interface for the Giphy API
 
 ---
 
-## 198\. [jew](https://github.com/KeijiAurora/jew_errbot/blob/master//jew.plug)
+## 195\. [jew](https://github.com/KeijiAurora/jew_errbot/blob/master//jew.plug)
 
 An Err plugin to annoy Jack Heisenburg
 
@@ -1786,7 +1759,7 @@ An Err plugin to annoy Jack Heisenburg
 
 ---
 
-## 199\. [lambdabot](https://github.com/jonschoning/err-lambdabot/blob/master/plugins/lambdabot.plug)
+## 196\. [lambdabot](https://github.com/jonschoning/err-lambdabot/blob/master/plugins/lambdabot.plug)
 
 provides access to lambdabot
 
@@ -1795,7 +1768,7 @@ provides access to lambdabot
 
 ---
 
-## 200\. [meetingbot](https://github.com/ersiko/err-meetingbot/blob/master//meetingbot.plug)
+## 197\. [meetingbot](https://github.com/ersiko/err-meetingbot/blob/master//meetingbot.plug)
 
 Tool to keep times on a meeting
 
@@ -1804,7 +1777,7 @@ Tool to keep times on a meeting
 
 ---
 
-## 201\. [mucutils](https://github.com/dyerrington/err-mucutils/blob/master//mucutils.plug)
+## 198\. [mucutils](https://github.com/dyerrington/err-mucutils/blob/master//mucutils.plug)
 
 General purpose utilities for running a channel.
 
@@ -1813,16 +1786,7 @@ General purpose utilities for running a channel.
 
 ---
 
-## 202\. [notificationbot](https://github.com/J4LP/rooster/blob/master/plugins/NotificationBot.plug)
-
-Spam Useful Alliance Notifications to various jabber rooms
-
-- Python 3
-- Install: `!repos install https://github.com/J4LP/rooster.git`
-
----
-
-## 203\. [notificationbot](https://github.com/ghoti/Rooster/blob/master/plugins/NotificationBot.plug)
+## 199\. [notificationbot](https://github.com/ghoti/Rooster/blob/master/plugins/NotificationBot.plug)
 
 Spam Useful Alliance Notifications to various jabber rooms
 
@@ -1831,7 +1795,16 @@ Spam Useful Alliance Notifications to various jabber rooms
 
 ---
 
-## 204\. [ofhave](https://github.com/tomblench/ofhave/blob/master/plugin/ofhave.plug)
+## 200\. [notificationbot](https://github.com/J4LP/rooster/blob/master/plugins/NotificationBot.plug)
+
+Spam Useful Alliance Notifications to various jabber rooms
+
+- Python 3
+- Install: `!repos install https://github.com/J4LP/rooster.git`
+
+---
+
+## 201\. [ofhave](https://github.com/tomblench/ofhave/blob/master/plugin/ofhave.plug)
 
 we could of written a better bot!
 
@@ -1840,7 +1813,7 @@ we could of written a better bot!
 
 ---
 
-## 205\. [ping](https://github.com/xsrender/Utility-Bots/blob/master/ping/ping.plug)
+## 202\. [ping](https://github.com/xsrender/Utility-Bots/blob/master/ping/ping.plug)
 
 An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to groups.
 
@@ -1849,7 +1822,7 @@ An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to
 
 ---
 
-## 206\. [ping](https://github.com/xsrender/err-ping/blob/master//ping.plug)
+## 203\. [ping](https://github.com/xsrender/err-ping/blob/master//ping.plug)
 
 An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to groups.
 
@@ -1858,7 +1831,7 @@ An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to
 
 ---
 
-## 207\. [smalltalkbot](https://github.com/ersiko/err-smalltalkbot/blob/master//smalltalkbot.plug)
+## 204\. [smalltalkbot](https://github.com/ersiko/err-smalltalkbot/blob/master//smalltalkbot.plug)
 
 Tool to smalltalk with your teammates
 
@@ -1867,7 +1840,7 @@ Tool to smalltalk with your teammates
 
 ---
 
-## 208\. [stash](https://github.com/charlesrg/err-stash/blob/master//stash.plug)
+## 205\. [stash](https://github.com/charlesrg/err-stash/blob/master//stash.plug)
 
 Plugin to receive webhooks from Stash and show on the MUC
 
@@ -1876,7 +1849,7 @@ Plugin to receive webhooks from Stash and show on the MUC
 
 ---
 
-## 209\. [top-comment-err](https://github.com/Kha/top-comment-err/blob/master//top-comment-err.plug)
+## 206\. [top-comment-err](https://github.com/Kha/top-comment-err/blob/master//top-comment-err.plug)
 
 Respond to posted links with the respictive top reddit comment
 
@@ -1885,7 +1858,7 @@ Respond to posted links with the respictive top reddit comment
 
 ---
 
-## 210\. [updatePermissions](https://github.com/xsrender/err-update/blob/master//updatePermissions.plug)
+## 207\. [updatePermissions](https://github.com/xsrender/err-update/blob/master//updatePermissions.plug)
 
 An Err plugin that updates MUC permissions in openfire.
 
@@ -1894,7 +1867,7 @@ An Err plugin that updates MUC permissions in openfire.
 
 ---
 
-## 211\. [updatePermissions](https://github.com/xsrender/Utility-Bots/blob/master/updatePermissions/updatePermissions.plug)
+## 208\. [updatePermissions](https://github.com/xsrender/Utility-Bots/blob/master/updatePermissions/updatePermissions.plug)
 
 An Err plugin that updates MUC permissions
 
