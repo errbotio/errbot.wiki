@@ -1,8 +1,6 @@
 If you are looking for errbot documentation, it is there: [errbot.net](http://errbot.net/).
 
-All errbot plugins found from github
-====================================
-
+### All errbot plugins found from github
 
 ## 1\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [AWS](https://github.com/jvasallo/err-plugins)
 
