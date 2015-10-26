@@ -600,7 +600,7 @@ Example "Hello, world!" plugin
 
 ## 67\. <img src="https://avatars.githubusercontent.com/u/1918555?v=3" width="32">  [HolidayBot](https://github.com/anitawoodruff/err-holidaybot/blob/master//holidaybot.plug)
 
-Bot which knows who's on holiday at the moment
+Queries BambooHR to find out who is on holiday
 
 - Python 3
 - Install: `!repos install https://github.com/anitawoodruff/err-holidaybot.git`
