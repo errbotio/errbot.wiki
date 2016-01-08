@@ -412,40 +412,7 @@ Markov chain-based text generator
 
 
 
-## 38\. <img src="https://avatars.githubusercontent.com/u/1098410?v=3" width="32">  [TheArchives/Inter~Authentication](https://github.com/TheArchives/Inter)
-
-A plugin for simple API-key based authentication
-
-- Python 2
-- Install: `!repos install https://github.com/TheArchives/Inter`
-
----
-
-
-
-## 39\. <img src="https://avatars.githubusercontent.com/u/1098410?v=3" width="32">  [TheArchives/Inter~Chat](https://github.com/TheArchives/Inter)
-
-A plugin for relaying chat between servers
-
-- Python 2
-- Install: `!repos install https://github.com/TheArchives/Inter`
-
----
-
-
-
-## 40\. <img src="https://avatars.githubusercontent.com/u/1098410?v=3" width="32">  [TheArchives/Inter~Players](https://github.com/TheArchives/Inter)
-
-A plugin that tracks online players on all connected servers.
-
-- Python 2
-- Install: `!repos install https://github.com/TheArchives/Inter`
-
----
-
-
-
-## 41\. <img src="https://avatars.githubusercontent.com/u/4574112?v=3" width="32">  [TomNeyland/err-eve-kills~EveKills](https://github.com/TomNeyland/err-eve-kills)
+## 38\. <img src="https://avatars.githubusercontent.com/u/4574112?v=3" width="32">  [TomNeyland/err-eve-kills~EveKills](https://github.com/TomNeyland/err-eve-kills)
 
 A plugin for shaming people who die
 
@@ -456,7 +423,7 @@ A plugin for shaming people who die
 
 
 
-## 42\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~Dummy](https://github.com/YaroslavMolchan/lctv)
+## 39\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~Dummy](https://github.com/YaroslavMolchan/lctv)
 
 
 
@@ -467,7 +434,7 @@ A plugin for shaming people who die
 
 
 
-## 43\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~I18N](https://github.com/YaroslavMolchan/lctv)
+## 40\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~I18N](https://github.com/YaroslavMolchan/lctv)
 
 
 
@@ -478,7 +445,7 @@ A plugin for shaming people who die
 
 
 
-## 44\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~LCTV](https://github.com/YaroslavMolchan/lctv)
+## 41\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~LCTV](https://github.com/YaroslavMolchan/lctv)
 
 Livecoding.tv Bot plugin
 
@@ -489,7 +456,7 @@ Livecoding.tv Bot plugin
 
 
 
-## 45\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~RoomTest](https://github.com/YaroslavMolchan/lctv)
+## 42\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~RoomTest](https://github.com/YaroslavMolchan/lctv)
 
 
 
@@ -500,7 +467,7 @@ Livecoding.tv Bot plugin
 
 
 
-## 46\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~Test hooks for webhooks testing](https://github.com/YaroslavMolchan/lctv)
+## 43\. <img src="https://avatars.githubusercontent.com/u/9335727?v=3" width="32">  [YaroslavMolchan/lctv~Test hooks for webhooks testing](https://github.com/YaroslavMolchan/lctv)
 
 
 
@@ -511,7 +478,7 @@ Livecoding.tv Bot plugin
 
 
 
-## 47\. <img src="https://avatars.githubusercontent.com/u/1004839?v=3" width="32">  [adsabs/errbot_adsaws~AdsAws](https://github.com/adsabs/errbot_adsaws)
+## 44\. <img src="https://avatars.githubusercontent.com/u/1004839?v=3" width="32">  [adsabs/errbot_adsaws~AdsAws](https://github.com/adsabs/errbot_adsaws)
 
 ADS AWS commands
 
@@ -522,7 +489,7 @@ ADS AWS commands
 
 
 
-## 48\. <img src="https://avatars.githubusercontent.com/u/1930627?v=3" width="32">  [alimac/err-factoid~Factoid](https://github.com/alimac/err-factoid)
+## 45\. <img src="https://avatars.githubusercontent.com/u/1930627?v=3" width="32">  [alimac/err-factoid~Factoid](https://github.com/alimac/err-factoid)
 
 A plugin for Errbot that allows chat users to create factoids.
 
@@ -533,7 +500,7 @@ A plugin for Errbot that allows chat users to create factoids.
 
 
 
-## 49\. <img src="https://avatars.githubusercontent.com/u/1930627?v=3" width="32">  [alimac/err-hello~HelloBot](https://github.com/alimac/err-hello)
+## 46\. <img src="https://avatars.githubusercontent.com/u/1930627?v=3" width="32">  [alimac/err-hello~HelloBot](https://github.com/alimac/err-hello)
 
 Plugin for Errbot that responds to hello’s.
 
@@ -544,7 +511,7 @@ Plugin for Errbot that responds to hello’s.
 
 
 
-## 50\. <img src="https://avatars.githubusercontent.com/u/1930627?v=3" width="32">  [alimac/err-request-tracker~RT](https://github.com/alimac/err-request-tracker)
+## 47\. <img src="https://avatars.githubusercontent.com/u/1930627?v=3" width="32">  [alimac/err-request-tracker~RT](https://github.com/alimac/err-request-tracker)
 
 Integration with Request Tracker
 
@@ -555,7 +522,7 @@ Integration with Request Tracker
 
 
 
-## 51\. <img src="https://avatars.githubusercontent.com/u/1470643?v=3" width="32">  [allyunion/err-logbot~Logbot](https://github.com/allyunion/err-logbot)
+## 48\. <img src="https://avatars.githubusercontent.com/u/1470643?v=3" width="32">  [allyunion/err-logbot~Logbot](https://github.com/allyunion/err-logbot)
 
 An Err plugin that can do logging to a MySQL or syslog
 
@@ -566,7 +533,7 @@ An Err plugin that can do logging to a MySQL or syslog
 
 
 
-## 52\. <img src="https://avatars.githubusercontent.com/u/1918555?v=3" width="32">  [anitawoodruff/err-holidaybot~HolidayBot](https://github.com/anitawoodruff/err-holidaybot)
+## 49\. <img src="https://avatars.githubusercontent.com/u/1918555?v=3" width="32">  [anitawoodruff/err-holidaybot~HolidayBot](https://github.com/anitawoodruff/err-holidaybot)
 
 Queries BambooHR to find out who is on holiday
 
@@ -577,7 +544,7 @@ Queries BambooHR to find out who is on holiday
 
 
 
-## 53\. <img src="https://avatars.githubusercontent.com/u/666120?v=3" width="32">  [apophys/err-chatroomgreeting~ChatRoomGreeting](https://github.com/apophys/err-chatroomgreeting)
+## 50\. <img src="https://avatars.githubusercontent.com/u/666120?v=3" width="32">  [apophys/err-chatroomgreeting~ChatRoomGreeting](https://github.com/apophys/err-chatroomgreeting)
 
 If enabled, will greet every new participant in multi user chat
 
@@ -588,7 +555,7 @@ If enabled, will greet every new participant in multi user chat
 
 
 
-## 54\. <img src="https://avatars.githubusercontent.com/u/2607219?v=3" width="32">  [arrrrr/err-arrrrrbot~ArrrrrBot](https://github.com/arrrrr/err-arrrrrbot)
+## 51\. <img src="https://avatars.githubusercontent.com/u/2607219?v=3" width="32">  [arrrrr/err-arrrrrbot~ArrrrrBot](https://github.com/arrrrr/err-arrrrrbot)
 
 Various commands
 
@@ -599,7 +566,7 @@ Various commands
 
 
 
-## 55\. <img src="https://avatars.githubusercontent.com/u/2607219?v=3" width="32">  [arrrrr/err-mailboxbot~MailboxBot](https://github.com/arrrrr/err-mailboxbot)
+## 52\. <img src="https://avatars.githubusercontent.com/u/2607219?v=3" width="32">  [arrrrr/err-mailboxbot~MailboxBot](https://github.com/arrrrr/err-mailboxbot)
 
 Queue or relay messages for members not present in a MUC or an arbitrary mailbox name
 
@@ -610,7 +577,7 @@ Queue or relay messages for members not present in a MUC or an arbitrary mailbox
 
 
 
-## 56\. <img src="https://avatars.githubusercontent.com/u/2607219?v=3" width="32">  [arrrrr/err-todolist~Todo list](https://github.com/arrrrr/err-todolist)
+## 53\. <img src="https://avatars.githubusercontent.com/u/2607219?v=3" width="32">  [arrrrr/err-todolist~Todo list](https://github.com/arrrrr/err-todolist)
 
 A simple todo-list to manage things that guybrush needs
 
@@ -621,7 +588,7 @@ A simple todo-list to manage things that guybrush needs
 
 
 
-## 57\. <img src="https://avatars.githubusercontent.com/u/1914801?v=3" width="32">  [atalyad/err-directions~DirectionsPlugin](https://github.com/atalyad/err-directions)
+## 54\. <img src="https://avatars.githubusercontent.com/u/1914801?v=3" width="32">  [atalyad/err-directions~DirectionsPlugin](https://github.com/atalyad/err-directions)
 
 gives you the directions from a to b.
 
@@ -632,7 +599,7 @@ gives you the directions from a to b.
 
 
 
-## 58\. <img src="https://avatars.githubusercontent.com/u/1914801?v=3" width="32">  [atalyad/err-rssfeed~RSSFeedPlugin](https://github.com/atalyad/err-rssfeed)
+## 55\. <img src="https://avatars.githubusercontent.com/u/1914801?v=3" width="32">  [atalyad/err-rssfeed~RSSFeedPlugin](https://github.com/atalyad/err-rssfeed)
 
 rss feed.
 
@@ -643,7 +610,7 @@ rss feed.
 
 
 
-## 59\. <img src="https://avatars.githubusercontent.com/u/1914801?v=3" width="32">  [atalyad/err-weatherbot~WeatherBot](https://github.com/atalyad/err-weatherbot)
+## 56\. <img src="https://avatars.githubusercontent.com/u/1914801?v=3" width="32">  [atalyad/err-weatherbot~WeatherBot](https://github.com/atalyad/err-weatherbot)
 
 should I take my umbrella today ?
 
@@ -654,7 +621,7 @@ should I take my umbrella today ?
 
 
 
-## 60\. <img src="https://avatars.githubusercontent.com/u/13616125?v=3" width="32">  [atinaxe/err-testplugin~TestPlugin](https://github.com/atinaxe/err-testplugin)
+## 57\. <img src="https://avatars.githubusercontent.com/u/13616125?v=3" width="32">  [atinaxe/err-testplugin~TestPlugin](https://github.com/atinaxe/err-testplugin)
 
 Just for testing if installing from an arbitrary repo works.
 
@@ -665,7 +632,7 @@ Just for testing if installing from an arbitrary repo works.
 
 
 
-## 61\. <img src="https://avatars.githubusercontent.com/u/1759611?v=3" width="32">  [avengerpenguin/alfred~Trello](https://github.com/avengerpenguin/alfred)
+## 58\. <img src="https://avatars.githubusercontent.com/u/1759611?v=3" width="32">  [avengerpenguin/alfred~Trello](https://github.com/avengerpenguin/alfred)
 
 Lists Trello cards
 
@@ -676,7 +643,7 @@ Lists Trello cards
 
 
 
-## 62\. <img src="https://avatars.githubusercontent.com/u/1759611?v=3" width="32">  [avengerpenguin/alfred~Web](https://github.com/avengerpenguin/alfred)
+## 59\. <img src="https://avatars.githubusercontent.com/u/1759611?v=3" width="32">  [avengerpenguin/alfred~Web](https://github.com/avengerpenguin/alfred)
 
 Extends the built-in Webserver to be more 12 factor.
 
@@ -687,7 +654,7 @@ Extends the built-in Webserver to be more 12 factor.
 
 
 
-## 63\. <img src="https://avatars.githubusercontent.com/u/332862?v=3" width="32">  [benvd/err-jenkins~JenkinsBot](https://github.com/benvd/err-jenkins)
+## 60\. <img src="https://avatars.githubusercontent.com/u/332862?v=3" width="32">  [benvd/err-jenkins~JenkinsBot](https://github.com/benvd/err-jenkins)
 
 Integrate with Jenkins CI
 
@@ -698,7 +665,7 @@ Integrate with Jenkins CI
 
 
 
-## 64\. <img src="https://avatars.githubusercontent.com/u/332862?v=3" width="32">  [benvd/err-music~Music](https://github.com/benvd/err-music)
+## 61\. <img src="https://avatars.githubusercontent.com/u/332862?v=3" width="32">  [benvd/err-music~Music](https://github.com/benvd/err-music)
 
 Fetch lyrics, get info about artists, etc.
 
@@ -709,7 +676,7 @@ Fetch lyrics, get info about artists, etc.
 
 
 
-## 65\. <img src="https://avatars.githubusercontent.com/u/332862?v=3" width="32">  [benvd/err-translate~Translate](https://github.com/benvd/err-translate)
+## 62\. <img src="https://avatars.githubusercontent.com/u/332862?v=3" width="32">  [benvd/err-translate~Translate](https://github.com/benvd/err-translate)
 
 Translate arbitrary strings
 
@@ -720,7 +687,7 @@ Translate arbitrary strings
 
 
 
-## 66\. <img src="https://avatars.githubusercontent.com/u/435838?v=3" width="32">  [brycied00d/err-linksBot~LinksBot](https://github.com/brycied00d/err-linksBot)
+## 63\. <img src="https://avatars.githubusercontent.com/u/435838?v=3" width="32">  [brycied00d/err-linksBot~LinksBot](https://github.com/brycied00d/err-linksBot)
 
 Plugin that handle links posted in chatrooms
 
@@ -731,7 +698,7 @@ Plugin that handle links posted in chatrooms
 
 
 
-## 67\. <img src="https://avatars.githubusercontent.com/u/1732196?v=3" width="32">  [carriercomm/err-hubot~Hubot](https://github.com/carriercomm/err-hubot)
+## 64\. <img src="https://avatars.githubusercontent.com/u/1732196?v=3" width="32">  [carriercomm/err-hubot~Hubot](https://github.com/carriercomm/err-hubot)
 
 Hubot emulator
 
@@ -742,7 +709,7 @@ Hubot emulator
 
 
 
-## 68\. <img src="https://avatars.githubusercontent.com/u/1641239?v=3" width="32">  [charlesrg/err-stash~stash](https://github.com/charlesrg/err-stash)
+## 65\. <img src="https://avatars.githubusercontent.com/u/1641239?v=3" width="32">  [charlesrg/err-stash~stash](https://github.com/charlesrg/err-stash)
 
 Plugin to receive webhooks from Stash and show on the MUC
 
@@ -753,7 +720,7 @@ Plugin to receive webhooks from Stash and show on the MUC
 
 
 
-## 69\. <img src="https://avatars.githubusercontent.com/u/5485100?v=3" width="32">  [chiel1980/docker-containers~ChuckNorrisPlugin](https://github.com/chiel1980/docker-containers)
+## 66\. <img src="https://avatars.githubusercontent.com/u/5485100?v=3" width="32">  [chiel1980/docker-containers~ChuckNorrisPlugin](https://github.com/chiel1980/docker-containers)
 
 Chuck Norris random joke generator.
 
@@ -764,7 +731,7 @@ Chuck Norris random joke generator.
 
 
 
-## 70\. <img src="https://avatars.githubusercontent.com/u/5485100?v=3" width="32">  [chiel1980/docker-containers~NSStoringPlugin](https://github.com/chiel1980/docker-containers)
+## 67\. <img src="https://avatars.githubusercontent.com/u/5485100?v=3" width="32">  [chiel1980/docker-containers~NSStoringPlugin](https://github.com/chiel1980/docker-containers)
 
 NS Storingen feed.
 
@@ -775,7 +742,7 @@ NS Storingen feed.
 
 
 
-## 71\. <img src="https://avatars.githubusercontent.com/u/98980?v=3" width="32">  [chmouel/err-gerrit-changes~GerritBot](https://github.com/chmouel/err-gerrit-changes)
+## 68\. <img src="https://avatars.githubusercontent.com/u/98980?v=3" width="32">  [chmouel/err-gerrit-changes~GerritBot](https://github.com/chmouel/err-gerrit-changes)
 
 Monitor gerrits reviews post.
 
@@ -786,7 +753,7 @@ Monitor gerrits reviews post.
 
 
 
-## 72\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-gifr~Gifr](https://github.com/cwjohnston/err-gifr)
+## 69\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-gifr~Gifr](https://github.com/cwjohnston/err-gifr)
 
 A silly plugin for randomizing animated gifs
 
@@ -797,7 +764,7 @@ A silly plugin for randomizing animated gifs
 
 
 
-## 73\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-giphy~giphy](https://github.com/cwjohnston/err-giphy)
+## 70\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-giphy~giphy](https://github.com/cwjohnston/err-giphy)
 
 An Err interface for the Giphy API
 
@@ -808,7 +775,7 @@ An Err interface for the Giphy API
 
 
 
-## 74\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-jira~JIRA](https://github.com/cwjohnston/err-jira)
+## 71\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-jira~JIRA](https://github.com/cwjohnston/err-jira)
 
 An Err plugin for generating links to JIRA issues
 
@@ -819,7 +786,7 @@ An Err plugin for generating links to JIRA issues
 
 
 
-## 75\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-magiceightball~MagicEightBall](https://github.com/cwjohnston/err-magiceightball)
+## 72\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-magiceightball~MagicEightBall](https://github.com/cwjohnston/err-magiceightball)
 
 An Err plugin for answering yes-no questions
 
@@ -830,7 +797,7 @@ An Err plugin for answering yes-no questions
 
 
 
-## 76\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-pagerduty~PagerDuty](https://github.com/cwjohnston/err-pagerduty)
+## 73\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-pagerduty~PagerDuty](https://github.com/cwjohnston/err-pagerduty)
 
 A plugin for interacting with PagerDuty
 
@@ -841,7 +808,7 @@ A plugin for interacting with PagerDuty
 
 
 
-## 77\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-sensu~Sensu](https://github.com/cwjohnston/err-sensu)
+## 74\. <img src="https://avatars.githubusercontent.com/u/148017?v=3" width="32">  [cwjohnston/err-sensu~Sensu](https://github.com/cwjohnston/err-sensu)
 
 Interact with Sensu API
 
@@ -852,7 +819,7 @@ Interact with Sensu API
 
 
 
-## 78\. <img src="https://avatars.githubusercontent.com/u/569574?v=3" width="32">  [daenney/err-dnsnative~DNSNative](https://github.com/daenney/err-dnsnative)
+## 75\. <img src="https://avatars.githubusercontent.com/u/569574?v=3" width="32">  [daenney/err-dnsnative~DNSNative](https://github.com/daenney/err-dnsnative)
 
 This module uses Python libraries to provide host/IP lookup features.
 
@@ -863,7 +830,7 @@ This module uses Python libraries to provide host/IP lookup features.
 
 
 
-## 79\. <img src="https://avatars.githubusercontent.com/u/569574?v=3" width="32">  [daenney/err-githubhook~GithubHook](https://github.com/daenney/err-githubhook)
+## 76\. <img src="https://avatars.githubusercontent.com/u/569574?v=3" width="32">  [daenney/err-githubhook~GithubHook](https://github.com/daenney/err-githubhook)
 
 Handle events sent from Github to our webhooks endpoint.
 
@@ -874,7 +841,7 @@ Handle events sent from Github to our webhooks endpoint.
 
 
 
-## 80\. <img src="https://avatars.githubusercontent.com/u/569574?v=3" width="32">  [daenney/err-travishook~TravisHook](https://github.com/daenney/err-travishook)
+## 77\. <img src="https://avatars.githubusercontent.com/u/569574?v=3" width="32">  [daenney/err-travishook~TravisHook](https://github.com/daenney/err-travishook)
 
 Handle events sent from Travis-CI to our webhooks endpoint.
 
@@ -885,7 +852,7 @@ Handle events sent from Travis-CI to our webhooks endpoint.
 
 
 
-## 81\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/botify~Botify](https://github.com/drsm79/botify)
+## 78\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/botify~Botify](https://github.com/drsm79/botify)
 
 let's listen to musics!
 
@@ -896,7 +863,7 @@ let's listen to musics!
 
 
 
-## 82\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-doge~Doge](https://github.com/drsm79/err-doge)
+## 79\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-doge~Doge](https://github.com/drsm79/err-doge)
 
 Make a doge
 
@@ -907,7 +874,7 @@ Make a doge
 
 
 
-## 83\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-freshpots~FreshPots](https://github.com/drsm79/err-freshpots)
+## 80\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-freshpots~FreshPots](https://github.com/drsm79/err-freshpots)
 
 let's say hello !
 
@@ -918,7 +885,7 @@ let's say hello !
 
 
 
-## 84\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-memeon~MemeOn](https://github.com/drsm79/err-memeon)
+## 81\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-memeon~MemeOn](https://github.com/drsm79/err-memeon)
 
 let's say hello !
 
@@ -929,7 +896,7 @@ let's say hello !
 
 
 
-## 85\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-trello~TrelloBot](https://github.com/drsm79/err-trello)
+## 82\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-trello~TrelloBot](https://github.com/drsm79/err-trello)
 
 Add messages to trello cards
 
@@ -940,7 +907,7 @@ Add messages to trello cards
 
 
 
-## 86\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-xkcd~ShowXkcd](https://github.com/drsm79/err-xkcd)
+## 83\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/err-xkcd~ShowXkcd](https://github.com/drsm79/err-xkcd)
 
 Show the image and alt text when someone links to xkcd
 
@@ -951,7 +918,7 @@ Show the image and alt text when someone links to xkcd
 
 
 
-## 87\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Bus](https://github.com/drsm79/mybot)
+## 84\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Bus](https://github.com/drsm79/mybot)
 
 let's say hello !
 
@@ -962,7 +929,7 @@ let's say hello !
 
 
 
-## 88\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Doge](https://github.com/drsm79/mybot)
+## 85\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Doge](https://github.com/drsm79/mybot)
 
 Make a doge
 
@@ -973,7 +940,7 @@ Make a doge
 
 
 
-## 89\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Duck](https://github.com/drsm79/mybot)
+## 86\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Duck](https://github.com/drsm79/mybot)
 
 Rubber duck debugging at it's best
 
@@ -984,7 +951,7 @@ Rubber duck debugging at it's best
 
 
 
-## 90\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~FreshPots](https://github.com/drsm79/mybot)
+## 87\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~FreshPots](https://github.com/drsm79/mybot)
 
 let's say hello !
 
@@ -995,7 +962,7 @@ let's say hello !
 
 
 
-## 91\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Http](https://github.com/drsm79/mybot)
+## 88\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Http](https://github.com/drsm79/mybot)
 
 Look up http return codes
 
@@ -1006,7 +973,7 @@ Look up http return codes
 
 
 
-## 92\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Mike](https://github.com/drsm79/mybot)
+## 89\. <img src="https://avatars.githubusercontent.com/u/104090?v=3" width="32">  [drsm79/mybot~Mike](https://github.com/drsm79/mybot)
 
 Mike Wallace is the best person ever [ping!]
 
@@ -1017,7 +984,7 @@ Mike Wallace is the best person ever [ping!]
 
 
 
-## 93\. <img src="https://avatars.githubusercontent.com/u/308337?v=3" width="32">  [dvl/err-bot~fabric](https://github.com/dvl/err-bot)
+## 90\. <img src="https://avatars.githubusercontent.com/u/308337?v=3" width="32">  [dvl/err-bot~fabric](https://github.com/dvl/err-bot)
 
 wrapper for fabric commands
 
@@ -1028,7 +995,7 @@ wrapper for fabric commands
 
 
 
-## 94\. <img src="https://avatars.githubusercontent.com/u/2257834?v=3" width="32">  [dyerrington/err-mucutils~mucutils](https://github.com/dyerrington/err-mucutils)
+## 91\. <img src="https://avatars.githubusercontent.com/u/2257834?v=3" width="32">  [dyerrington/err-mucutils~mucutils](https://github.com/dyerrington/err-mucutils)
 
 General purpose utilities for running a channel.
 
@@ -1039,7 +1006,7 @@ General purpose utilities for running a channel.
 
 
 
-## 95\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-ascii-art~AsciiArt](https://github.com/errbotio/err-ascii-art)
+## 92\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-ascii-art~AsciiArt](https://github.com/errbotio/err-ascii-art)
 
 Make what you say big !
 
@@ -1050,7 +1017,7 @@ Make what you say big !
 
 
 
-## 96\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-backend-campfire~Campfire](https://github.com/errbotio/err-backend-campfire)
+## 93\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-backend-campfire~Campfire](https://github.com/errbotio/err-backend-campfire)
 
 This is the campfire backend for Err.
 
@@ -1061,7 +1028,7 @@ This is the campfire backend for Err.
 
 
 
-## 97\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-backend-gitter~Gitter](https://github.com/errbotio/err-backend-gitter)
+## 94\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-backend-gitter~Gitter](https://github.com/errbotio/err-backend-gitter)
 
 This is a backend implemention for gitter.im.
 
@@ -1072,7 +1039,7 @@ This is a backend implemention for gitter.im.
 
 
 
-## 98\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-backend-tox~Tox](https://github.com/errbotio/err-backend-tox)
+## 95\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-backend-tox~Tox](https://github.com/errbotio/err-backend-tox)
 
 This is the TOX backend for Err.
 
@@ -1083,7 +1050,7 @@ This is the TOX backend for Err.
 
 
 
-## 99\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-calcbot~CalcBot](https://github.com/errbotio/err-calcbot)
+## 96\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-calcbot~CalcBot](https://github.com/errbotio/err-calcbot)
 
 solve me this !
 
@@ -1094,7 +1061,7 @@ solve me this !
 
 
 
-## 100\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-catalog~Catalog](https://github.com/errbotio/err-catalog)
+## 97\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-catalog~Catalog](https://github.com/errbotio/err-catalog)
 
 Catalog finds contrib plugins on github and make them easy to install.
 
@@ -1105,7 +1072,7 @@ Catalog finds contrib plugins on github and make them easy to install.
 
 
 
-## 101\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-codebot~CodeBot](https://github.com/errbotio/err-codebot)
+## 98\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-codebot~CodeBot](https://github.com/errbotio/err-codebot)
 
 Allow to "execute code" in the bot
 
@@ -1116,7 +1083,7 @@ Allow to "execute code" in the bot
 
 
 
-## 102\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-coderwall~Coderwall](https://github.com/errbotio/err-coderwall)
+## 99\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-coderwall~Coderwall](https://github.com/errbotio/err-coderwall)
 
 What are the achievement of this guy ?
 
@@ -1127,7 +1094,7 @@ What are the achievement of this guy ?
 
 
 
-## 103\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-devops-borat~DevOpsBorat](https://github.com/errbotio/err-devops-borat)
+## 100\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-devops-borat~DevOpsBorat](https://github.com/errbotio/err-devops-borat)
 
 displays a random @DEVOPS_BORAT quote
 
@@ -1138,7 +1105,7 @@ displays a random @DEVOPS_BORAT quote
 
 
 
-## 104\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-dictbot~BeerBot](https://github.com/errbotio/err-dictbot)
+## 101\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-dictbot~BeerBot](https://github.com/errbotio/err-dictbot)
 
 Find me this beer !
 
@@ -1149,7 +1116,7 @@ Find me this beer !
 
 
 
-## 105\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-dictbot~DictBot](https://github.com/errbotio/err-dictbot)
+## 102\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-dictbot~DictBot](https://github.com/errbotio/err-dictbot)
 
 What does this word means ?
 
@@ -1160,7 +1127,7 @@ What does this word means ?
 
 
 
-## 106\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-elizabot~ElizaBot](https://github.com/errbotio/err-elizabot)
+## 103\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-elizabot~ElizaBot](https://github.com/errbotio/err-elizabot)
 
 El Cheapo shrink for you
 
@@ -1171,7 +1138,7 @@ El Cheapo shrink for you
 
 
 
-## 107\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-fileshare~Fileshare](https://github.com/errbotio/err-fileshare)
+## 104\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-fileshare~Fileshare](https://github.com/errbotio/err-fileshare)
 
 Make a shared folder available to exchange files over chat.
 
@@ -1182,7 +1149,7 @@ Make a shared folder available to exchange files over chat.
 
 
 
-## 108\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-gitbot~GitBot](https://github.com/errbotio/err-gitbot)
+## 105\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-gitbot~GitBot](https://github.com/errbotio/err-gitbot)
 
 Some tools to follow your git repositories
 
@@ -1193,7 +1160,7 @@ Some tools to follow your git repositories
 
 
 
-## 109\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-github~Github](https://github.com/errbotio/err-github)
+## 106\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-github~Github](https://github.com/errbotio/err-github)
 
 bridge to github
 
@@ -1204,7 +1171,7 @@ bridge to github
 
 
 
-## 110\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-helloworld~HelloWorld](https://github.com/errbotio/err-helloworld)
+## 107\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-helloworld~HelloWorld](https://github.com/errbotio/err-helloworld)
 
 let's say hello !
 
@@ -1215,7 +1182,7 @@ let's say hello !
 
 
 
-## 111\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-imagebot~Cartoons](https://github.com/errbotio/err-imagebot)
+## 108\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-imagebot~Cartoons](https://github.com/errbotio/err-imagebot)
 
 Access to various cartoon sites.
 
@@ -1226,7 +1193,7 @@ Access to various cartoon sites.
 
 
 
-## 112\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-imagebot~ImageBot](https://github.com/errbotio/err-imagebot)
+## 109\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-imagebot~ImageBot](https://github.com/errbotio/err-imagebot)
 
 Show me something !
 
@@ -1237,7 +1204,7 @@ Show me something !
 
 
 
-## 113\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-imagebot~Posters](https://github.com/errbotio/err-imagebot)
+## 110\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-imagebot~Posters](https://github.com/errbotio/err-imagebot)
 
 various posters..
 
@@ -1248,7 +1215,7 @@ various posters..
 
 
 
-## 114\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-killme~KillMe](https://github.com/errbotio/err-killme)
+## 111\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-killme~KillMe](https://github.com/errbotio/err-killme)
 
 Kill your bot.
 
@@ -1259,7 +1226,7 @@ Kill your bot.
 
 
 
-## 115\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-nettools~Nettools](https://github.com/errbotio/err-nettools)
+## 112\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-nettools~Nettools](https://github.com/errbotio/err-nettools)
 
 various network query tools
 
@@ -1270,7 +1237,7 @@ various network query tools
 
 
 
-## 116\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-otp~OTP](https://github.com/errbotio/err-otp)
+## 113\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-otp~OTP](https://github.com/errbotio/err-otp)
 
 This adds OTP feature to errbot.
 
@@ -1281,7 +1248,7 @@ This adds OTP feature to errbot.
 
 
 
-## 117\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-phonevalet~PhoneValet](https://github.com/errbotio/err-phonevalet)
+## 114\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-phonevalet~PhoneValet](https://github.com/errbotio/err-phonevalet)
 
 manage you calls and sms by chatting
 
@@ -1292,7 +1259,7 @@ manage you calls and sms by chatting
 
 
 
-## 118\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-pollbot~PollBot](https://github.com/errbotio/err-pollbot)
+## 115\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-pollbot~PollBot](https://github.com/errbotio/err-pollbot)
 
 let's decide what to do
 
@@ -1303,7 +1270,7 @@ let's decide what to do
 
 
 
-## 119\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-pypi~Pypi](https://github.com/errbotio/err-pypi)
+## 116\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-pypi~Pypi](https://github.com/errbotio/err-pypi)
 
 Some commands to query pypi
 
@@ -1314,7 +1281,7 @@ Some commands to query pypi
 
 
 
-## 120\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-stalkerbot~StalkerBot](https://github.com/errbotio/err-stalkerbot)
+## 117\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-stalkerbot~StalkerBot](https://github.com/errbotio/err-stalkerbot)
 
 Where is this guy ?
 
@@ -1325,7 +1292,7 @@ Where is this guy ?
 
 
 
-## 121\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-timemachine~TimeMachine](https://github.com/errbotio/err-timemachine)
+## 118\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-timemachine~TimeMachine](https://github.com/errbotio/err-timemachine)
 
 let's go back in time !
 
@@ -1336,7 +1303,7 @@ let's go back in time !
 
 
 
-## 122\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-time~TimeBot](https://github.com/errbotio/err-time)
+## 119\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-time~TimeBot](https://github.com/errbotio/err-time)
 
 what time is it ?
 
@@ -1347,7 +1314,7 @@ what time is it ?
 
 
 
-## 123\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-tourney~Tourney](https://github.com/errbotio/err-tourney)
+## 120\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-tourney~Tourney](https://github.com/errbotio/err-tourney)
 
 Maintain an elo rating system.
 
@@ -1358,7 +1325,7 @@ Maintain an elo rating system.
 
 
 
-## 124\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-tv~TV](https://github.com/errbotio/err-tv)
+## 121\. <img src="https://avatars.githubusercontent.com/u/15802630?v=3" width="32">  [errbotio/err-tv~TV](https://github.com/errbotio/err-tv)
 
 So what's the status of this show ?
 
@@ -1369,7 +1336,7 @@ So what's the status of this show ?
 
 
 
-## 125\. <img src="https://avatars.githubusercontent.com/u/3366936?v=3" width="32">  [ersiko/err-meetingbot~meetingbot](https://github.com/ersiko/err-meetingbot)
+## 122\. <img src="https://avatars.githubusercontent.com/u/3366936?v=3" width="32">  [ersiko/err-meetingbot~meetingbot](https://github.com/ersiko/err-meetingbot)
 
 Tool to keep times on a meeting
 
@@ -1380,7 +1347,7 @@ Tool to keep times on a meeting
 
 
 
-## 126\. <img src="https://avatars.githubusercontent.com/u/3366936?v=3" width="32">  [ersiko/err-smalltalkbot~smalltalkbot](https://github.com/ersiko/err-smalltalkbot)
+## 123\. <img src="https://avatars.githubusercontent.com/u/3366936?v=3" width="32">  [ersiko/err-smalltalkbot~smalltalkbot](https://github.com/ersiko/err-smalltalkbot)
 
 Tool to smalltalk with your teammates
 
@@ -1391,7 +1358,7 @@ Tool to smalltalk with your teammates
 
 
 
-## 127\. <img src="https://avatars.githubusercontent.com/u/94963?v=3" width="32">  [estherbester/err_puppybot~PuppyBot](https://github.com/estherbester/err_puppybot)
+## 124\. <img src="https://avatars.githubusercontent.com/u/94963?v=3" width="32">  [estherbester/err_puppybot~PuppyBot](https://github.com/estherbester/err_puppybot)
 
 Fetch me a flickr photo
 
@@ -1402,7 +1369,7 @@ Fetch me a flickr photo
 
 
 
-## 128\. <img src="https://avatars.githubusercontent.com/u/1502387?v=3" width="32">  [f3l/f3lbot~Give](https://github.com/f3l/f3lbot)
+## 125\. <img src="https://avatars.githubusercontent.com/u/1502387?v=3" width="32">  [f3l/f3lbot~Give](https://github.com/f3l/f3lbot)
 
 "'Give' things to others"
 
@@ -1413,7 +1380,7 @@ Fetch me a flickr photo
 
 
 
-## 129\. <img src="https://avatars.githubusercontent.com/u/1502387?v=3" width="32">  [f3l/f3lbot~Pkg](https://github.com/f3l/f3lbot)
+## 126\. <img src="https://avatars.githubusercontent.com/u/1502387?v=3" width="32">  [f3l/f3lbot~Pkg](https://github.com/f3l/f3lbot)
 
 "Query Arch-Repos for packages and maintainers"
 
@@ -1424,7 +1391,7 @@ Fetch me a flickr photo
 
 
 
-## 130\. <img src="https://avatars.githubusercontent.com/u/2467?v=3" width="32">  [fernand0/err-camera~Camera](https://github.com/fernand0/err-camera)
+## 127\. <img src="https://avatars.githubusercontent.com/u/2467?v=3" width="32">  [fernand0/err-camera~Camera](https://github.com/fernand0/err-camera)
 
 Interacting with a web cam !
 
@@ -1435,7 +1402,7 @@ Interacting with a web cam !
 
 
 
-## 131\. <img src="https://avatars.githubusercontent.com/u/5197501?v=3" width="32">  [fmnisme/err-stackstorm~St2](https://github.com/fmnisme/err-stackstorm)
+## 128\. <img src="https://avatars.githubusercontent.com/u/5197501?v=3" width="32">  [fmnisme/err-stackstorm~St2](https://github.com/fmnisme/err-stackstorm)
 
 This is a plugin for st2
 
@@ -1446,7 +1413,7 @@ This is a plugin for st2
 
 
 
-## 132\. <img src="https://avatars.githubusercontent.com/u/2602605?v=3" width="32">  [foxxyz/bookiebot~BookieBot](https://github.com/foxxyz/bookiebot)
+## 129\. <img src="https://avatars.githubusercontent.com/u/2602605?v=3" width="32">  [foxxyz/bookiebot~BookieBot](https://github.com/foxxyz/bookiebot)
 
 Football Betting Bot
 
@@ -1457,7 +1424,7 @@ Football Betting Bot
 
 
 
-## 133\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~EveCentral](https://github.com/ghoti/Rooster)
+## 130\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~EveCentral](https://github.com/ghoti/Rooster)
 
 Get prices in Jita via EveCentral
 
@@ -1468,7 +1435,7 @@ Get prices in Jita via EveCentral
 
 
 
-## 134\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~EveKills](https://github.com/ghoti/Rooster)
+## 131\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~EveKills](https://github.com/ghoti/Rooster)
 
 A plugin for shaming people who die
 
@@ -1479,7 +1446,7 @@ A plugin for shaming people who die
 
 
 
-## 135\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Ping](https://github.com/ghoti/Rooster)
+## 132\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Ping](https://github.com/ghoti/Rooster)
 
 Err Bot plugin to ping groups of people
 
@@ -1490,7 +1457,7 @@ Err Bot plugin to ping groups of people
 
 
 
-## 136\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Smiles](https://github.com/ghoti/Rooster)
+## 133\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Smiles](https://github.com/ghoti/Rooster)
 
 herpaderpa
 
@@ -1501,7 +1468,7 @@ herpaderpa
 
 
 
-## 137\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~TimeBot](https://github.com/ghoti/Rooster)
+## 134\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~TimeBot](https://github.com/ghoti/Rooster)
 
 what time is it ?
 
@@ -1512,7 +1479,7 @@ what time is it ?
 
 
 
-## 138\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Trello](https://github.com/ghoti/Rooster)
+## 135\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Trello](https://github.com/ghoti/Rooster)
 
 Get active cards from list
 
@@ -1523,7 +1490,7 @@ Get active cards from list
 
 
 
-## 139\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Who](https://github.com/ghoti/Rooster)
+## 136\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Who](https://github.com/ghoti/Rooster)
 
 gets player info from evewho
 
@@ -1534,7 +1501,7 @@ gets player info from evewho
 
 
 
-## 140\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Zkillwatch](https://github.com/ghoti/Rooster)
+## 137\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~Zkillwatch](https://github.com/ghoti/Rooster)
 
 throwup stats on a zkill link mentioned in chat
 
@@ -1545,7 +1512,7 @@ throwup stats on a zkill link mentioned in chat
 
 
 
-## 141\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~fw](https://github.com/ghoti/Rooster)
+## 138\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~fw](https://github.com/ghoti/Rooster)
 
 FW info
 
@@ -1556,7 +1523,7 @@ FW info
 
 
 
-## 142\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~notificationbot](https://github.com/ghoti/Rooster)
+## 139\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/Rooster~notificationbot](https://github.com/ghoti/Rooster)
 
 Spam Useful Alliance Notifications to various jabber rooms
 
@@ -1567,7 +1534,7 @@ Spam Useful Alliance Notifications to various jabber rooms
 
 
 
-## 143\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/err-zkillwatch~Zkillwatch](https://github.com/ghoti/err-zkillwatch)
+## 140\. <img src="https://avatars.githubusercontent.com/u/34587?v=3" width="32">  [ghoti/err-zkillwatch~Zkillwatch](https://github.com/ghoti/err-zkillwatch)
 
 Throwup stats on a zkill link mentioned in chat
 
@@ -1578,7 +1545,7 @@ Throwup stats on a zkill link mentioned in chat
 
 
 
-## 144\. <img src="https://avatars.githubusercontent.com/u/122543?v=3" width="32">  [glenbot/err-reviewboard~ReviewBoardBot](https://github.com/glenbot/err-reviewboard)
+## 141\. <img src="https://avatars.githubusercontent.com/u/122543?v=3" width="32">  [glenbot/err-reviewboard~ReviewBoardBot](https://github.com/glenbot/err-reviewboard)
 
 Monitor review board requests and post to chat
 
@@ -1589,7 +1556,7 @@ Monitor review board requests and post to chat
 
 
 
-## 145\. <img src="https://avatars.githubusercontent.com/u/1688920?v=3" width="32">  [guymatz/err-skeleton-basic~Skeleton](https://github.com/guymatz/err-skeleton-basic)
+## 142\. <img src="https://avatars.githubusercontent.com/u/1688920?v=3" width="32">  [guymatz/err-skeleton-basic~Skeleton](https://github.com/guymatz/err-skeleton-basic)
 
 An Err plugin that ...
 
@@ -1600,7 +1567,7 @@ An Err plugin that ...
 
 
 
-## 146\. <img src="https://avatars.githubusercontent.com/u/759107?v=3" width="32">  [hanks/Mathbot_for_hipchat~MathBot](https://github.com/hanks/Mathbot_for_hipchat)
+## 143\. <img src="https://avatars.githubusercontent.com/u/759107?v=3" width="32">  [hanks/Mathbot_for_hipchat~MathBot](https://github.com/hanks/Mathbot_for_hipchat)
 
 Simple four operation rubes bot!
 
@@ -1611,7 +1578,7 @@ Simple four operation rubes bot!
 
 
 
-## 147\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~Fun](https://github.com/hreeder/r2bot-eve-plugins)
+## 144\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~Fun](https://github.com/hreeder/r2bot-eve-plugins)
 
 Fun Features for the bot
 
@@ -1622,7 +1589,7 @@ Fun Features for the bot
 
 
 
-## 148\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~LastFm](https://github.com/hreeder/r2bot-eve-plugins)
+## 145\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~LastFm](https://github.com/hreeder/r2bot-eve-plugins)
 
 LastFm Features for the bot
 
@@ -1633,7 +1600,7 @@ LastFm Features for the bot
 
 
 
-## 149\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~MarketTools](https://github.com/hreeder/r2bot-eve-plugins)
+## 146\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~MarketTools](https://github.com/hreeder/r2bot-eve-plugins)
 
 Eve Market related tools and commands
 
@@ -1644,7 +1611,7 @@ Eve Market related tools and commands
 
 
 
-## 150\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~Reddit](https://github.com/hreeder/r2bot-eve-plugins)
+## 147\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~Reddit](https://github.com/hreeder/r2bot-eve-plugins)
 
 Reddit Commands
 
@@ -1655,7 +1622,7 @@ Reddit Commands
 
 
 
-## 151\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~Time](https://github.com/hreeder/r2bot-eve-plugins)
+## 148\. <img src="https://avatars.githubusercontent.com/u/601246?v=3" width="32">  [hreeder/r2bot-eve-plugins~Time](https://github.com/hreeder/r2bot-eve-plugins)
 
 A set of time tools for eve players!
 
@@ -1666,7 +1633,7 @@ A set of time tools for eve players!
 
 
 
-## 152\. <img src="https://avatars.githubusercontent.com/u/1002411?v=3" width="32">  [ibelle/garakbot~GarakBot](https://github.com/ibelle/garakbot)
+## 149\. <img src="https://avatars.githubusercontent.com/u/1002411?v=3" width="32">  [ibelle/garakbot~GarakBot](https://github.com/ibelle/garakbot)
 
 Garak Obsidian Order Bot
 
@@ -1677,7 +1644,7 @@ Garak Obsidian Order Bot
 
 
 
-## 153\. <img src="https://avatars.githubusercontent.com/u/1549?v=3" width="32">  [ilkka/jutibot~FreshPots](https://github.com/ilkka/jutibot)
+## 150\. <img src="https://avatars.githubusercontent.com/u/1549?v=3" width="32">  [ilkka/jutibot~FreshPots](https://github.com/ilkka/jutibot)
 
 Come and get coffee
 
@@ -1688,7 +1655,7 @@ Come and get coffee
 
 
 
-## 154\. <img src="https://avatars.githubusercontent.com/u/13067885?v=3" width="32">  [jeffx/err-quote~quote](https://github.com/jeffx/err-quote)
+## 151\. <img src="https://avatars.githubusercontent.com/u/13067885?v=3" width="32">  [jeffx/err-quote~quote](https://github.com/jeffx/err-quote)
 
 An errbot plugin to get a quote
 
@@ -1699,7 +1666,7 @@ An errbot plugin to get a quote
 
 
 
-## 155\. <img src="https://avatars.githubusercontent.com/u/137183?v=3" width="32">  [jonschoning/err-lambdabot~lambdabot](https://github.com/jonschoning/err-lambdabot)
+## 152\. <img src="https://avatars.githubusercontent.com/u/137183?v=3" width="32">  [jonschoning/err-lambdabot~lambdabot](https://github.com/jonschoning/err-lambdabot)
 
 provides access to lambdabot
 
@@ -1710,7 +1677,7 @@ provides access to lambdabot
 
 
 
-## 156\. <img src="https://avatars.githubusercontent.com/u/1435863?v=3" width="32">  [jordant/err-chef~Chef](https://github.com/jordant/err-chef)
+## 153\. <img src="https://avatars.githubusercontent.com/u/1435863?v=3" width="32">  [jordant/err-chef~Chef](https://github.com/jordant/err-chef)
 
 Search via Chef API
 
@@ -1721,7 +1688,7 @@ Search via Chef API
 
 
 
-## 157\. <img src="https://avatars.githubusercontent.com/u/665033?v=3" width="32">  [joshuatobin/err-helloworld~HelloWorld](https://github.com/joshuatobin/err-helloworld)
+## 154\. <img src="https://avatars.githubusercontent.com/u/665033?v=3" width="32">  [joshuatobin/err-helloworld~HelloWorld](https://github.com/joshuatobin/err-helloworld)
 
 let's say hello !
 
@@ -1732,7 +1699,7 @@ let's say hello !
 
 
 
-## 158\. <img src="https://avatars.githubusercontent.com/u/496373?v=3" width="32">  [jspam/mensabot~MensaBot](https://github.com/jspam/mensabot)
+## 155\. <img src="https://avatars.githubusercontent.com/u/496373?v=3" width="32">  [jspam/mensabot~MensaBot](https://github.com/jspam/mensabot)
 
 Prints the menu @Mensa Uni Karlsruhe for this day (before 2pm) or the next day (2pm and after) in a compact form.
 
@@ -1743,7 +1710,7 @@ Prints the menu @Mensa Uni Karlsruhe for this day (before 2pm) or the next day (
 
 
 
-## 159\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~AWS](https://github.com/jvasallo/err-plugins)
+## 156\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~AWS](https://github.com/jvasallo/err-plugins)
 
 AWS plugin to manage virtual machines in Amazon AWS
 
@@ -1754,7 +1721,7 @@ AWS plugin to manage virtual machines in Amazon AWS
 
 
 
-## 160\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Jira](https://github.com/jvasallo/err-plugins)
+## 157\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Jira](https://github.com/jvasallo/err-plugins)
 
 Jira plugin
 
@@ -1765,7 +1732,7 @@ Jira plugin
 
 
 
-## 161\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Ping](https://github.com/jvasallo/err-plugins)
+## 158\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Ping](https://github.com/jvasallo/err-plugins)
 
 This plugin to is to determine if bot is alive
 
@@ -1776,7 +1743,7 @@ This plugin to is to determine if bot is alive
 
 
 
-## 162\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Salt](https://github.com/jvasallo/err-plugins)
+## 159\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Salt](https://github.com/jvasallo/err-plugins)
 
 Salt plugin to execute remote commands
 
@@ -1787,7 +1754,7 @@ Salt plugin to execute remote commands
 
 
 
-## 163\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~VMware](https://github.com/jvasallo/err-plugins)
+## 160\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~VMware](https://github.com/jvasallo/err-plugins)
 
 VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
@@ -1798,7 +1765,7 @@ VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
 
 
-## 164\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Zendesk](https://github.com/jvasallo/err-plugins)
+## 161\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-plugins~Zendesk](https://github.com/jvasallo/err-plugins)
 
 Zendesk plugin
 
@@ -1809,7 +1776,7 @@ Zendesk plugin
 
 
 
-## 165\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-stackoverflow~StackOverflow](https://github.com/jvasallo/err-stackoverflow)
+## 162\. <img src="https://avatars.githubusercontent.com/u/1730603?v=3" width="32">  [jvasallo/err-stackoverflow~StackOverflow](https://github.com/jvasallo/err-stackoverflow)
 
 Returns top 5 stackoverflow results
 
@@ -1820,7 +1787,7 @@ Returns top 5 stackoverflow results
 
 
 
-## 166\. <img src="https://avatars.githubusercontent.com/u/37176?v=3" width="32">  [jwm/err-gcalendar~GCalendar](https://github.com/jwm/err-gcalendar)
+## 163\. <img src="https://avatars.githubusercontent.com/u/37176?v=3" width="32">  [jwm/err-gcalendar~GCalendar](https://github.com/jwm/err-gcalendar)
 
 Interface to Google Calendar
 
@@ -1831,7 +1798,7 @@ Interface to Google Calendar
 
 
 
-## 167\. <img src="https://avatars.githubusercontent.com/u/37176?v=3" width="32">  [jwm/err-nagios~Nagios](https://github.com/jwm/err-nagios)
+## 164\. <img src="https://avatars.githubusercontent.com/u/37176?v=3" width="32">  [jwm/err-nagios~Nagios](https://github.com/jwm/err-nagios)
 
 Interface to Nagios
 
@@ -1842,7 +1809,7 @@ Interface to Nagios
 
 
 
-## 168\. <img src="https://avatars.githubusercontent.com/u/37176?v=3" width="32">  [jwm/err-rt~RT](https://github.com/jwm/err-rt)
+## 165\. <img src="https://avatars.githubusercontent.com/u/37176?v=3" width="32">  [jwm/err-rt~RT](https://github.com/jwm/err-rt)
 
 Interface to Request Tracker (RT)
 
@@ -1853,7 +1820,7 @@ Interface to Request Tracker (RT)
 
 
 
-## 169\. <img src="https://avatars.githubusercontent.com/u/587187?v=3" width="32">  [kaytwo/lockbot~Lockbot](https://github.com/kaytwo/lockbot)
+## 166\. <img src="https://avatars.githubusercontent.com/u/587187?v=3" width="32">  [kaytwo/lockbot~Lockbot](https://github.com/kaytwo/lockbot)
 
 Keep track of who is editing what
 
@@ -1864,7 +1831,7 @@ Keep track of who is editing what
 
 
 
-## 170\. <img src="https://avatars.githubusercontent.com/u/5031256?v=3" width="32">  [kdknowlton/err-reminders~ReminderPlugin](https://github.com/kdknowlton/err-reminders)
+## 167\. <img src="https://avatars.githubusercontent.com/u/5031256?v=3" width="32">  [kdknowlton/err-reminders~ReminderPlugin](https://github.com/kdknowlton/err-reminders)
 
 This module allows you to tell the bot in chat to give you a reminder at some specified time.
 
@@ -1875,7 +1842,7 @@ This module allows you to tell the bot in chat to give you a reminder at some sp
 
 
 
-## 171\. <img src="https://avatars.githubusercontent.com/u/940991?v=3" width="32">  [keithslater/err-whois~Whois](https://github.com/keithslater/err-whois)
+## 168\. <img src="https://avatars.githubusercontent.com/u/940991?v=3" width="32">  [keithslater/err-whois~Whois](https://github.com/keithslater/err-whois)
 
 Run the whois command to see if a domain is available and who owns it
 
@@ -1886,95 +1853,7 @@ Run the whois command to see if a domain is available and who owns it
 
 
 
-## 172\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~AnsibleBase](https://github.com/kongluoxing/TomBot)
-
-Ansible basic commands
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 173\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~BotAdmin](https://github.com/kongluoxing/TomBot)
-
-Commands related to Tom administration.
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 174\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~Caculator](https://github.com/kongluoxing/TomBot)
-
-Perform caculate
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 175\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~Interact](https://github.com/kongluoxing/TomBot)
-
-A demo for showing interact control.
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 176\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~Interactive](https://github.com/kongluoxing/TomBot)
-
-Paging support
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 177\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~Ping](https://github.com/kongluoxing/TomBot)
-
-to make sure Tom is working
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 178\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~PlayBook](https://github.com/kongluoxing/TomBot)
-
-Ansible playbook runner
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 179\. <img src="https://avatars.githubusercontent.com/u/2104457?v=3" width="32">  [kongluoxing/TomBot~Simsimi](https://github.com/kongluoxing/TomBot)
-
-A clever chat bot, powered by Simsimi.com
-
-- Python 2+
-- Install: `!repos install https://github.com/kongluoxing/TomBot`
-
----
-
-
-
-## 180\. <img src="https://avatars.githubusercontent.com/u/125818?v=3" width="32">  [krismolendyke/err-diehardbot~DieHard](https://github.com/krismolendyke/err-diehardbot)
+## 169\. <img src="https://avatars.githubusercontent.com/u/125818?v=3" width="32">  [krismolendyke/err-diehardbot~DieHard](https://github.com/krismolendyke/err-diehardbot)
 
 Die Hard
 
@@ -1985,7 +1864,7 @@ Die Hard
 
 
 
-## 181\. <img src="https://avatars.githubusercontent.com/u/125818?v=3" width="32">  [krismolendyke/err-topgunbot~TopGun](https://github.com/krismolendyke/err-topgunbot)
+## 170\. <img src="https://avatars.githubusercontent.com/u/125818?v=3" width="32">  [krismolendyke/err-topgunbot~TopGun](https://github.com/krismolendyke/err-topgunbot)
 
 TOP GUN
 
@@ -1996,7 +1875,7 @@ TOP GUN
 
 
 
-## 182\. <img src="https://avatars.githubusercontent.com/u/206623?v=3" width="32">  [linuxtechie/transmission-gtalk~Magnet](https://github.com/linuxtechie/transmission-gtalk)
+## 171\. <img src="https://avatars.githubusercontent.com/u/206623?v=3" width="32">  [linuxtechie/transmission-gtalk~Magnet](https://github.com/linuxtechie/transmission-gtalk)
 
 Add magnet to currently running transmission-daemon
 
@@ -2007,7 +1886,7 @@ Add magnet to currently running transmission-daemon
 
 
 
-## 183\. <img src="https://avatars.githubusercontent.com/u/35297?v=3" width="32">  [log0ymxm/err-say~SayBot](https://github.com/log0ymxm/err-say)
+## 172\. <img src="https://avatars.githubusercontent.com/u/35297?v=3" width="32">  [log0ymxm/err-say~SayBot](https://github.com/log0ymxm/err-say)
 
 A command for saying things
 
@@ -2018,7 +1897,7 @@ A command for saying things
 
 
 
-## 184\. <img src="https://avatars.githubusercontent.com/u/35297?v=3" width="32">  [log0ymxm/err-twss~TwssBot](https://github.com/log0ymxm/err-twss)
+## 173\. <img src="https://avatars.githubusercontent.com/u/35297?v=3" width="32">  [log0ymxm/err-twss~TwssBot](https://github.com/log0ymxm/err-twss)
 
 That's what she said
 
@@ -2029,7 +1908,7 @@ That's what she said
 
 
 
-## 185\. <img src="https://avatars.githubusercontent.com/u/11413917?v=3" width="32">  [mattadair/err-zenoss~Zenoss](https://github.com/mattadair/err-zenoss)
+## 174\. <img src="https://avatars.githubusercontent.com/u/11413917?v=3" width="32">  [mattadair/err-zenoss~Zenoss](https://github.com/mattadair/err-zenoss)
 
 An Err plugin for interacting with Zenoss 4.
 
@@ -2040,7 +1919,7 @@ An Err plugin for interacting with Zenoss 4.
 
 
 
-## 186\. <img src="https://avatars.githubusercontent.com/u/628702?v=3" width="32">  [motord/err-spree~Spree](https://github.com/motord/err-spree)
+## 175\. <img src="https://avatars.githubusercontent.com/u/628702?v=3" width="32">  [motord/err-spree~Spree](https://github.com/motord/err-spree)
 
 let's do business !
 
@@ -2051,7 +1930,7 @@ let's do business !
 
 
 
-## 187\. <img src="https://avatars.githubusercontent.com/u/461491?v=3" width="32">  [mrshu/err-plugins~UrlMatcher](https://github.com/mrshu/err-plugins)
+## 176\. <img src="https://avatars.githubusercontent.com/u/461491?v=3" width="32">  [mrshu/err-plugins~UrlMatcher](https://github.com/mrshu/err-plugins)
 
 Get a preview of any link pasted to your chatroom.
 
@@ -2062,7 +1941,7 @@ Get a preview of any link pasted to your chatroom.
 
 
 
-## 188\. <img src="https://avatars.githubusercontent.com/u/557945?v=3" width="32">  [nelsonam/meryl~HelloWorld](https://github.com/nelsonam/meryl)
+## 177\. <img src="https://avatars.githubusercontent.com/u/557945?v=3" width="32">  [nelsonam/meryl~HelloWorld](https://github.com/nelsonam/meryl)
 
 Example "Hello, world!" plugin
 
@@ -2073,7 +1952,7 @@ Example "Hello, world!" plugin
 
 
 
-## 189\. <img src="https://avatars.githubusercontent.com/u/557945?v=3" width="32">  [nelsonam/meryl~Weather](https://github.com/nelsonam/meryl)
+## 178\. <img src="https://avatars.githubusercontent.com/u/557945?v=3" width="32">  [nelsonam/meryl~Weather](https://github.com/nelsonam/meryl)
 
 Displays weather for a zip code
 
@@ -2084,7 +1963,7 @@ Displays weather for a zip code
 
 
 
-## 190\. <img src="https://avatars.githubusercontent.com/u/163734?v=3" width="32">  [oversize/err-random~Random](https://github.com/oversize/err-random)
+## 179\. <img src="https://avatars.githubusercontent.com/u/163734?v=3" width="32">  [oversize/err-random~Random](https://github.com/oversize/err-random)
 
 A random number generating plugin
 
@@ -2095,7 +1974,7 @@ A random number generating plugin
 
 
 
-## 191\. <img src="https://avatars.githubusercontent.com/u/5192538?v=3" width="32">  [pythiannunez/err-pythianbot~PythianBot](https://github.com/pythiannunez/err-pythianbot)
+## 180\. <img src="https://avatars.githubusercontent.com/u/5192538?v=3" width="32">  [pythiannunez/err-pythianbot~PythianBot](https://github.com/pythiannunez/err-pythianbot)
 
 Some misc tools for pythianites
 
@@ -2106,7 +1985,7 @@ Some misc tools for pythianites
 
 
 
-## 192\. <img src="https://avatars.githubusercontent.com/u/1607549?v=3" width="32">  [qgerome/err-youtube~Youtube](https://github.com/qgerome/err-youtube)
+## 181\. <img src="https://avatars.githubusercontent.com/u/1607549?v=3" width="32">  [qgerome/err-youtube~Youtube](https://github.com/qgerome/err-youtube)
 
 An Err plugin for Youtube
 
@@ -2117,7 +1996,7 @@ An Err plugin for Youtube
 
 
 
-## 193\. <img src="https://avatars.githubusercontent.com/u/3386372?v=3" width="32">  [raffraffraff/err-rundeck~Rundeck](https://github.com/raffraffraff/err-rundeck)
+## 182\. <img src="https://avatars.githubusercontent.com/u/3386372?v=3" width="32">  [raffraffraff/err-rundeck~Rundeck](https://github.com/raffraffraff/err-rundeck)
 
 An Err plugin for Rundeck
 
@@ -2128,7 +2007,7 @@ An Err plugin for Rundeck
 
 
 
-## 194\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Bus](https://github.com/rhyshort/rhysbot-plugins)
+## 183\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Bus](https://github.com/rhyshort/rhysbot-plugins)
 
 Get the next bus at a pre determined stop. !bus <stop> <route> <time> route and time are optional
 
@@ -2139,7 +2018,7 @@ Get the next bus at a pre determined stop. !bus <stop> <route> <time> route and 
 
 
 
-## 195\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Doge](https://github.com/rhyshort/rhysbot-plugins)
+## 184\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Doge](https://github.com/rhyshort/rhysbot-plugins)
 
 Make a doge
 
@@ -2150,7 +2029,7 @@ Make a doge
 
 
 
-## 196\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Duck](https://github.com/rhyshort/rhysbot-plugins)
+## 185\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Duck](https://github.com/rhyshort/rhysbot-plugins)
 
 Rubber duck debugging at it's best
 
@@ -2161,7 +2040,7 @@ Rubber duck debugging at it's best
 
 
 
-## 197\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~FreshPots](https://github.com/rhyshort/rhysbot-plugins)
+## 186\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~FreshPots](https://github.com/rhyshort/rhysbot-plugins)
 
 let's say hello !
 
@@ -2172,7 +2051,7 @@ let's say hello !
 
 
 
-## 198\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Http](https://github.com/rhyshort/rhysbot-plugins)
+## 187\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Http](https://github.com/rhyshort/rhysbot-plugins)
 
 Look up http return codes
 
@@ -2183,7 +2062,7 @@ Look up http return codes
 
 
 
-## 199\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Mike](https://github.com/rhyshort/rhysbot-plugins)
+## 188\. <img src="https://avatars.githubusercontent.com/u/1616727?v=3" width="32">  [rhyshort/rhysbot-plugins~Mike](https://github.com/rhyshort/rhysbot-plugins)
 
 Mike Wallace is the best person ever [ping!]
 
@@ -2194,7 +2073,7 @@ Mike Wallace is the best person ever [ping!]
 
 
 
-## 200\. <img src="https://avatars.githubusercontent.com/u/478971?v=3" width="32">  [ricardokirkner/err-devops-reactions~DevOpsReactions](https://github.com/ricardokirkner/err-devops-reactions)
+## 189\. <img src="https://avatars.githubusercontent.com/u/478971?v=3" width="32">  [ricardokirkner/err-devops-reactions~DevOpsReactions](https://github.com/ricardokirkner/err-devops-reactions)
 
 It returns a gif from devopsreactions.tumblr.com.
 
@@ -2205,7 +2084,7 @@ It returns a gif from devopsreactions.tumblr.com.
 
 
 
-## 201\. <img src="https://avatars.githubusercontent.com/u/392649?v=3" width="32">  [sarlalian/err-shellexec~ShellExec](https://github.com/sarlalian/err-shellexec)
+## 190\. <img src="https://avatars.githubusercontent.com/u/392649?v=3" width="32">  [sarlalian/err-shellexec~ShellExec](https://github.com/sarlalian/err-shellexec)
 
 A plugin for Err, that allows users to run shell scripts and get the results in chat
 
@@ -2216,7 +2095,7 @@ A plugin for Err, that allows users to run shell scripts and get the results in 
 
 
 
-## 202\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-aws~AWS](https://github.com/sijis/err-aws)
+## 191\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-aws~AWS](https://github.com/sijis/err-aws)
 
 AWS plugin to manage virtual machines in Amazon AWS
 
@@ -2227,7 +2106,7 @@ AWS plugin to manage virtual machines in Amazon AWS
 
 
 
-## 203\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-giphy~Giphy](https://github.com/sijis/err-giphy)
+## 192\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-giphy~Giphy](https://github.com/sijis/err-giphy)
 
 It returns a gif from giphy.com.
 
@@ -2238,7 +2117,7 @@ It returns a gif from giphy.com.
 
 
 
-## 204\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-hostedgraphite~HostedGraphite](https://github.com/sijis/err-hostedgraphite)
+## 193\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-hostedgraphite~HostedGraphite](https://github.com/sijis/err-hostedgraphite)
 
 Get HostedGraphite status and dashboards
 
@@ -2249,7 +2128,7 @@ Get HostedGraphite status and dashboards
 
 
 
-## 205\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-imdb~IMDb](https://github.com/sijis/err-imdb)
+## 194\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-imdb~IMDb](https://github.com/sijis/err-imdb)
 
 Searches IMDb for movie titles
 
@@ -2260,7 +2139,7 @@ Searches IMDb for movie titles
 
 
 
-## 206\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-jira~Jira](https://github.com/sijis/err-jira)
+## 195\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-jira~Jira](https://github.com/sijis/err-jira)
 
 Jira plugin
 
@@ -2271,7 +2150,7 @@ Jira plugin
 
 
 
-## 207\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-kudos~Kudos](https://github.com/sijis/err-kudos)
+## 196\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-kudos~Kudos](https://github.com/sijis/err-kudos)
 
 This plugin gives kudos!
 
@@ -2282,7 +2161,7 @@ This plugin gives kudos!
 
 
 
-## 208\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-link~Link](https://github.com/sijis/err-link)
+## 197\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-link~Link](https://github.com/sijis/err-link)
 
 Returns user defined links from short commands
 
@@ -2293,7 +2172,7 @@ Returns user defined links from short commands
 
 
 
-## 209\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-ping~Ping](https://github.com/sijis/err-ping)
+## 198\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-ping~Ping](https://github.com/sijis/err-ping)
 
 This plugin to is to determine if bot is alive
 
@@ -2304,7 +2183,7 @@ This plugin to is to determine if bot is alive
 
 
 
-## 210\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-salt~Salt](https://github.com/sijis/err-salt)
+## 199\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-salt~Salt](https://github.com/sijis/err-salt)
 
 Salt plugin to execute remote commands
 
@@ -2315,7 +2194,7 @@ Salt plugin to execute remote commands
 
 
 
-## 211\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-sumologic~Sumologic](https://github.com/sijis/err-sumologic)
+## 200\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-sumologic~Sumologic](https://github.com/sijis/err-sumologic)
 
 This plugin run the sumologic search and collector functions
 
@@ -2326,7 +2205,7 @@ This plugin run the sumologic search and collector functions
 
 
 
-## 212\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-vmware~VMware](https://github.com/sijis/err-vmware)
+## 201\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-vmware~VMware](https://github.com/sijis/err-vmware)
 
 VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
@@ -2337,7 +2216,7 @@ VMware plugin to manage virtual machines and esx hosts in vsphere 5.x
 
 
 
-## 213\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-zendesk~Zendesk](https://github.com/sijis/err-zendesk)
+## 202\. <img src="https://avatars.githubusercontent.com/u/618177?v=3" width="32">  [sijis/err-zendesk~Zendesk](https://github.com/sijis/err-zendesk)
 
 Zendesk plugin
 
@@ -2348,7 +2227,7 @@ Zendesk plugin
 
 
 
-## 214\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~BeerBot](https://github.com/spyn/dungarmatrix)
+## 203\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~BeerBot](https://github.com/spyn/dungarmatrix)
 
 Find me this beer !
 
@@ -2359,7 +2238,7 @@ Find me this beer !
 
 
 
-## 215\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~Jabberzac Magic](https://github.com/spyn/dungarmatrix)
+## 204\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~Jabberzac Magic](https://github.com/spyn/dungarmatrix)
 
 Imported from Dungarmatic trademark
 
@@ -2370,7 +2249,7 @@ Imported from Dungarmatic trademark
 
 
 
-## 216\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~Jabberzac Markov](https://github.com/spyn/dungarmatrix)
+## 205\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~Jabberzac Markov](https://github.com/spyn/dungarmatrix)
 
 Imported from Dungarmatic trademark
 
@@ -2381,7 +2260,7 @@ Imported from Dungarmatic trademark
 
 
 
-## 217\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~OctopusDeploy](https://github.com/spyn/dungarmatrix)
+## 206\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~OctopusDeploy](https://github.com/spyn/dungarmatrix)
 
 Octopus Deploy plugin
 
@@ -2392,7 +2271,7 @@ Octopus Deploy plugin
 
 
 
-## 218\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~Skeleton](https://github.com/spyn/dungarmatrix)
+## 207\. <img src="https://avatars.githubusercontent.com/u/703285?v=3" width="32">  [spyn/dungarmatrix~Skeleton](https://github.com/spyn/dungarmatrix)
 
 An Err plugin skeleton
 
@@ -2403,7 +2282,7 @@ An Err plugin skeleton
 
 
 
-## 219\. <img src="https://avatars.githubusercontent.com/u/8643880?v=3" width="32">  [staircaseJapes/slack~Task](https://github.com/staircaseJapes/slack)
+## 208\. <img src="https://avatars.githubusercontent.com/u/8643880?v=3" width="32">  [staircaseJapes/slack~Task](https://github.com/staircaseJapes/slack)
 
 Intesgration between Slack and Todoist
 
@@ -2414,7 +2293,7 @@ Intesgration between Slack and Todoist
 
 
 
-## 220\. <img src="https://avatars.githubusercontent.com/u/1141442?v=3" width="32">  [superawesome/err-changelog~Changelog](https://github.com/superawesome/err-changelog)
+## 209\. <img src="https://avatars.githubusercontent.com/u/1141442?v=3" width="32">  [superawesome/err-changelog~Changelog](https://github.com/superawesome/err-changelog)
 
 Plugin to read/write from the infra changelog app
 
@@ -2425,7 +2304,7 @@ Plugin to read/write from the infra changelog app
 
 
 
-## 221\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-khan~Khan](https://github.com/taoistmath/err-khan)
+## 210\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-khan~Khan](https://github.com/taoistmath/err-khan)
 
 Launches Khan gif whenever Khan is typed.
 
@@ -2436,7 +2315,7 @@ Launches Khan gif whenever Khan is typed.
 
 
 
-## 222\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-odysseus~GuidedTour](https://github.com/taoistmath/err-odysseus)
+## 211\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-odysseus~GuidedTour](https://github.com/taoistmath/err-odysseus)
 
 Guided tour to help you navigate ChatOps and company onboarding
 
@@ -2447,7 +2326,7 @@ Guided tour to help you navigate ChatOps and company onboarding
 
 
 
-## 223\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-odysseus~Odysseus](https://github.com/taoistmath/err-odysseus)
+## 212\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-odysseus~Odysseus](https://github.com/taoistmath/err-odysseus)
 
 Company Bot to help you navigate ChatOps
 
@@ -2458,7 +2337,7 @@ Company Bot to help you navigate ChatOps
 
 
 
-## 224\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-pagerduty~PagerDutyBot](https://github.com/taoistmath/err-pagerduty)
+## 213\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-pagerduty~PagerDutyBot](https://github.com/taoistmath/err-pagerduty)
 
 Responds with primary and secondary On-Call
 
@@ -2469,7 +2348,7 @@ Responds with primary and secondary On-Call
 
 
 
-## 225\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-stopwatch~StopwatchBot](https://github.com/taoistmath/err-stopwatch)
+## 214\. <img src="https://avatars.githubusercontent.com/u/588833?v=3" width="32">  [taoistmath/err-stopwatch~StopwatchBot](https://github.com/taoistmath/err-stopwatch)
 
 Tracks elapsed time, can track multiple timers simultaneously.
 
@@ -2480,7 +2359,7 @@ Tracks elapsed time, can track multiple timers simultaneously.
 
 
 
-## 226\. <img src="https://avatars.githubusercontent.com/u/4762033?v=3" width="32">  [thebmo/bmodjangotest~ChatRoom](https://github.com/thebmo/bmodjangotest)
+## 215\. <img src="https://avatars.githubusercontent.com/u/4762033?v=3" width="32">  [thebmo/bmodjangotest~ChatRoom](https://github.com/thebmo/bmodjangotest)
 
 This is a basic implementation of a chatroom
 
@@ -2491,7 +2370,7 @@ This is a basic implementation of a chatroom
 
 
 
-## 227\. <img src="https://avatars.githubusercontent.com/u/4762033?v=3" width="32">  [thebmo/bmodjangotest~VersionChecker](https://github.com/thebmo/bmodjangotest)
+## 216\. <img src="https://avatars.githubusercontent.com/u/4762033?v=3" width="32">  [thebmo/bmodjangotest~VersionChecker](https://github.com/thebmo/bmodjangotest)
 
 This is calling home to check if err has a new version available
 
@@ -2502,7 +2381,7 @@ This is calling home to check if err has a new version available
 
 
 
-## 228\. <img src="https://avatars.githubusercontent.com/u/4762033?v=3" width="32">  [thebmo/bmodjangotest~Webserver](https://github.com/thebmo/bmodjangotest)
+## 217\. <img src="https://avatars.githubusercontent.com/u/4762033?v=3" width="32">  [thebmo/bmodjangotest~Webserver](https://github.com/thebmo/bmodjangotest)
 
 This is a plugin for enabling webhooks and web interface to err
 
@@ -2513,7 +2392,7 @@ This is a plugin for enabling webhooks and web interface to err
 
 
 
-## 229\. <img src="https://avatars.githubusercontent.com/u/96033?v=3" width="32">  [timfreund/err-greeter~Greeter](https://github.com/timfreund/err-greeter)
+## 218\. <img src="https://avatars.githubusercontent.com/u/96033?v=3" width="32">  [timfreund/err-greeter~Greeter](https://github.com/timfreund/err-greeter)
 
 Greeter: say hello to new channel members
 
@@ -2524,7 +2403,7 @@ Greeter: say hello to new channel members
 
 
 
-## 230\. <img src="https://avatars.githubusercontent.com/u/96033?v=3" width="32">  [timfreund/err-oncall~OnCall](https://github.com/timfreund/err-oncall)
+## 219\. <img src="https://avatars.githubusercontent.com/u/96033?v=3" width="32">  [timfreund/err-oncall~OnCall](https://github.com/timfreund/err-oncall)
 
 On Call: find room administrators and others when they're away from the keyboard
 
@@ -2535,7 +2414,7 @@ On Call: find room administrators and others when they're away from the keyboard
 
 
 
-## 231\. <img src="https://avatars.githubusercontent.com/u/5700305?v=3" width="32">  [tobika/err-rsspush~RssPush](https://github.com/tobika/err-rsspush)
+## 220\. <img src="https://avatars.githubusercontent.com/u/5700305?v=3" width="32">  [tobika/err-rsspush~RssPush](https://github.com/tobika/err-rsspush)
 
 Example rsspush "Hello, world!" plugin
 
@@ -2546,7 +2425,7 @@ Example rsspush "Hello, world!" plugin
 
 
 
-## 232\. <img src="https://avatars.githubusercontent.com/u/6302842?v=3" width="32">  [tomblench/ofhave~ofhave](https://github.com/tomblench/ofhave)
+## 221\. <img src="https://avatars.githubusercontent.com/u/6302842?v=3" width="32">  [tomblench/ofhave~ofhave](https://github.com/tomblench/ofhave)
 
 we could of written a better bot!
 
@@ -2557,7 +2436,7 @@ we could of written a better bot!
 
 
 
-## 233\. <img src="https://avatars.githubusercontent.com/u/336712?v=3" width="32">  [vitorio/snarky-screening~Mr. Heckles](https://github.com/vitorio/snarky-screening)
+## 222\. <img src="https://avatars.githubusercontent.com/u/336712?v=3" width="32">  [vitorio/snarky-screening~Mr. Heckles](https://github.com/vitorio/snarky-screening)
 
 snarky-screening relay
 
@@ -2568,7 +2447,7 @@ snarky-screening relay
 
 
 
-## 234\. <img src="https://avatars.githubusercontent.com/u/336712?v=3" width="32">  [vitorio/snarky-screening~SlackSameroom](https://github.com/vitorio/snarky-screening)
+## 223\. <img src="https://avatars.githubusercontent.com/u/336712?v=3" width="32">  [vitorio/snarky-screening~SlackSameroom](https://github.com/vitorio/snarky-screening)
 
 This is the Slack+Sameroom backend for Err.
 
@@ -2579,7 +2458,7 @@ This is the Slack+Sameroom backend for Err.
 
 
 
-## 235\. <img src="https://avatars.githubusercontent.com/u/2534411?v=3" width="32">  [xnaveira/err-insult~InsultBot](https://github.com/xnaveira/err-insult)
+## 224\. <img src="https://avatars.githubusercontent.com/u/2534411?v=3" width="32">  [xnaveira/err-insult~InsultBot](https://github.com/xnaveira/err-insult)
 
 I'll insult anybody for you
 
@@ -2590,7 +2469,7 @@ I'll insult anybody for you
 
 
 
-## 236\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/Utility-Bots~evetime](https://github.com/xsrender/Utility-Bots)
+## 225\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/Utility-Bots~evetime](https://github.com/xsrender/Utility-Bots)
 
 An Err plugin that responds with the current time in the Eve Online Universe.
 
@@ -2601,7 +2480,7 @@ An Err plugin that responds with the current time in the Eve Online Universe.
 
 
 
-## 237\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/Utility-Bots~ping](https://github.com/xsrender/Utility-Bots)
+## 226\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/Utility-Bots~ping](https://github.com/xsrender/Utility-Bots)
 
 An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to groups.
 
@@ -2612,7 +2491,7 @@ An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to
 
 
 
-## 238\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/Utility-Bots~updatePermissions](https://github.com/xsrender/Utility-Bots)
+## 227\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/Utility-Bots~updatePermissions](https://github.com/xsrender/Utility-Bots)
 
 An Err plugin that updates MUC permissions
 
@@ -2623,7 +2502,7 @@ An Err plugin that updates MUC permissions
 
 
 
-## 239\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/err-evetime~evetime](https://github.com/xsrender/err-evetime)
+## 228\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/err-evetime~evetime](https://github.com/xsrender/err-evetime)
 
 An Err plugin that responds with the current time in the Eve Online Universe.
 
@@ -2634,7 +2513,7 @@ An Err plugin that responds with the current time in the Eve Online Universe.
 
 
 
-## 240\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/err-ping~ping](https://github.com/xsrender/err-ping)
+## 229\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/err-ping~ping](https://github.com/xsrender/err-ping)
 
 An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to groups.
 
@@ -2645,7 +2524,7 @@ An Err plugin that utilizes the Openfire Broadcast service to send broadcasts to
 
 
 
-## 241\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/err-update~updatePermissions](https://github.com/xsrender/err-update)
+## 230\. <img src="https://avatars.githubusercontent.com/u/5503861?v=3" width="32">  [xsrender/err-update~updatePermissions](https://github.com/xsrender/err-update)
 
 An Err plugin that updates MUC permissions in openfire.
 
@@ -2656,7 +2535,7 @@ An Err plugin that updates MUC permissions in openfire.
 
 
 
-## 242\. <img src="https://avatars.githubusercontent.com/u/3600837?v=3" width="32">  [yalker24/err-feedparser~RSSFeed](https://github.com/yalker24/err-feedparser)
+## 231\. <img src="https://avatars.githubusercontent.com/u/3600837?v=3" width="32">  [yalker24/err-feedparser~RSSFeed](https://github.com/yalker24/err-feedparser)
 
 
 
@@ -2667,7 +2546,7 @@ An Err plugin that updates MUC permissions in openfire.
 
 
 
-## 243\. <img src="https://avatars.githubusercontent.com/u/3600837?v=3" width="32">  [yalker24/urlcheck~UrlCheck](https://github.com/yalker24/urlcheck)
+## 232\. <img src="https://avatars.githubusercontent.com/u/3600837?v=3" width="32">  [yalker24/urlcheck~UrlCheck](https://github.com/yalker24/urlcheck)
 
 displays title of urls
 
@@ -2678,7 +2557,7 @@ displays title of urls
 
 
 
-## 244\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-agressive-keepalive~Agressive Keepalive](https://github.com/zoni/err-agressive-keepalive)
+## 233\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-agressive-keepalive~Agressive Keepalive](https://github.com/zoni/err-agressive-keepalive)
 
 
 
@@ -2689,7 +2568,7 @@ displays title of urls
 
 
 
-## 245\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-converter~Converter](https://github.com/zoni/err-converter)
+## 234\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-converter~Converter](https://github.com/zoni/err-converter)
 
 Convert various measurements and metrics
 
@@ -2700,7 +2579,7 @@ Convert various measurements and metrics
 
 
 
-## 246\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-dnsutils~DnsUtils](https://github.com/zoni/err-dnsutils)
+## 235\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-dnsutils~DnsUtils](https://github.com/zoni/err-dnsutils)
 
 Dns utilities: host, dig, nslookup
 
@@ -2711,7 +2590,7 @@ Dns utilities: host, dig, nslookup
 
 
 
-## 247\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-mailwatch~MailWatch](https://github.com/zoni/err-mailwatch)
+## 236\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-mailwatch~MailWatch](https://github.com/zoni/err-mailwatch)
 
 Watch specified mailboxes for new mails
 
@@ -2722,7 +2601,7 @@ Watch specified mailboxes for new mails
 
 
 
-## 248\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-secondlife~SecondLife](https://github.com/zoni/err-secondlife)
+## 237\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-secondlife~SecondLife](https://github.com/zoni/err-secondlife)
 
 Integrating your Second Life into Err
 
@@ -2733,7 +2612,7 @@ Integrating your Second Life into Err
 
 
 
-## 249\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-skeleton~Skeleton](https://github.com/zoni/err-skeleton)
+## 238\. <img src="https://avatars.githubusercontent.com/u/145285?v=3" width="32">  [zoni/err-skeleton~Skeleton](https://github.com/zoni/err-skeleton)
 
 An Err plugin skeleton
 
