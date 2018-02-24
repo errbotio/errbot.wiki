@@ -2994,4 +2994,4 @@ Show the geoip data for an ip or hostname
 ---
 
 
-[Next](Plugins #2)
+[Next](https://github.com/errbotio/errbot/wiki/Plugins-%232)
