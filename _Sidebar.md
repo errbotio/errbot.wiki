@@ -1,7 +1,5 @@
 [Main Documentation](http://errbot.net/)
 
-[User Guide](http://errbot.net/#user-guide)
+[User Guide](http://errbot.io/#user-guide)
 
-[Community Chatroom](https://gitter.im/gbin/err)
-
-[Plus Community](https://plus.google.com/b/101905029512356212669/communities/117050256560830486288)
+[Community Chatroom](https://gitter.im/errbotio/errbot)
